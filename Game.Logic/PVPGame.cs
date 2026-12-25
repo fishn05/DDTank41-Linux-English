@@ -443,17 +443,17 @@ namespace Game.Logic
                         if (DateTime.Now >= GoldTimeStart && DateTime.Now <= GoldTimeEnd)
                         {
                             timex2 = GameProperties.TimeX2;
-                            p.PlayerDetail.SendHideMessage($"Bạn đang thi đấu trong khung giờ vàng nên nhận được x{timex2} Xu & Exp!");
+                            p.PlayerDetail.SendHideMessage($"Golden Hour gives you x{timex2} coins and EXP!");
                         }
                         if (DateTime.Now >= GoldTimeStart1 && DateTime.Now <= GoldTimeEnd1)
                         {
                             timex2 = GameProperties.TimeX2;
-                            p.PlayerDetail.SendHideMessage($"Bạn đang thi đấu trong khung giờ vàng nên nhận được x{timex2} Xu & Exp!");
+                            p.PlayerDetail.SendHideMessage($"Golden Hour gives you x{timex2} coins and EXP!");
                         }
                         if (DateTime.Now >= GoldTimeStart2 && DateTime.Now <= GoldTimeEnd2)
                         {
                             timex2 = GameProperties.TimeX2;
-                            p.PlayerDetail.SendHideMessage($"Bạn đang thi đấu trong khung giờ vàng nên nhận được x{timex2} Xu & Exp!");
+                            p.PlayerDetail.SendHideMessage($"Golden Hour gives you x{timex2} coins and EXP!");
                         }
                         if (isWin)
                         {
@@ -487,7 +487,7 @@ namespace Game.Logic
                         }
                         p.PlayerDetail.AddMoney(moneyPVP, igroneAll: false);
                         p.PlayerDetail.AddGiftToken(giftPVP);
-                        string noticePVP = string.Format("Bạn nhận được {0} xu, {2} lễ kim & {1} exp khi chiến đấu.", new object[3]
+                        string noticePVP = string.Format("You earned {0} coins, {2} gift tokens and {1} EXP from this battle.", new object[3]
                         {
                             moneyPVP,
                             expPVP,
@@ -497,7 +497,7 @@ namespace Game.Logic
                     }
                     else
                     {
-                        p.PlayerDetail.SendMessage("Không có sát thương, không nhận được thưởng.");
+                        p.PlayerDetail.SendMessage("No rewards earned because you dealt no damage.");
                     }
                     num4 += expPVP;
                     if (msg != "" && msg != null)
@@ -638,7 +638,7 @@ namespace Game.Logic
             {
                 foreach (Player allFightPlayer in GetAllFightPlayers())
                 {
-                    allFightPlayer.PlayerDetail.SendMessage($"Người chơi {ContinuousRunningPlayer} nhận được thêm 1 lần tấn công");
+                    allFightPlayer.PlayerDetail.SendMessage($"{ContinuousRunningPlayer} gains 1 extra attack.");
                 }
             }
             MinusDelays(m_currentLiving.Delay);

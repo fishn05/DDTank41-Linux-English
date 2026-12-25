@@ -50,7 +50,7 @@ public class TwelveNormalCaptainBoss : ABrain
 	{
 		(base.Game as PVEGame).SendObjectFocus(base.Body, 0, 1000, 0);
 		base.Body.FallFrom(base.Body.X, base.Body.Y, "", 2000, 0, 0, null);
-		base.Body.Say("Ta sẽ cho các người biết thế nào là lợi hại của ta!", 0, 2500, 2000);
+		base.Body.Say("I'll show you my true power!", 0, 2500, 2000);
 	}
 
 	private void MoveToPlayerAndAttack()

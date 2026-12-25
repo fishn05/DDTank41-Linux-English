@@ -157,7 +157,7 @@ public class SeventhSimpleSecondBoss : ABrain
 	{
 		base.Body.ChangeDirection(-1, 0);
 		base.Body.PlayMovie("beatD", 500, 0);
-		base.Body.Say("Hãy nếm thử món ăn đặc biệt này.", 4500, 0);
+		base.Body.Say("Try this special dish.", 4500, 0);
 		base.Body.CallFuction(method_8, 5000);
 	}
 
@@ -246,8 +246,8 @@ public class SeventhSimpleSecondBoss : ABrain
 
 	static SeventhSimpleSecondBoss()
 	{
-		string_0 = new string[3] { "Aaaaa!!! Trời sập.", "Mông bự mông to!!", "Đè chết ngươi nè" };
-		string_1 = new string[3] { "Ăn trước luộc hơm?", "Trứng bay!! Trứng rơi!!!", "Đỡ những quả trứng bá đạo của ta!" };
-		string_2 = new string[2] { "Đến nộp mạng à ?? Sức mạnh tối cao!!...", "Gần ta là chết chắc rồi." };
+		string_0 = new string[3] { "Aaaah! The sky is falling!", "Here comes the big rump!", "I'll crush you!" };
+		string_1 = new string[3] { "Want your eggs boiled?", "Eggs up! Eggs down!", "Catch my mighty eggs!" };
+		string_2 = new string[2] { "Come to surrender? Ultimate power!", "Get close and you're finished." };
 	}
 }

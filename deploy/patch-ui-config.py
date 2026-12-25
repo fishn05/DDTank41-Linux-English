@@ -36,6 +36,10 @@ PATCHES = {
 
 # file -> list of (element, stylename, {attribute: value})
 ATTRIBUTES = {
+    "room.xml": [
+        ("custom", "room.roomDescriptionTxtBg", {"x": "315", "width": "255"}),
+        ("component", "asset.room.dungeonRoomModeDesTxt", {"x": "320", "y": "32", "width": "245", "height": "48"}),
+    ],
     "store.xml": [
         ("custom", "HoleExpModel", {"maxLv": "5", "oprationLv": "5", "explist": "400|600|700|800|1200"}),
     ],

@@ -113,7 +113,7 @@ public class FourNormalWolfNpc : ABrain
 		{
 			base.Body.ChangeDirection(_mTargetPlayer, 500);
 			((PVEGame)base.Game).SendPlayersPicture(_mTargetPlayer, 7, state: true);
-			base.Body.Say("Lo chạy đi <p class=\"red\">" + _mTargetPlayer.PlayerDetail.PlayerCharacter.NickName + "</p>Ta đến đây...", 0, 2000, 0);
+			base.Body.Say("Run, <p class=\"red\">" + _mTargetPlayer.PlayerDetail.PlayerCharacter.NickName + "</p>! Here I come...", 0, 2000, 0);
 		}
 	}
 

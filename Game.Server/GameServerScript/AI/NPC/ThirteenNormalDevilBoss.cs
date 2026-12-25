@@ -110,7 +110,7 @@ public class ThirteenNormalDevilBoss : ABrain
 
 	private void CreateDamageFire()
 	{
-		base.Body.Say(base.Game.ListPlayersName() + ", ta muốn ăn bít tết.", 1, 1000);
+		base.Body.Say(base.Game.ListPlayersName() + ", I want steak.", 1, 1000);
 		base.Body.PlayMovie("beatD", 2000, 4000);
 		base.Body.CallFuction(CreateFireEffect, 4000);
 		base.Body.CallFuction(MakeFriendBossSay, 6000);
@@ -119,7 +119,7 @@ public class ThirteenNormalDevilBoss : ABrain
 	private void MakeFriendBossSay()
 	{
 		((PVEGame)base.Game).SendFreeFocus(m_friendNpc.X, m_friendNpc.Y - 150, 0, 0, 0);
-		m_friendNpc.Say("Quỷ khăn hồng đáng ghét! Chớ để chúng đến gần ta, ta không muốn biến thành bít tết đâu!", 1, 1500);
+		m_friendNpc.Say("Pink Scarf Demon, keep them away! I don't want to become steak!", 1, 1500);
 	}
 
 	private void CreateFireEffect()
@@ -135,7 +135,7 @@ public class ThirteenNormalDevilBoss : ABrain
 	{
 		m_targer = base.Game.FindRandomPlayer();
 		base.Body.ChangeDirection(base.Game.FindRandomPlayer(), 1000);
-		base.Body.Say("Đóng lại rồi!", 1, 2000);
+		base.Body.Say("It's closed!", 1, 2000);
 		base.Body.PlayMovie("beatD", 3000, 0);
 		base.Body.CallFuction(CreateNpcBoxToTarget, 4000);
 		(base.Game as PVEGame).SendObjectFocus(m_targer, 1, 6000, 0);
@@ -175,7 +175,7 @@ public class ThirteenNormalDevilBoss : ABrain
 	private void DefaultAttack()
 	{
 		m_targer = base.Game.FindRandomPlayer();
-		base.Body.Say("Ta đến đây!", 1, 1000);
+		base.Body.Say("Here I come!", 1, 1000);
 		base.Body.MoveTo(m_targer.X, m_targer.Y - 100, "fly", 1500, "", 12, AttackTarget);
 	}
 
@@ -294,7 +294,7 @@ public class ThirteenNormalDevilBoss : ABrain
 	private void CreateBig1000()
 	{
 		m_targerBig1000 = base.Game.FindRandomPlayer();
-		base.Body.Say("Ối chà, to và nặng quá!", 1, 1000);
+		base.Body.Say("Whoa! So big and heavy!", 1, 1000);
 		base.Body.PlayMovie("beatD", 2000, 0);
 		(base.Game as PVEGame).SendFreeFocus(m_targerBig1000.X, m_targerBig1000.Y - 150, 1, 4000, 3000);
 		base.Body.CallFuction(CreateBig1000Object, 5000);

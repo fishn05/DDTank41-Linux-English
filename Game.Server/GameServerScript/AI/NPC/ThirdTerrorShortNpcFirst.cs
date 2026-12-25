@@ -133,6 +133,6 @@ public class ThirdTerrorShortNpcFirst : ABrain
 	static ThirdTerrorShortNpcFirst()
 	{
 		random_0 = new Random();
-		string_0 = new string[6] { "Để tôn vinh! Để giành chiến thắng! !", "Tổ chức cướp vũ khí của họ, không run sợ!", "Kẻ thù ở phía trước, sẵn sàng chiến đấu!", "Sức mạnh bộ tộc là bất diệt!", "Nhanh chóng để tiêu diệt kẻ thù!", "Bộ tộc của chúng ta là vô địch" };
+		string_0 = new string[6] { "For glory! For victory!", "Take their weapons! Show no fear!", "Enemy ahead! Prepare for battle!", "Our tribe's power is eternal!", "Quickly, destroy the enemy!", "Our tribe is invincible!" };
 	}
 }

@@ -29,7 +29,7 @@ public class ThirteenNormalNioBoss : ABrain
 		int_1 = 13101;
 		int_2 = 30000;
 		int_3 = 130000;
-		string_0 = new string[4] { "Phê phê phê. Coi đánh ta kiểu gì?", "Ôi thật thần kỳ. Buff máu phê vãi", "Buff cho phê, phê như con tê tê..", "Đánh bại ta đâu có dễ. Coi ta này." };
+		string_0 = new string[4] { "Ha! Try hitting me now!", "That healing feels amazing!", "Another boost! What a rush!", "I won't go down easily. Watch this!" };
 	}
 
 	private void method_0()

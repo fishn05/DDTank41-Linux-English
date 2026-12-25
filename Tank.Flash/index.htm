@@ -116,12 +116,12 @@
             function checklogin() {                
                 if ($("#username").val() == '') {                    
                     //return true;
-                    showError('Bạn chưa nhập Tài khoản');
+                    showError('Enter your username.');
                     return false;
                 }
                 else if ($("#password").val() == '') {                   
                     //return true;
-                    showError('Bạn chưa nhập Mật khẩu');
+                    showError('Enter your password.');
                     return false;
                 }
                 else {
@@ -140,7 +140,7 @@
                 $('#DynamicContent').corner("keep");
                 $("#TB_overlayBG").fadeIn();//.css({ display: "block" });
                 $("#DynamicContent").fadeIn();
-                $("#loading").html("Hệ thống đang xử lý!<br/><br/><img alt=\"\"  src=\"images/loading.gif\" />");
+                $("#loading").html("Please wait...<br/><br/><img alt=\"\"  src=\"images/loading.gif\" />");
                 var top = Math.max($(window).height() / 2 - $("#DynamicContent")[0].offsetHeight / 2, 0);
                 var left = Math.max($(window).width() / 2 - $("#DynamicContent")[0].offsetWidth / 2, 0);
                 $("#DynamicContent").css('top', top + "px");
@@ -173,9 +173,9 @@
             </div>
             <!--/ Codrops top bar -->
             <header>
-                <h1>Chào mừng bạn đến với <span>Private DDTank II ver5.1</span></h1>
+                <h1>Welcome to <span>DDTank 4.1</span></h1>
 				<nav class="codrops-demos">
-					<span>Click <strong>"Đăng ký nhanh"</strong> để tham gia cùng chúng tôi.</span>					
+					<span>Click <strong>"Quick Registration"</strong> to get started.</span>
 				</nav>
             </header>
 
@@ -187,27 +187,27 @@
                     <div id="wrapper">
                         <div id="login" class="animate form">
                             <form  autocomplete="on"> 
-                                <h1>Đăng nhập</h1> 
+                                <h1>Log in</h1>
                                 <p> 
-                                    <label for="username" class="uname" data-icon="u" > Tài khoản </label>
-                                    <input id="username" name="username" required="required" type="text" placeholder="vd. account"/>
+                                    <label for="username" class="uname" data-icon="u" > Username </label>
+                                    <input id="username" name="username" required="required" type="text" placeholder="Username"/>
                                 </p>
                                 <p> 
-                                    <label for="password" class="youpasswd" data-icon="p"> Mật khẩu </label>
-                                    <input id="password" name="password" required="required" type="password" placeholder="vd. X8df!90EO" /> 
+                                    <label for="password" class="youpasswd" data-icon="p"> Password </label>
+                                    <input id="password" name="password" required="required" type="password" placeholder="Password" />
                                 </p>
                                
                                 <p class="login button"> 
-                                    <input type="submit" value="Đăng nhập" onclick="return checklogin();"/> 
+                                    <input type="submit" value="Log in" onclick="return checklogin();"/>
 								</p>
                                 <p class="change_link">
-									Bạn chưa có tài khoản ?
-									<a href="#toregister" class="to_register">Đăng ký nhanh</a>
+									New here?
+									<a href="#toregister" class="to_register">Quick Registration</a>
 								</p>
                             </form>
                         </div>
                         <script>
-                            // "Đăng ký nhanh": only a username and a password (auth/register.ashx answers "ok",
+                            // "Quick Registration": only a username and a password (auth/register.ashx answers "ok",
                             // "exit" when the username is taken, or an error message), then log in with them.
                             function xmlhttpPostReg() {
                                 $.ajax({
@@ -222,14 +222,14 @@
                                             xmlhttpPost("checkuser.ashx", 2);
                                         }
                                         else if (data_revert == "exit") {
-                                            showError('Tài khoản đã được sử dụng!');
+                                            showError('That username is taken.');
                                         }
                                         else {
                                             showError(data_revert);
                                         }
                                     },
                                     error: function () {
-                                        showError('Đăng ký thất bại, vui lòng thử lại!');
+                                        showError('Registration failed. Please try again.');
                                     }
                                 });
                             }
@@ -242,10 +242,10 @@
                             }
                             function checkForm() {
                                 if ($.trim($("#usernamesignup").val()) == '') {
-                                    showError('Vui lòng nhập tên tài khoản!');
+                                    showError('Enter your username.');
                                 }
                                 else if ($("#passwordsignup").val() == '') {
-                                    showError('Vui lòng nhập mật khẩu!');
+                                    showError('Enter your password.');
                                 }
                                 else {
                                     xmlhttpPostReg();
@@ -256,21 +256,21 @@
                         </script>
                         <div id="register" class="animate form">
                             <form  autocomplete="on"> 
-                                <h1> Đăng ký nhanh </h1> 
+                                <h1> Quick Registration </h1>
                                 <p> 
-                                    <label for="usernamesignup" class="uname" data-icon="u">Tài khoản</label>
-                                    <input id="usernamesignup" name="usernamesignup" required="required" type="text" placeholder="vd. myaccount" />
+                                    <label for="usernamesignup" class="uname" data-icon="u">Username</label>
+                                    <input id="usernamesignup" name="usernamesignup" required="required" type="text" placeholder="Username" />
                                 </p>
                                 <p> 
-                                    <label for="passwordsignup" class="youpasswd" data-icon="p">Mật khẩu </label>
-                                    <input id="passwordsignup" name="passwordsignup" required="required" type="password" placeholder="vd. X8df!90EO"/>
+                                    <label for="passwordsignup" class="youpasswd" data-icon="p">Password </label>
+                                    <input id="passwordsignup" name="passwordsignup" required="required" type="password" placeholder="Password"/>
                                 </p>
                                 <p class="signin button"> 
-									<input type="submit" value="Đăng ký"  onclick="return checkForm();"/> 
+									<input type="submit" value="Register"  onclick="return checkForm();"/>
 								</p>
                                 <p class="change_link">  
-									Đã có tài khoản.
-									<a href="#tologin" class="to_register">  Về trang đăng nhập</a>
+									Already have an account?
+									<a href="#tologin" class="to_register">  Back to login</a>
 								</p>
                             </form>
                         </div>
@@ -282,7 +282,7 @@
 
     <div id="DynamicContent">
 	<div id="loading" >
-      Đang xử lý, xin chờ trong giây lát!
+      Please wait...
 	  <img alt=""  src="images/loading.gif" />
      </div>               		
 	</div>

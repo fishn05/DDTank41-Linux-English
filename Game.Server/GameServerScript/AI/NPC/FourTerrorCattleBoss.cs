@@ -101,7 +101,7 @@ public class FourTerrorCattleBoss : ABrain
 				base.Body.CallFuction(method_6, 2000);
 				if (((SimpleBoss)base.Body).CurrentLivingNpcNum <= 0)
 				{
-					base.Body.Say("Lửa địa ngục đâu, ra mau.", 0, 5000);
+					base.Body.Say("Hellfire, come forth!", 0, 5000);
 					base.Body.CallFuction(method_9, 7000);
 				}
 				else
@@ -146,7 +146,7 @@ public class FourTerrorCattleBoss : ABrain
 				{
 					bool_0 = true;
 					int_4 = 2;
-					base.Body.Say("Hơ hơ... Ta bị ốm à??", 0, 2200);
+					base.Body.Say("Wait... Am I sick?", 0, 2200);
 					base.Body.CallFuction(method_3, 4000);
 				}
 				else
@@ -182,7 +182,7 @@ public class FourTerrorCattleBoss : ABrain
 		if (player_0 != null)
 		{
 			base.Body.ChangeDirection(player_0, 100);
-			base.Body.Say("Tên ranh kia hãy đỡ này!!!", 0, 1000);
+			base.Body.Say("Take this, brat!", 0, 1000);
 			base.Body.PlayMovie("beatA", 1200, 0);
 			((PVEGame)base.Game).SendObjectFocus(player_0, 1, 3200, 0);
 			base.Body.CallFuction(method_7, 4000);
@@ -304,9 +304,9 @@ public class FourTerrorCattleBoss : ABrain
 		int_2 = 4307;
 		float_0 = 1.5f;
 		int_3 = 200;
-		string_0 = new string[4] { "Các ngươi đỡ được không?", "Chết chắc rồi bọn ngu si!", "Sao mà đỡ lại được đây?", "Sao? Sao? Chết đi!!!!!" };
-		string_1 = new string[4] { "Xem ngươi chạy đâu cho thoát", "Dám đánh nén ta à?", "Để xem các ngươi chạy đâu", "Đánh nén ta là điều không thể tha thứ" };
-		string_2 = new string[3] { "Mệt rồi!", "Ta cảm thấy mệt quá!", "Mệt quá! Nghỉ tí đã." };
-		string_3 = new string[4] { "Để ta tiễn ngươi!", "Chết chắc rồi cưng à!", "Ngươi không chết mới là lạ.", "Ta sẽ ban tặng ngươi cái chết êm ái" };
+		string_0 = new string[4] { "Can you stop this?", "You're finished, fools!", "How can I block that?", "What? What?! Take that!" };
+		string_1 = new string[4] { "Let's see you escape now!", "You dare attack from behind?", "Where will you run now?", "I'll never forgive that sneak attack!" };
+		string_2 = new string[3] { "I'm tired!", "I'm exhausted!", "I need a little rest." };
+		string_3 = new string[4] { "Let me see you off!", "You're done for, darling!", "No way you'll survive that.", "I'll give you a painless end." };
 	}
 }

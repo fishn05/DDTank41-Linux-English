@@ -167,8 +167,8 @@ public class SimpleNpcAi : ABrain
 		random_0 = new Random();
 		string_0 = new string[13]
 		{
-			"Để tôn vinh! Để giành chiến thắng! !", "Tổ chức cướp vũ khí của họ, không được run sợ!", "Không được bỏ cuộc!", "Kẻ thù ở phía trước, sẵn sàng chiến đấu!", "Tiến lên tiêu diệt kẻ thù", "Rời khỏi đây nếu không đừng trách!", "Nhanh chóng tiêu diệt kẻ thù!", "Sức mạnh số một!", "Với một sửa chữa nhanh chóng!", "Vây quanh kẻ thù và tiêu diệt chúng.",
-			"Quân tiếp viện! Quân tiếp viện! Chúng tôi cần thêm quân tiếp viện!", "Hy sinh bản thân, sẽ không cho phép bạn có được đi với!", "Đừng đánh giá thấp sức mạnh của chúng tôi, nếu không bạn sẽ phải trả cho việc này."
+			"For glory! For victory!", "Take their weapons! Show no fear!", "Don't give up!", "Enemy ahead! Prepare for battle!", "Forward! Crush the enemy!", "Leave while you can!", "Quickly, defeat the enemy!", "Ultimate power!", "A quick repair!", "Surround and destroy them!",
+			"Reinforcements! We need more troops!", "Even if it costs my life, you won't escape!", "Underestimate us and you'll pay."
 		};
 	}
 }

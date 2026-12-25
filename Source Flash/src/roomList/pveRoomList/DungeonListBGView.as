@@ -18,6 +18,8 @@ package roomList.pveRoomList
    import flash.display.Bitmap;
    import flash.display.DisplayObject;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.geom.Point;
@@ -99,8 +101,53 @@ package roomList.pveRoomList
          super();
          this.init();
          this.initEvent();
+         this.installEnglishCaptions();
       }
       
+      // English captions sit above the legacy bitmap text and let clicks pass through.
+      private var _englishCaptions:Sprite;
+
+      private function installEnglishCaptions() : void
+      {
+         this._englishCaptions = new Sprite();
+         this._englishCaptions.mouseEnabled = false;
+         this._englishCaptions.mouseChildren = false;
+         addChild(this._englishCaptions);
+         this.addEnglishCaption("Room List",22,58,130,21,13);
+         this.addEnglishCaption("Quick Join",511,499,85,30,13);
+         this.addEnglishCaption("Find",611,499,54,30,14);
+         this.addEnglishCaption("Create",672,499,79,30,14);
+         this.addEnglishCaption("Dungeons",282,16,181,42,24);
+         this.addEnglishCaption("Room Name",81,79,251,20,13);
+         this.addEnglishCaption("Mode",340,79,72,20,12);
+         this.addEnglishCaption("Map",450,79,80,20,12);
+         this.addEnglishCaption("Difficulty",570,79,74,20,12);
+         this.addEnglishCaption("Players",682,79,65,20,12);
+         this.addEnglishCaption("Previous",510,387,98,19,12);
+         this.addEnglishCaption("Next",631,387,101,19,12);
+      }
+
+      private function addEnglishCaption(label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : void
+      {
+         this._englishCaptions.graphics.lineStyle(1,0xD6A655);
+         this._englishCaptions.graphics.beginFill(0x593513);
+         this._englishCaptions.graphics.drawRoundRect(left,top,captionWidth,captionHeight,4,4);
+         this._englishCaptions.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.embedFonts = false;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.x = left;
+         field.y = top + Math.max(0,(captionHeight - size * 1.4) / 2);
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         this._englishCaptions.addChild(field);
+      }
+
       private function init() : void
       {
          this._itemArray = [];
@@ -471,6 +518,8 @@ package roomList.pveRoomList
       
       public function dispose() : void
       {
+         ObjectUtils.disposeObject(this._englishCaptions);
+         this._englishCaptions = null;
          this.removeEvent();
          this.cleanItem();
          ObjectUtils.disposeObject(this._dungeonListBG);

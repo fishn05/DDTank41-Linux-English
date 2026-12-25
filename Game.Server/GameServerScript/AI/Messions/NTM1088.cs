@@ -63,7 +63,7 @@ public class NTM1088 : AMissionControl
 		m_boss = base.Game.CreateBoss(bossID, 100, 320, 1, 1, "");
 		m_boss.FallFrom(100, 520, "fall", 0, 2, 1000);
 		m_boss.SetRelateDemagemRect(m_boss.NpcInfo.X, m_boss.NpcInfo.Y, m_boss.NpcInfo.Width, m_boss.NpcInfo.Height);
-		m_boss.Say("Bay ra ngoài đi，núp trong đóa ko thịt được ta đâu！", 0, 3000);
+		m_boss.Say("Fly out here! You can't beat me from hiding!", 0, 3000);
 		m_moive.PlayMovie("in", 4000, 0);
 		m_front.PlayMovie("in", 4000, 0);
 		m_moive.PlayMovie("out", 7000, 0);

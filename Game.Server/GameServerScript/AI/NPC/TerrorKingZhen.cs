@@ -196,7 +196,7 @@ public class TerrorKingZhen : ABrain
 	{
 		base.Body.SyncAtTime = true;
 		base.Body.AddBlood(5000);
-		base.Body.Say("Haha, tôi là đầy sức mạnh!", 1, 0);
+		base.Body.Say("Ha! I'm full of power!", 1, 0);
 	}
 
 	public void CreateChild()
@@ -214,11 +214,11 @@ public class TerrorKingZhen : ABrain
 
 	static TerrorKingZhen()
 	{
-		string_0 = new string[4] { "Xem tuyệt chiêu nè!", "Di chuyển mát mẻ!<br/>Bạn muốn tìm hiểu không?", "Chụi không nỗi!", "Bạn sẽ trả giá cho việc này! " };
-		string_1 = new string[1] { "Nào, <br/>cho thử sức mạnh của lựu đạn!" };
-		string_2 = new string[1] { "Bạn buộc tôi để lừa!" };
-		string_3 = new string[1] { "Bạn đến chết?" };
-		string_4 = new string[1] { "Chầu Diêm Vương!" };
-		lptwSoxtrpe = new string[2] { "Địa ngục là điểm đến duy nhất của bạn!", "Quá dễ bị tổn thương." };
+		string_0 = new string[4] { "Watch my special move!", "Nice move!<br/>Want to learn it?", "I can't take it!", "You'll pay for this!" };
+		string_1 = new string[1] { "Come on,<br/>feel the grenade's power!" };
+		string_2 = new string[1] { "You forced my hand!" };
+		string_3 = new string[1] { "Come to meet your end?" };
+		string_4 = new string[1] { "Go meet your maker!" };
+		lptwSoxtrpe = new string[2] { "You're headed straight to the underworld!", "Too fragile." };
 	}
 }

@@ -196,8 +196,8 @@ public class SimpleQueenAntAi : ABrain
 		};
 		string_1 = new string[2]
 		{
-			LanguageMgr.GetTranslation("Mũi tên với độ chính xác tuyệt vời!"),
-			LanguageMgr.GetTranslation("Cho bạn nếm mùi lợi hại!")
+			LanguageMgr.GetTranslation("A perfectly aimed arrow!"),
+			LanguageMgr.GetTranslation("Feel my power!")
 		};
 		string_2 = new string[2]
 		{
@@ -206,8 +206,8 @@ public class SimpleQueenAntAi : ABrain
 		};
 		string_3 = new string[2]
 		{
-			LanguageMgr.GetTranslation("Hỡi những nô lệ tiêu diệt kể xâm nhập!"),
-			LanguageMgr.GetTranslation("Hộ giá, hộ giá!")
+			LanguageMgr.GetTranslation("Slaves, destroy the intruders!"),
+			LanguageMgr.GetTranslation("Protect me! Guards!")
 		};
 		string_4 = new string[3]
 		{
@@ -222,8 +222,8 @@ public class SimpleQueenAntAi : ABrain
 		};
 		string_6 = new string[2]
 		{
-			LanguageMgr.GetTranslation("Trúng phóc"),
-			LanguageMgr.GetTranslation("Cho nếm mùi lợi hại !")
+			LanguageMgr.GetTranslation("Bullseye!"),
+			LanguageMgr.GetTranslation("See what I can do!")
 		};
 		string_7 = new string[1] { LanguageMgr.GetTranslation("GameServerScript.AI.NPC.SimpleQueenAntAi.msg17") };
 	}

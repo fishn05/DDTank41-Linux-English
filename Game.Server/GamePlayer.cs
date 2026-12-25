@@ -1560,7 +1560,7 @@ public class GamePlayer : IGamePlayer
         {
             if (!igroneAll && BlockReceiveMoney)
             {
-                SendMessage("Vì bạn đăng nhập quá số tài khoản cho phép nên không nhận được thưởng.");
+                SendMessage("Rewards are unavailable because you exceeded the simultaneous account limit.");
                 //m_character.Money += (int)Math.Round((double)value * 0.3);
                 //OnPropertiesChanged();
                 return 0;

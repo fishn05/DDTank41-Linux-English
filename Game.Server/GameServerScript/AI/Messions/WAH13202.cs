@@ -89,11 +89,11 @@ public class WAH13202 : AMissionControl
 	private void MovieEndGame()
 	{
 		base.Game.SendObjectFocus(npcLeft, 1, 3000, 0);
-		npcLeft.Say("Có lẽ nào đây là giá phải trả cho nghi thức tà thần?", 0, 4000);
+		npcLeft.Say("Is this the price of the evil ritual?", 0, 4000);
 		npcLeft.PlayMovie("die", 6000, 0);
 		npcLeft.CallFuction(RemoveLeftNpc, 7700);
 		base.Game.SendObjectFocus(npcRight, 1, 8000, 0);
-		npcRight.Say("Các ngươi hãy đợi đấy. Ta sẽ còn quay lại..", 1, 9000);
+		npcRight.Say("Just you wait. I'll be back...", 1, 9000);
 		npcRight.PlayMovie("die", 12000, 3000);
 		npcRight.CallFuction(RemoveRightNpc, 13700);
 	}

@@ -35,9 +35,9 @@ public class BLTTAH1126 : AMissionControl
 
 	private int direction;
 
-	private static string[] KillPlayerChat = new string[3] { "Đùa với các ngươi chán quá!", "Trình chỉ tới vậy sao?", "Ta mới sử dụng 1 phần công lực thôi đó." };
+	private static string[] KillPlayerChat = new string[3] { "I'm bored of playing with you!", "Is that all you've got?", "I've only used 1 parts of my power." };
 
-	private static string[] AngryChat = new string[3] { "Dám chọc giận ta à?", "Ta né, ta né!!!", "Đồ khốn nạn. Dám đánh ta!!" };
+	private static string[] AngryChat = new string[3] { "You dare provoke me?", "Dodged it! And again!", "How dare you hit me!" };
 
 	public override int CalculateScoreGrade(int score)
 	{
@@ -82,7 +82,7 @@ public class BLTTAH1126 : AMissionControl
 		m_king = base.Game.CreateBoss(m_state, 800, 400, -1, 1, "");
 		m_king.FallFrom(800, 400, "fall", 0, 2, 1200, null);
 		m_king.SetRelateDemagemRect(-42, -187, 75, 187);
-		m_king.Say("Đến đây thôi, dám ngăn cản nghi lễ của ta, không muốn sống à!", 0, 2000);
+		m_king.Say("Stop right there! Interrupt my ritual and you'll regret it!", 0, 2000);
 		m_kingMoive.PlayMovie("in", 7000, 0);
 		m_kingFront.PlayMovie("in", 7000, 0);
 		m_kingMoive.PlayMovie("out", 13000, 0);

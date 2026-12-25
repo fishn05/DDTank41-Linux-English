@@ -1,0 +1,38 @@
+# English lobby button resources
+
+These PNG files replace the Vietnamese text in 62 button and prompt images.
+The original image dimensions are retained. The frame and icon artwork remain
+in place. Farm animations and button behavior come from the original SWF tags.
+
+The resources are already included in `hall.swf`, `toolbar.swf`, `ddthallicon.swf` and `firstrecharge.swf` under
+`Source Flash/FlashSV1/ui/vietnam/swf`.
+
+To edit them, keep each PNG filename and dimensions. Use JPEXS FFDec's
+`-importImages infile outfile imagesfolder` command with `hall`, `toolbar`, `ddthallicon` or `firstrecharge`
+as the image folder. Keep a backup of the input SWF and inspect the output.
+The `ddthallicon` folder contains 50 additional activity and reward labels,
+including Events and First Top Up. The generated file can then replace the
+corresponding SWF in the client.
+
+The toolbar images cover Feedback, Shortcut, two Guide buttons, Top Up and
+Collection. Hall character 277 supplies the Farm button image. Other interface
+artwork still needs translation. The activity labels use
+English descriptions based on their source names and artwork. Their wording
+may need refinement after testing each activity.
+
+Hall images 7 and 10 contain the English local-storage prompt and Allow
+button. The prompt is condensed into plain English and retains its original
+bounds. Firstrecharge images 89 and 2 contain First Top Up and Claim Reward.
+
+The animated Events overlay in ddthallicon also contains vector artwork.
+Shape 199 now uses a copy of shape 198 with its character ID set to 199,
+referencing the existing English Events bitmap 197. This reuses an existing
+Events icon. Sprite timelines, transforms and click handlers are preserved.
+Importing PNGs alone will not recreate this shape change.
+
+The calendar gift button uses the Hall class `asset.sign.signBtnMc` (sprite
+276), separate from the activity icon pack. It now displays English Events
+artwork through bitmap 339 and shape 340. The gift image reuses existing game
+art. Its decorative animation is replaced by a static icon. The class name,
+placement, button mode and click handler are retained. Hall 339 can be edited
+as a PNG in the patched SWF.

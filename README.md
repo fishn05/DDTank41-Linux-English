@@ -11,10 +11,43 @@ Game resources/art/sound files ... are NOT in this repo, the code get the resour
 **What's different from the original server** (gameplay changes, admin site features, bug fixes) is listed in
 [CHANGES.md](CHANGES.md).
 
+## English localization
+
+This checkout uses the original `ui/vietnam` and `Language-vn.txt` paths so the existing
+client and services find the English text. The English catalogs cover maps, dungeons, items, all 728 quests, 852 objectives
+and 963 client NPCs. The quest migration also updates NPC names in the database.
+The AI scripts, sign-in pages and editable Flash labels include English text.
+Some item descriptions are machine-translated and still need editorial review.
+Room and dungeon prompts, PvP reward notices and bot chat have also been revised
+in English. PvP and dungeon room lists also have English caption overlays for
+their headings, table columns and main actions. The existing controls retain
+their click behavior. Room-creation dialogs and the dungeon selector also use
+English captions, with difficulty labels attached to their existing controls.
+Generated room names fit the 14-character input limit. Other interface messages
+still need editorial review.
+The two unnamed stock templates (1101 and 200303) retain their empty names.
+Text drawn into bitmaps or vector shapes may still appear in its original language.
+
+Run `python3 deploy/check-english.py` from the repository root to compare the client
+catalogs with the English SQL updates. The check uses Docker to create and remove
+a temporary MariaDB instance.
+
+New installations using the stock database scripts apply the English SQL files automatically.
+For an existing Docker database or a restored seed, back up the database first. From the
+repository root, run the following commands with MariaDB running to update the matching
+stock entries and rebuild the game with the translated client files.
+
+```bash
+cd deploy/docker
+cat ../../Database/mariadb/english-{quests,catalog,maps}.sql | \
+  docker compose exec -T mariadb sh -c 'exec mariadb -uroot -p"$MARIADB_ROOT_PASSWORD" --default-character-set=utf8mb4'
+docker compose up -d --build game
+```
+
 ## Quick start (Docker)
 
 ```bash
-git clone https://github.com/leduythuccs/DDTank41-Linux.git && cd DDTank41/deploy/docker
+cd deploy/docker  # from the root of this English checkout
 
 # 1. Init the env with random passwords
 ./init-env.sh http://127.0.0.1:16200
@@ -24,7 +57,7 @@ docker compose up -d --build
 docker compose logs -f game        # wait for "All services are running"
 ```
 
-Open `http://127.0.0.1:16200/index.htm`, click **Đăng ký nhanh** to create an account, then log in.
+Open `http://127.0.0.1:16200/index.htm`, click **Quick Registration** to create an account, then log in.
 
 Only port **16200** has to be reachable from the internet (open it in the firewall). The game socket goes
 through the web site, so no other port is needed.
@@ -130,6 +163,55 @@ again:
 ```bash
 python3 deploy/prefetch-resources.py --jobs 2 --delay 0.2
 ```
+
+Cached resources are served even when `DDTANK_RESOURCE_UPSTREAM` is empty.
+When the upstream returns 404 for a mixed-case resource path, the server retries
+its lowercase path before recording it as missing. Exact matches take priority.
+The retry keeps the original query string and supports both GET and HEAD.
+
+Run `python3 deploy/check-resource-loading.py --base http://127.0.0.1:16200`
+to check the starter projectile effect, crater edge and female starter head
+image. Run it again with upstream disabled to check that the cache works offline.
+The resource files are ignored by Git, so keep the deployment cache when moving
+the server to another directory or machine.
+
+Weekly news is disabled in `Source Flash/FlashSV1/config.xml` because this
+checkout has no `weekly/weeklyInfo.xml` feed. This prevents repeated requests
+for the missing feed during lobby entry. To use weekly news, install a complete
+feed and its referenced images under `Source Flash/FlashSV1/weekly/`, then set
+`MODULE/WEEKLY` to `enable="true"` in the client config.
+
+The visual files observed during loading tests are listed in
+`deploy/resource-manifests/tested-images.txt`. Restore missing files with
+`python3 deploy/cache-image-manifest.py`, or validate the existing cache without
+network requests using `python3 deploy/cache-image-manifest.py --offline`.
+These files go into the Docker deployment's resource cache and remain excluded
+from Git.
+
+`deploy/check-bot-match.cjs` drives a disposable character through lobby entry,
+room creation and bot-match loading. It requires Playwright and Chromium,
+creates a test account unless `DDTANK_QA_USER` is supplied, and saves screenshots
+to `/tmp/ddtank-match-check`. Set `DDTANK_QA_BASE` to the isolated test server
+(default `http://127.0.0.1:16400`). The harness blocks external music requests
+and records missing visual resources for recovery. Its screenshots need visual
+inspection to confirm that the match reached gameplay.
+Match-loading timeouts now log the unfinished client components to the browser
+console, making remaining resource failures easier to diagnose.
+
+`python3 deploy/prepare-qa.py` prepares a separate `ddenglishqa` Compose project
+in `/tmp/ddtank-qa`, with isolated volumes and localhost port 16400. It preserves
+the test credentials when reused. Add `--upstream https://gunny.vcdn.vn/` when
+running the visual-resource browser tests. The browser harness blocks music
+requests. Set `DDTANK_QA_SCENARIO=dungeon` and supply a disposable character at
+level 8 or higher to exercise dungeon entry, room creation, map selection and the first dungeon battlefield.
+The dungeon test used a level-20 character in the QA database.
+
+Dungeon selection now loads its default previews through the configured
+resource URL. Per-file cache creation, writing or finalization failures are logged and
+the resource is still streamed to the client. A cache folder becoming unwritable
+therefore does not prevent loading an otherwise available upstream image.
+The optional legacy survey lookup returns `0` when no survey is configured,
+avoiding retries for an absent endpoint.
 
 ## Admin site
 

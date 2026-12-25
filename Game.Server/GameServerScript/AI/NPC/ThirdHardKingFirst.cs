@@ -25,15 +25,15 @@ public class ThirdHardKingFirst : ABrain
 
 	private int BloodRecover = 6000;
 
-	private static string[] AllAttackChat = new string[3] { "Trận động đất, bản thân mình! ! <br/> bạn vui lòng Ay giúp đỡ", "Hạ vũ khí xuống!", "Xem nếu bạn có thể đủ khả năng, một số ít!！" };
+	private static string[] AllAttackChat = new string[3] { "An earthquake!<br/>Give me a hand!", "Drop your weapons!", "Let's see what you can handle!" };
 
-	private static string[] CallChat = new string[4] { "Vệ binh! <br/> bảo vệ! ! ", "Dũng sĩ bộ lạc đâu thể hiện đi!", "Đệ tử của ta đâu mau ra đây!!!", "Lính đâu ra giết bọn chúng." };
+	private static string[] CallChat = new string[4] { "Guards!<br/>Protect me!", "Tribal heroes, show your strength!", "Apprentices, come forth!", "Soldiers, destroy them!" };
 
-	private static string[] FearCallChat = new string[3] { "Có cảm thấy bủn rủn không?", "Ngươi không đủ sức để hạ ta đâu.", "Thấy mệt mỏi chưa?" };
+	private static string[] FearCallChat = new string[3] { "Feeling weak yet?", "You're too weak to beat me.", "Tired already?" };
 
-	private static string[] LockCallChat = new string[2] { "Sao mà bắn ta được?", "Giỏi thì thử bắn nữa đi." };
+	private static string[] LockCallChat = new string[2] { "How could you hit me?", "Go on, shoot again!" };
 
-	private static string[] ShootCallChat = new string[2] { "Sao mà bắn ta được?", "Giỏi thì thử bắn nữa đi." };
+	private static string[] ShootCallChat = new string[2] { "How could you hit me?", "Go on, shoot again!" };
 
 	private SimpleBoss m_living;
 
@@ -92,14 +92,14 @@ public class ThirdHardKingFirst : ABrain
 		else if (friendBoss != null && !friendBoss.IsLiving)
 		{
 			base.Body.PlayMovie("castA", 800, 0);
-			base.Body.Say("Em trai ơi đừng đầu hàng.<br/>Anh sẽ giúp em hồi sinh!!!", 0, 1000);
+			base.Body.Say("Don't give up, little brother!<br/>I'll revive you!", 0, 1000);
 			((PVEGame)base.Game).SendObjectFocus(friendBoss, 1, 3000, 1000);
 			base.Body.CallFuction(ReviveFriendBoss, 5000);
 		}
 		else if (friendBoss != null && friendBoss.Blood <= friendBoss.NpcInfo.Blood / 8)
 		{
 			base.Body.PlayMovie("castA", 800, 0);
-			base.Body.Say("Các ngươi làm sao đủ khả năng đánh bại em ta!!!", 0, 1000);
+			base.Body.Say("How could you defeat my little brother?!", 0, 1000);
 			((PVEGame)base.Game).SendObjectFocus(friendBoss, 1, 3500, 5000);
 			base.Body.CallFuction(RecoverFriendBlood, 4000);
 		}
@@ -122,7 +122,7 @@ public class ThirdHardKingFirst : ABrain
 		base.Game.RemoveLiving(friendBoss.Id);
 		simpleBoss = ((PVEGame)base.Game).CreateBoss(friendBoss.NpcInfo.ID, friendBoss.X, friendBoss.Y, friendBoss.Direction, 1, "raise", livingConfig);
 		simpleBoss.SetRelateDemagemRect(simpleBoss.NpcInfo.X, simpleBoss.NpcInfo.Y, simpleBoss.NpcInfo.Width, simpleBoss.NpcInfo.Height);
-		simpleBoss.Say("Ta đã hồi sinh!!! Các ngươi phải chết.", 0, 3000);
+		simpleBoss.Say("I live again! Now you die!", 0, 3000);
 		friendBoss = simpleBoss;
 	}
 

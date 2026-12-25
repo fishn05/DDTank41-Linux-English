@@ -93,7 +93,7 @@ public class AC30001 : AMissionControl
 			base.Game.ClearAllChild();
 			boss = base.Game.CreateBoss(bossID, 944, 481, -1, 1, "", config);
 			boss.SetRelateDemagemRect(-200, -179, 272, 200);
-			boss.Say(LanguageMgr.GetTranslation("Kẻ to gan nào lại dám đến lãnh địa của ta!!!"), 0, 200, 0);
+			boss.Say(LanguageMgr.GetTranslation("Who dares enter my domain?!"), 0, 200, 0);
 			List<Player> allFightPlayers = base.Game.GetAllFightPlayers();
 			Player player = base.Game.FindRandomPlayer();
 			int num = 0;

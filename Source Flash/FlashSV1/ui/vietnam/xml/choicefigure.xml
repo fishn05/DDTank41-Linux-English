@@ -32,10 +32,10 @@
     <component classname="com.pickgliss.ui.controls.BaseButton" stylename="choicefigure.ButtonGirl" backStyle="choicefigure.girlButtonAsset" x="586" y="362" />
     <!-- InputNickname -->
     <component classname="com.pickgliss.ui.text.FilterFrameText" stylename="choicefigure.InputNickName" textFormatStyle="choicefigure.StyleNickname" x="461" y="452" autoSize="none" width="170" height="30" type="input" text="" maxChars="14" />
-    <component classname="com.pickgliss.ui.text.FilterFrameText" stylename="choicefigure.InputTipName" textFormatStyle="choicefigure.inputTipnameII" x="471" y="450" autoSize="none" width="190" height="30" type="input" text="Nhập tên nhân vật" maxChars="14" />
+    <component classname="com.pickgliss.ui.text.FilterFrameText" stylename="choicefigure.InputTipName" textFormatStyle="choicefigure.inputTipnameII" x="471" y="450" autoSize="none" width="190" height="30" type="input" text="Choose a name" maxChars="14" />
     <component classname="com.pickgliss.ui.image.ScaleFrameImage" stylename="choicefigure.inputBgAsset" resourceLink="asset.choicefigure.inputBlueBg,asset.choicefigure.inputRedBg" x="449" y="442" />
     <!-- NicknameAvailable -->
-    <component classname="com.pickgliss.ui.text.FilterFrameText" stylename="choicefigure.NicknameAvailable" x="360" y="490" wordWrap="true" multiline="true" width="330" height="34" text="Có thể nhập ký tiếng anh hoặc số,độ dài không quá 14 ký tự" />
+    <component classname="com.pickgliss.ui.text.FilterFrameText" stylename="choicefigure.NicknameAvailable" x="360" y="490" wordWrap="true" multiline="true" width="330" height="34" text="Use up to 14 letters or digits" />
   </components>
   <bitmaps>
     <bitmapData resourceLink="asset.choicefigure.nickname_prompt" x="292" y="460" />

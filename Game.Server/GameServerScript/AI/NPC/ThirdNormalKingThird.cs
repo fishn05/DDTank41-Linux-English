@@ -277,12 +277,12 @@ public class ThirdNormalKingThird : ABrain
 
 	static ThirdNormalKingThird()
 	{
-		string_0 = new string[1] { "Tiếng gầm của mảnh hổ !!..." };
-		string_1 = new string[4] { "Nhìn có giống cái gì không?", "Ta ném!! Tá ném!!!!", "Giỏi thì né nữa đi.", "Bách phát bách trúng" };
-		string_2 = new string[1] { "Vũ điệu<br/>săn bắn...." };
-		string_3 = new string[3] { "Sức mạnh bộ tộc<br/>Hãy giúp ta!!!", "Ta muốn có nhiều sức mạnh!!!!", "Tiếp sức cho ta tiêu diệt kẻ thù..." };
-		string_4 = new string[3] { "Có đỡ được không?", "Bộ lạc hãy giúp ta", "Tiếp sức!!! Tiếp sức!!!!" };
-		string_5 = new string[3] { "Dám chọc giận ta à?", "Ta né, ta né!!!", "Đồ khốn nạn. Dám đánh ta!!" };
-		string_6 = new string[1] { "Muốn xem lợi hại của cổ họng của ta!" };
+		string_0 = new string[1] { "Hear the tiger roar!" };
+		string_1 = new string[4] { "Look familiar?", "Catch this! And this!", "Dodge that if you can!", "I never miss." };
+		string_2 = new string[1] { "The hunter's<br/>dance..." };
+		string_3 = new string[3] { "Power of the tribe,<br/>aid me!", "I need more power!", "Give me strength to crush them..." };
+		string_4 = new string[3] { "Can you block this?", "Tribe, come to my aid!", "More power! More power!" };
+		string_5 = new string[3] { "You dare provoke me?", "Dodged it! And again!", "How dare you hit me!" };
+		string_6 = new string[1] { "Want to hear me roar?" };
 	}
 }

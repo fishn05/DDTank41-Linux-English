@@ -69,7 +69,7 @@ public class GCGCT1164 : AMissionControl
 		livingConfig.IsFly = true;
 		simpleNpc_0 = base.Game.CreateNpc(int_2, 1920, 900, 1, -1, livingConfig);
 		simpleNpc_0.PlayMovie("stand", 1000, 0);
-		simpleNpc_0.Say("Chúng mình không muốn bị lây bệnh. Cứu!! Cứu!!", 0, 2000);
+		simpleNpc_0.Say("We don't want to catch the plague! Help!", 0, 2000);
 		simpleNpc_0.CallFuction(method_0, 4000);
 	}
 
@@ -81,15 +81,15 @@ public class GCGCT1164 : AMissionControl
 		physicalObj_1.PlayMovie("in", 2000, 0);
 		physicalObj_0.PlayMovie("out", 5000, 0);
 		physicalObj_1.PlayMovie("out", 5400, 0);
-		simpleBoss_0.Say("Định cứu gà con cuối cùng à? Không dễ vậy đâu.", 0, 6000);
+		simpleBoss_0.Say("Trying to save the last chick? Think again!", 0, 6000);
 		simpleBoss_0.PlayMovie("skill", 8000, 0);
-		simpleBoss_0.Say("Giỏi thì phá lá chắn bảo vệ của ta.", 0, 8000);
+		simpleBoss_0.Say("Break my shield if you can!", 0, 8000);
 		base.Game.SendObjectFocus(simpleNpc_0, 1, 9000, 0);
 		simpleNpc_0.PlayMovie("standB", 10000, 0);
 		simpleNpc_0.Config.CanTakeDamage = false;
-		simpleNpc_0.Say("Chết phải hạ những quả trứng thối mới phá vỡ được lá chắn", 0, 11000);
+		simpleNpc_0.Say("Destroy the rotten eggs to break the shield!", 0, 11000);
 		base.Game.SendObjectFocus(simpleBoss_0, 1, 13000, 0);
-		simpleBoss_0.Say("Đã đến thì đừng hòng đi. Ta sẽ nhốt hết vào lồng.", 0, 14000, 3000);
+		simpleBoss_0.Say("You're staying right here in my cage!", 0, 14000, 3000);
 	}
 
 	public override void OnNewTurnStarted()
@@ -137,7 +137,7 @@ public class GCGCT1164 : AMissionControl
 			int waitTimerLeft = base.Game.GetWaitTimerLeft();
 			base.Game.SendObjectFocus(simpleNpc_0, 1, waitTimerLeft + 500, 500);
 			simpleNpc_0.PlayMovie("out", waitTimerLeft + 1000, 0);
-			simpleNpc_0.Say("Nhanh phá lồng cứu chúng tôi với...", 0, waitTimerLeft + 1500, 3500);
+			simpleNpc_0.Say("Quick! Break the cage and save us!", 0, waitTimerLeft + 1500, 3500);
 			simpleNpc_0.Config.CanTakeDamage = true;
 		}
 	}

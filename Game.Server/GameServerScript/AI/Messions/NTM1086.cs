@@ -53,7 +53,7 @@ public class NTM1086 : AMissionControl
 		m_boss = base.Game.CreateBoss(bossID, 750, 420, -1, 1, "");
 		m_boss.FallFrom(750, 520, "fall", 0, 2, 1000);
 		m_boss.SetRelateDemagemRect(m_boss.NpcInfo.X, m_boss.NpcInfo.Y, m_boss.NpcInfo.Width, m_boss.NpcInfo.Height);
-		m_boss.Say("Đến đúng lúc lắm，ta đang chán đây！", 0, 4000);
+		m_boss.Say("Perfect timing. I was getting bored!", 0, 4000);
 		m_moive.PlayMovie("in", 6000, 0);
 		m_front.PlayMovie("in", 6000, 0);
 		m_moive.PlayMovie("out", 9000, 0);

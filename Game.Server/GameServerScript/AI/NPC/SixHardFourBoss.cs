@@ -42,7 +42,7 @@ public class SixHardFourBoss : ABrain
 
 	private PhysicalObj m_effectTop = null;
 
-	private static string[] m_turnChats = new string[2] { "Ngay cả Quốc Vương cũng không dám chọc giận Grace!", "Chết này!" };
+	private static string[] m_turnChats = new string[2] { "Even the king won't anger Grace!", "Take this!" };
 
 	public override void OnBeginSelfTurn()
 	{
@@ -191,7 +191,7 @@ public class SixHardFourBoss : ABrain
 
 	private void ReadNewsPapperAttack()
 	{
-		base.Body.Say("Dạo này tin tức hot nhỉ.", 0, 0);
+		base.Body.Say("Big news lately, huh?", 0, 0);
 		base.Body.PlayMovie("beatC", 500, 0);
 		if (base.Body.Direction == -1)
 		{
@@ -205,10 +205,10 @@ public class SixHardFourBoss : ABrain
 
 	private void AllAttack()
 	{
-		base.Body.Say("Đưa tôi 1 cái mic.", 0, 0);
+		base.Body.Say("Give me 1 microphones.", 0, 0);
 		base.Body.CallFuction(CreateGlobalAttackEffect, 2500);
 		base.Body.RangeAttacking(base.Body.X - 10000, base.Body.X + 10000, "cry", 9500, directDamage: false);
-		base.Body.Say("Ôi! Sống rồi, lương tháng này có rồi.", 0, 9000);
+		base.Body.Say("I made it! I'll get paid this month!", 0, 9000);
 		base.Body.PlayMovie("beatE", 9000, 800);
 		base.Body.PlayMovie("standA", 10000, 0);
 	}
@@ -229,7 +229,7 @@ public class SixHardFourBoss : ABrain
 
 	private void JumpAndAttack()
 	{
-		base.Body.Say("Đường đang thi công, phải đi đường vòng.", 0, 0);
+		base.Body.Say("Road work ahead. Take a detour.", 0, 0);
 		base.Body.PlayMovie("beatD", 1500, 0);
 		base.Body.BoltMove(m_target.X, base.Body.Y, 3200);
 		base.Body.RangeAttacking(base.Body.X - 200, base.Body.X + 200, "cry", 4500, directDamage: false);
@@ -266,7 +266,7 @@ public class SixHardFourBoss : ABrain
 	private void DrinkPowerJuice()
 	{
 		base.Body.ChangeDirection(m_target, 0);
-		base.Body.Say("Chất kích thích à? Ta cũng muốn thử!", 0, 0);
+		base.Body.Say("Stimulants? Let me try!", 0, 0);
 		base.Body.PlayMovie("inX", 1000, 5300);
 		base.Body.CallFuction(CreateChild, 5300);
 	}
@@ -374,7 +374,7 @@ public class SixHardFourBoss : ABrain
 		}
 		if (list.Count > 0)
 		{
-			base.Body.Say("Ôi! Đã quá...............", 0, 0);
+			base.Body.Say("Oh, that feels good...", 0, 0);
 			base.Body.PlayMovie("xixue", 0, 2000);
 			list[0].SetHidden(state: true);
 			list[0].BoltMove(0, 0, 0);

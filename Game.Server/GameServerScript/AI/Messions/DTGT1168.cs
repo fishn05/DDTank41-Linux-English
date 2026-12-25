@@ -22,7 +22,7 @@ public class DTGT1168 : AMissionControl
 
 	private int m_fanID = 6134;
 
-	private static string[] m_shootedChat = new string[2] { "Ây da!", "Ai cho phép mang vũ khí vào đâyy!" };
+	private static string[] m_shootedChat = new string[2] { "Ouch!", "Who let you bring weapons in here?!" };
 
 	public override int CalculateScoreGrade(int score)
 	{

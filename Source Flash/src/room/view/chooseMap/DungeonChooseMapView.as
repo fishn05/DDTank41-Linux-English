@@ -33,6 +33,8 @@ package room.view.chooseMap
    import ddt.view.ShineSelectButton;
    import flash.display.Bitmap;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.geom.Point;
@@ -148,8 +150,56 @@ package room.view.chooseMap
          super();
          this.initView();
          this.initEvents();
+         this.installEnglishSelectorCaptions();
       }
       
+      private var _englishSelectorCaptions:Array = [];
+
+      private function installEnglishSelectorCaptions() : void
+      {
+         this.addEnglishSelectorCaption(this,"Room Type",7,0,113,23,13);
+         this.addEnglishSelectorCaption(this,"Dungeon",151,0,103,23,13);
+         this.addEnglishSelectorCaption(this,"Room Name",7,30,72,24,12);
+         this.addEnglishSelectorCaption(this,"Password",7,63,72,22,12);
+         this.addEnglishSelectorCaption(this,"Choose Dungeon",15,100,200,25,14);
+         this.addEnglishSelectorCaption(this,"Difficulty",15,409,180,25,14);
+         this.addEnglishSelectorCaption(this._mapTypBtn_n,"Normal",3,3,127,24,13);
+         this.addEnglishSelectorCaption(this._mapTypBtn_s,"Special",3,3,127,24,13);
+         this.addEnglishSelectorCaption(this._mapTypBtn_a,"Advanced",3,3,127,24,13);
+         this.addEnglishSelectorCaption(this._easyBtn,"Easy",4,4,104,25,14);
+         this.addEnglishSelectorCaption(this._normalBtn,"Normal",4,4,104,25,14);
+         this.addEnglishSelectorCaption(this._hardBtn,"Hard",4,4,104,25,14);
+         this.addEnglishSelectorCaption(this._heroBtn,"Heroic",4,4,104,25,14);
+         this.addEnglishSelectorCaption(this._bossBtn,"Boss Only",-110,0,110,26,13);
+      }
+
+      private function addEnglishSelectorCaption(target:Sprite, label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : void
+      {
+         var pane:Sprite = new Sprite();
+         pane.mouseEnabled = false;
+         pane.mouseChildren = false;
+         pane.graphics.lineStyle(1,0xD6A655);
+         pane.graphics.beginFill(0x593513);
+         pane.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         pane.graphics.endFill();
+         pane.x = left;
+         pane.y = top;
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.embedFonts = false;
+         field.mouseEnabled = false;
+         field.selectable = false;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.y = Math.max(0,(captionHeight - size * 1.4) / 2);
+         field.text = label;
+         pane.addChild(field);
+         target.addChild(pane);
+         this._englishSelectorCaptions.push(pane);
+      }
+
       private function initView() : void
       {
          var _loc3_:DungeonMapItem = null;
@@ -544,14 +594,14 @@ package room.view.chooseMap
             this._preViewLoader.removeEventListener(LoaderEvent.COMPLETE,this.__onPreViewComplete);
             this._preViewLoader = null;
          }
-         this._preViewLoader = LoaderManager.Instance.creatLoader("image/map/10000/samll_map.png",BaseLoader.BITMAP_LOADER);
+         this._preViewLoader = LoaderManager.Instance.creatLoader(PathManager.SITE_MAIN + "image/map/10000/samll_map.png",BaseLoader.BITMAP_LOADER);
          this._preViewLoader.addEventListener(LoaderEvent.COMPLETE,this.__onPreViewComplete);
          LoaderManager.Instance.startLoad(this._preViewLoader);
          if(this._titleLoader != null)
          {
             this._titleLoader.removeEventListener(LoaderEvent.COMPLETE,this.__onTitleComplete);
          }
-         this._titleLoader = LoaderManager.Instance.creatLoader("image/map/10000/icon.png",BaseLoader.BITMAP_LOADER);
+         this._titleLoader = LoaderManager.Instance.creatLoader(PathManager.SITE_MAIN + "image/map/10000/icon.png",BaseLoader.BITMAP_LOADER);
          this._titleLoader.addEventListener(LoaderEvent.COMPLETE,this.__onTitleComplete);
          LoaderManager.Instance.startLoad(this._titleLoader);
          this._dungeonDescriptionTxt.text = LanguageMgr.GetTranslation("tank.manager.selectDuplicate");
@@ -830,6 +880,12 @@ package room.view.chooseMap
       
       public function dispose() : void
       {
+         for each(var englishCaption:Sprite in this._englishSelectorCaptions)
+         {
+            ObjectUtils.disposeObject(englishCaption);
+         }
+         this._englishSelectorCaptions = [];
+
          var _loc1_:DungeonMapItem = null;
          this.removeEvents();
          for each(_loc1_ in this._maps)

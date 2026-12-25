@@ -10,7 +10,7 @@ public class FourTerrorShortNpc : ABrain
 
 	private SimpleBoss m_barrelBoss;
 
-	private static readonly string[] NormalSay = new string[5] { "Thằng khốn nạn nào quăng mình ra đây thế này?", "Đây là đâu? Sao nóng thế?", "Tại sao mình lại ở đây nhỉ?", "Chuyện gì đang xảy ra vậy?", "Thật không thể hiểu nổi!" };
+	private static readonly string[] NormalSay = new string[5] { "Who threw me out here?!", "Where am I? Why is it so hot?", "Why am I here?", "What's happening?", "I don't understand!" };
 
 	public override void OnBeginNewTurn()
 	{

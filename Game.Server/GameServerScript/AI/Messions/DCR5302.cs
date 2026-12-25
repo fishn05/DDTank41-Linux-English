@@ -122,7 +122,7 @@ public class DCR5302 : AMissionControl
 	{
 		m_helper = base.Game.CreateNpc(npcHelperId, 1022, 828, 0, 1, "standB", null);
 		base.Game.SendObjectFocus(m_helper, 1, 1000, 0);
-		m_helper.Say("Ê, hãy nếm thử sức mạnh này!", 0, 2000);
+		m_helper.Say("Try this for size!", 0, 2000);
 		m_helper.PlayMovie("beatA", 2000, 0);
 		base.Game.SendObjectFocus(m_npcBottom, 1, 4000, 0);
 		m_npcBottom.PlayMovie("beatA", 5000, 0);

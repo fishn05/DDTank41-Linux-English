@@ -84,29 +84,29 @@
 	</components>
 	
 	<customLanguage>
-		<custom stylename="ok" value="Xác nhận"/>
-		<custom stylename="cancel" value="Hủy bỏ"/>
-		<custom stylename="close" value="Đóng"/>
+		<custom stylename="ok" value="Confirm"/>
+		<custom stylename="cancel" value="Cancel"/>
+		<custom stylename="close" value="Close"/>
 		<custom stylename="times.magazineTitle" value="Bouncing tiempos"/>
-		<custom stylename="times.CurrentDateText" value="Năm{0}Tháng{1}Ngày{2}"/>
-		<custom stylename="times.NextEditionDateText" value="Giờ:Năm{0}Tháng{1}Ngày{2}"/>
-		<custom stylename="times.CurrentEditionText" value="Giai đoạn đầu {0}"/>
-		<custom stylename="times.CategoryName_0" value="弹弹新闻"/>
-		<custom stylename="times.CategoryName_1" value="活动速递"/>
-		<custom stylename="times.CategoryName_2" value="奇趣观园"/>
-		<custom stylename="times.CategoryName_3" value="同人漫馆"/>
-		<custom stylename="times.Editor" value="编辑：{0}"/>
-		<custom stylename="times.LinkTo" value="链接至："/>
-		<custom stylename="times.Category" value="第{0}栏目"/>
-		<custom stylename="times.Page" value="第{0}页"/>
-		<custom stylename="times.LoadInfoErrorMsg" value="加载时报信息失败"/>
-		<custom stylename="times.CreateXMLDoc" value="生成XML文件"/>
-		<custom stylename="times.UploadFiles" value="上传文件"/>
-		<custom stylename="times.NoFileCanBeUpload" value="目前没有文件需要上传"/>
-		<custom stylename="times.InfoNotSeyYet" value="信息不全,无法生成xml文件"/>
-		<custom stylename="times.DailyFrameTitle" value="sưu tập ngày" />
-		<custom stylename="times.DailyInstruction1" value="双倍经验卡 × 60分钟"/>
-		<custom stylename="times.DailyInstruction2" value="惊喜宝箱 × 1"/>
+		<custom stylename="times.CurrentDateText" value="{0}-{1}-{2}"/>
+		<custom stylename="times.NextEditionDateText" value="Date: {0}-{1}-{2}"/>
+		<custom stylename="times.CurrentEditionText" value="First issue {0}"/>
+		<custom stylename="times.CategoryName_0" value="DDTank News"/>
+		<custom stylename="times.CategoryName_1" value="Events"/>
+		<custom stylename="times.CategoryName_2" value="Fun Corner"/>
+		<custom stylename="times.CategoryName_3" value="Community Comics"/>
+		<custom stylename="times.Editor" value="Editor: {0}"/>
+		<custom stylename="times.LinkTo" value="Link to:"/>
+		<custom stylename="times.Category" value="Section {0}"/>
+		<custom stylename="times.Page" value="Page {0}"/>
+		<custom stylename="times.LoadInfoErrorMsg" value="Failed to load the news"/>
+		<custom stylename="times.CreateXMLDoc" value="Generate XML"/>
+		<custom stylename="times.UploadFiles" value="Upload file"/>
+		<custom stylename="times.NoFileCanBeUpload" value="No files to upload"/>
+		<custom stylename="times.InfoNotSeyYet" value="Missing information. Cannot generate XML."/>
+		<custom stylename="times.DailyFrameTitle" value="Collection day" />
+		<custom stylename="times.DailyInstruction1" value="Double EXP Card x 60 min"/>
+		<custom stylename="times.DailyInstruction2" value="Surprise Chest x 1"/>
 	</customLanguage>
 	
 	<bitmaps>

@@ -32,7 +32,7 @@ namespace Game.Server.GameRoom.Handle
                 {
                     if (player.MainWeapon == null)
                     {
-                        Player.SendMessage(eMessageType.SYS_NOTICE, "Có thành viên hoặc khán giả không mang vũ khí, không thể bắt đầu!");
+                        Player.SendMessage(eMessageType.SYS_NOTICE, "A player or spectator has no weapon equipped. The game cannot start.");
                         //player.SendMessage(eMessageType.SYS_NOTICE, "Không mang vũ khí, không thể bắt đầu!");
                         Player.CurrentRoom.IsPlaying = false;
                         Player.CurrentRoom.SendCancelPickUp();
@@ -40,7 +40,7 @@ namespace Game.Server.GameRoom.Handle
                     }
                     if (player.isPlayerWarrior() && currentRoom.RoomType != eRoomType.Freedom)
                     {
-                        Player.SendMessage(eMessageType.SYS_NOTICE, "Có thành viên là tài khoản thi đấu, không thể bắt đầu.");
+                        Player.SendMessage(eMessageType.SYS_NOTICE, "A competition account is in the room. The game cannot start.");
                         Player.CurrentRoom.IsPlaying = false;
                         Player.CurrentRoom.SendCancelPickUp();
                         return true;
@@ -57,7 +57,7 @@ namespace Game.Server.GameRoom.Handle
                 
                 if (currentRoom.RoomType == eRoomType.FightLab && !Player.IsFightLabPermission(currentRoom.MapId, currentRoom.HardLevel))
                 {
-                    Player.SendMessage("Lỗi không thể tham gia.");
+                    Player.SendMessage("Unable to join the match.");
                     flag = true;
                 }
 
@@ -76,7 +76,7 @@ namespace Game.Server.GameRoom.Handle
                         {
                             foreach (GamePlayer p in players)
                             {
-                                p.SendMessage(string.Format("Yêu cầu chủ phòng có vé để tham gia!"));
+                                p.SendMessage(string.Format("The room host needs an entry ticket."));
                                 return true;
                             }
                         }

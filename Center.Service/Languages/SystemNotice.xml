@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <list>
-  <item id="1" notice="Giờ Vàng bắt đầu lúc [12:30 - 13:30] và [19:30 - 20:30] mỗi ngày."/>
-  <item id="2" notice="Boss Thế Giới bắt đầu lúc [19:30 - 20:30] vào thứ 2,4,6."/>
-  <item id="3" notice="Hút Gà bắt đầu lúc [13:00 - 14:00] vào thứ 3,5,7."/>
+  <item id="1" notice="Golden Hour runs daily from [12:30 - 13:30] and [19:30 - 20:30]."/>
+  <item id="2" notice="World Boss runs from [19:30 - 20:30] on Mondays, Wednesdays and Fridays."/>
+  <item id="3" notice="Chicken Grab runs from [13:00 - 14:00] on Tuesdays, Thursdays and Saturdays."/>
 </list>

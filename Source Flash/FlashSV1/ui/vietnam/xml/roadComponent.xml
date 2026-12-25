@@ -86,7 +86,7 @@
 			type="flash.text.TextFormat"/>
 		<set stylename="PFormat_30" args="Arial,14,0xffff00,true,,,,,center" type="flash.text.TextFormat"/>
 	</sets>
-	<shaderFilters mainpath="filters/" perRate="10" pbjLoadError="加载滤镜文件失败" pbjLoadSuccess="加载滤镜文件成功" pbjLoading="正在加载滤镜文件 {progress}"></shaderFilters>
+	<shaderFilters mainpath="filters/" perRate="10" pbjLoadError="Failed to load filters" pbjLoadSuccess="Filters loaded" pbjLoading="Loading filters {progress}"></shaderFilters>
 		
 	<components>
 		<!-- DropList -->

@@ -11,7 +11,7 @@ public class NewTrainingBoss25002 : ABrain
 
 	private static Random random = new Random();
 
-	private static string[] listChat = new string[3] { "Ý! Bị đánh đến vầy sao！", "Chỉ là một đứa nhóc mà mạnh vậy sao?!", "Ta đến báo thù đây, cẩn thận！" };
+	private static string[] listChat = new string[3] { "How did I get beaten so badly?", "How can a kid be this strong?!", "I'm back for revenge! Watch out!" };
 
 	public override void OnBeginSelfTurn()
 	{

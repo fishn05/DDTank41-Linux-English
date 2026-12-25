@@ -30,30 +30,30 @@ namespace Game.Logic.Cmd
                 }
 
                 List<String> randomText1 = new List<string>(new[] {
-                    "Nhớ nyc quá ta~",
-                    "Xin game nhé!",
-                    "Đào nhẹ cái nè",
-                    "Bắn như vậy mà đòi thắng à?",
-                    "T1 vô địch",
-                    "Nhìn ta mà học hỏi nè!",
-                    "Chơi ăn gian quá điiii",
-                    "Hụt rồi bạn à",
-                    "Mạnh vậy ta",
-                    "Thua nè",
-                    "Non quá đi thoy",
+                    "Missing my ex again...",
+                    "Let me win this one!",
+                    "Just digging a little.",
+                    "You expect to win with that aim?",
+                    "T1 are the champions!",
+                    "Watch and learn!",
+                    "That hardly seems fair!",
+                    "You missed!",
+                    "That was a strong hit!",
+                    "Looks like a loss.",
+                    "Still learning, huh?",
                 });
 
                 List<String> randomText2 = new List<string>(new[] {
-                    "Thoát game đi tôi không muốn hành hạ bạn đâu",
-                    "Chấp vậy rồi mà...",
-                    "Kết thúc trận này đi thoy",
-                    "CYRUS muôn năm!!!",
-                    "Ax Bruh",
-                    "Bình tĩnh người anh em, chúng ta có thể giảng hoà không",
-                    "Chán thế bạn ơi",
-                    "Phía bên kia đã có người iu chưa 😘",
-                    "Adu vjp",
-                    "Sợ quá cơ",
+                    "You can leave if you need a break.",
+                    "Even with a head start...",
+                    "Time to finish this match.",
+                    "CYRUS forever!",
+                    "Bruh...",
+                    "Easy there! Can we call a truce?",
+                    "Come on, keep it interesting!",
+                    "Anyone on that team single?",
+                    "Now that was impressive!",
+                    "So scary!",
                 });
 
                 Random rand = new Random();

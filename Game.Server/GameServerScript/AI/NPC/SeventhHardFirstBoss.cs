@@ -15,15 +15,15 @@ public class SeventhHardFirstBoss : ABrain
 
 	private Player target;
 
-	private static string[] BeatSay = new string[3] { "Bắn trứng siêu cấp!", "Ta ị vào mặt mi!!!!", "Đỡ tuyệt chiêu tào tháo của ta." };
+	private static string[] BeatSay = new string[3] { "Super Egg Shot!", "Incoming droppings!", "Face my ultimate attack!" };
 
-	private static string[] BeatASay = new string[3] { "Ta ném ngươi thối mặt", "Trứng thối tới đây!", "Cái này vô mặt phê lắm nha." };
+	private static string[] BeatASay = new string[3] { "I'll make you stink!", "Rotten eggs incoming!", "Right in the face!" };
 
-	private static string[] BeatBSay = new string[3] { "Ta cào rách mặt ngươi", "Cào!!! Cào!!!", "Đỡ chiêu gà bới này." };
+	private static string[] BeatBSay = new string[3] { "I'll scratch your face!", "Scratch! Scratch!", "Try my chicken scratch!" };
 
-	private static string[] KillSay = new string[2] { "Tới đây làm gì?", "Ngu kinh. Ngu éo tả." };
+	private static string[] KillSay = new string[2] { "Why are you here?", "Unbelievable! What a fool!" };
 
-	private static string[] DieSay = new string[5] { "Thôi thôi té gấp", "Dữ vãi chuồn thôi", "Tụi nó mạnh quá em chuồn trước nhé", "Mấy chụy ở lại mạnh khỏe e chuồn.", "Chết, quá dữ. Chuồn gấp!!!!" };
+	private static string[] DieSay = new string[5] { "Time to run!", "Too fierce! I'm out!", "They're too strong. I'm leaving!", "Take care, girls! I'm off!", "Too dangerous! Run!" };
 
 	public override void OnBeginSelfTurn()
 	{

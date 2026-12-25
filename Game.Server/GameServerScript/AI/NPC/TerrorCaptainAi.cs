@@ -201,12 +201,12 @@ public class TerrorCaptainAi : ABrain
 
 	static TerrorCaptainAi()
 	{
-		string_0 = new string[3] { "Đại địa <br/> chấn .... <br/> chấn ......", "Các ngươi đang tự tìm tới cái chết đấy!", "Siêu động đất bất khả chiến bại <br/> ...... GRR ... GRR ......" };
-		LkMwUjCyBdy = new string[2] { "Coi anh bắn nè.", "Vỡ mặt này!" };
-		string_1 = new string[3] { "Xuống đi ngục đi cưng!", "Ngươi nghĩ có thể đánh bại ta?", "Luyện thêm đi trước khi đòi đánh bại ta" };
-		tjrwUdKicnO = new string[2] { "Vệ binh! <br/> bảo vệ! ! ", "Các em, Gà! <br/> giúp tôi!" };
-		string_2 = new string[3] { "Ôi đệch ...", "Dám bắn ta à GRRR ...", "Rát quá, ta không tha thứ!!!" };
-		string_3 = new string[3] { "Bắn ta à? Thử đi, <br/> bắn vào ta đi!", "Lên cao nào! Nhảy cao nào!", "Cao! <br/> lên cao nào!" };
-		yaDwUaLefQB = new string[4] { "Ngươi nghĩ lại gần ta mà sống sót à?", "Một thằng ngu lao vào chỗ chết", "Tới gần ta làm gì hả?", "Trẻ ranh chưa tới tuổi chạm vào mông ta!!!" };
+		string_0 = new string[3] { "The earth...<br/>shakes...<br/>and shakes!", "You're asking for trouble!", "Unstoppable earthquake!<br/>Grr... Grr..." };
+		LkMwUjCyBdy = new string[2] { "Watch this shot!", "Right in the face!" };
+		string_1 = new string[3] { "Enjoy the underworld, darling!", "Think you can defeat me?", "Get some more practice first!" };
+		tjrwUdKicnO = new string[2] { "Guards!<br/>Protect me!", "Chickens!<br/>Help me!" };
+		string_2 = new string[3] { "Oh no...", "You shot me? Grrr...", "That burns! You'll pay!" };
+		string_3 = new string[3] { "Shoot me? Go on,<br/>give it a try!", "Up you go! Jump higher!", "Higher!<br/>Even higher!" };
+		yaDwUaLefQB = new string[4] { "Think you can survive this close to me?", "Another fool rushing to his doom.", "Why come so close?", "Keep your hands off me, kid!" };
 	}
 }

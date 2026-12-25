@@ -20,9 +20,9 @@ public class KT1121 : AMissionControl
 
 	private PhysicalObj m_front;
 
-	private static string[] KillPlayerChat = new string[3] { "Ah, mặt tôi .....", "Ặc, giáp trụ xinh đẹp của mình đã bị trầy rồi.....", "Ui za, đau quá !" };
+	private static string[] KillPlayerChat = new string[3] { "Ah, my face...", "You scratched my beautiful armor!", "Ouch! That hurts!" };
 
-	private static string[] AngryChat = new string[1] { "Ah, của tôi hết đừng lấy！" };
+	private static string[] AngryChat = new string[1] { "It's mine! Hands off!" };
 
 	public override int CalculateScoreGrade(int score)
 	{
@@ -62,7 +62,7 @@ public class KT1121 : AMissionControl
 		m_front = base.Game.Createlayer(1131, 150, "font", "game.asset.living.AntQueenAsset", "out", 1, 1);
 		boss = base.Game.CreateBoss(bossID, 1316, 444, -1, 1, "");
 		boss.SetRelateDemagemRect(-42, -200, 84, 194);
-		boss.Say(LanguageMgr.GetTranslation("Hộp là của tôi, con tôi, miễn là tôi có thể thấy là của tôi!"), 0, 200, 0);
+		boss.Say(LanguageMgr.GetTranslation("The box is mine! Everything I see is mine!"), 0, 200, 0);
 		m_moive.PlayMovie("in", 6000, 0);
 		m_front.PlayMovie("in", 6100, 0);
 		m_moive.PlayMovie("out", 10000, 1000);

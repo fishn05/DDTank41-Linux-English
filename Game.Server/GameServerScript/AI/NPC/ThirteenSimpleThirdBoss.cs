@@ -28,11 +28,11 @@ public class ThirteenSimpleThirdBoss : ABrain
 
 	private int m_bloodHeal = 5000;
 
-	private string[] Chat_CallFriendAttacking = new string[4] { "Ngươi sẽ bị đè bẹp như thịt viên!", "Tự nhiên thèm thịt viên quá ta!", "Ngươi có muốn thành tờ giấy mỏng không?!", "Ái chà! Con mồi của ta!" };
+	private string[] Chat_CallFriendAttacking = new string[4] { "I'll squash you like a meatball!", "Suddenly I'm hungry for meatballs!", "Want to be as flat as paper?", "Well, well! My prey!" };
 
-	private string[] Chat_CallChoiceTarget = new string[3] { "Không sai! Chính là ngươi!", "Người tiếp theo sẽ là ngươi", "Ngươi. Chính ngươi đấy!!" };
+	private string[] Chat_CallChoiceTarget = new string[3] { "That's right! You!", "You're next!", "You! Yes, you!" };
 
-	private string[] Chat_CallFriendFucking = new string[5] { "Mi bị cái gì thế?", "Dior đang làm gì vậy!", "Ngươi muốn bị ta lột da hả???", "Này Quỷ khăn hồng, mi có để ý ta đang ở đó không vậy?", "Ngươi đang giúp bọn chúng hay giúp ta vậy?" };
+	private string[] Chat_CallFriendFucking = new string[5] { "What's wrong with you?", "What's Dior doing?!", "Want me to skin you alive?", "Pink Scarf Demon! Didn't you see me there?", "Whose side are you on?" };
 
 	public override void OnBeginSelfTurn()
 	{

@@ -36,9 +36,9 @@ public class GAH1374 : AMissionControl
 
 	private int direction;
 
-	private static string[] KillChat = new string[1] { "Tôi cuối cùng cũng thoát <br/> khỏi khống chế của <br/> Matthias, thật nhức đầu! " };
+	private static string[] KillChat = new string[1] { "I'm finally free <br/>of Matthias's control.<br/>My head is pounding!" };
 
-	private static string[] ShootedChat = new string[2] { "Ai ya, các bạn <br/> sao lại đánh tôi? <br/> Tôi làm gì ?... ", "Ui~đau quá, sao phải đánh nhau, mình phải chiến đấu ?" };
+	private static string[] ShootedChat = new string[2] { "Hey, why are you<br/>hitting me?<br/>What did I do?", "Ow! Why are we fighting? Do I have to fight?" };
 
 	public override int CalculateScoreGrade(int score)
 	{
@@ -82,7 +82,7 @@ public class GAH1374 : AMissionControl
 		m_king.FallFrom(m_king.X, 0, "", 0, 2, 2000);
 		m_king.SetRelateDemagemRect(-21, -87, 72, 59);
 		m_king.AddDelay(10);
-		m_king.Say(LanguageMgr.GetTranslation("Tất cả các bạn dân thường thấp hèn, dám tự tin trong cung điện của tôi!"), 0, 3000);
+		m_king.Say(LanguageMgr.GetTranslation("How dare you strut around my palace, peasants!"), 0, 3000);
 		m_kingMoive.PlayMovie("in", 9000, 0);
 		m_kingFront.PlayMovie("in", 9000, 0);
 		m_kingMoive.PlayMovie("out", 13000, 0);
@@ -130,7 +130,7 @@ public class GAH1374 : AMissionControl
 				m_secondKing.SetRect(-21, -87, 72, 59);
 			}
 			m_secondKing.SetRelateDemagemRect(-21, -87, 72, 59);
-			m_secondKing.Say(LanguageMgr.GetTranslation("Bạn tức giận tôi, tôi không tha thứ cho bạn!"), 0, 3000);
+			m_secondKing.Say(LanguageMgr.GetTranslation("You'll pay for making me angry!"), 0, 3000);
 			List<Player> allFightPlayers = base.Game.GetAllFightPlayers();
 			Player player = base.Game.FindRandomPlayer();
 			int num = 0;

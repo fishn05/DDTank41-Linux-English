@@ -67,14 +67,14 @@ namespace Game.Server.GameRoom.Handle
                                     break;
                             }
                             Player.MoneyDirect(price, IsAntiMult: false, false);
-                            Player.SendMessage("Vip càng cao giá càng giảm!");
+                            Player.SendMessage("Higher VIP levels receive a larger discount.");
                             RoomMgr.UpdateRoomGameType(Player.CurrentRoom, roomType, timeMode, (eHardLevel)hardLevel, levelLimits, mapId, password, roomname, isCrosszone, isOpenBoss, pic, currentFloor);
                             return true;
                         }
                         else
                         {
                             isOpenBoss = false; // mở thì xoá dòng này với dòng dưới và bỏ comment
-                            Player.SendMessage("Tíng năng này tạm thời đóng, bạn sẽ không bị trừ tiền");
+                            Player.SendMessage("This feature is temporarily unavailable. You will not be charged.");
                         }
                     }
                 }

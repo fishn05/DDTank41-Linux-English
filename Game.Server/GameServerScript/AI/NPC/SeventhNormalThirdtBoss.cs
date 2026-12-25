@@ -246,11 +246,11 @@ public class SeventhNormalThirdtBoss : ABrain
 
 	static SeventhNormalThirdtBoss()
 	{
-		string_0 = new string[1] { LanguageMgr.GetTranslation("Ddtank super là số 1") };
-		string_1 = new string[1] { LanguageMgr.GetTranslation("Anh em tiến lên !") };
-		string_2 = new string[1] { LanguageMgr.GetTranslation("Anh em tiến lên !") };
-		string_3 = new string[1] { LanguageMgr.GetTranslation("Ai giết được chúng sẻ được ban thưởng !") };
-		string_4 = new string[1] { LanguageMgr.GetTranslation("Ai giết được chúng sẻ được ban thưởng !") };
+		string_0 = new string[1] { LanguageMgr.GetTranslation("DDTank Super is number 1!") };
+		string_1 = new string[1] { LanguageMgr.GetTranslation("Forward, brothers!") };
+		string_2 = new string[1] { LanguageMgr.GetTranslation("Forward, brothers!") };
+		string_3 = new string[1] { LanguageMgr.GetTranslation("A reward for whoever defeats them!") };
+		string_4 = new string[1] { LanguageMgr.GetTranslation("A reward for whoever defeats them!") };
 		string_5 = new string[2]
 		{
 			LanguageMgr.GetTranslation("GameServerScript.AI.NPC.SimpleQueenAntAi.msg13"),

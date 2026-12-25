@@ -19,11 +19,11 @@ public class ThirdNormalKingSecond : ABrain
 
 	private List<PhysicalObj> phyStarList = new List<PhysicalObj>();
 
-	private static string[] AllAttackChat = new string[4] { "Kiếm thần!!! Kiếm thần!!", "Hãy đỡ tuyệt chiêu kiếm thần!!", "Kiếm thần!! Trợ giúp!!", "Kiếm thần đây. Hãy đỡ!!!!" };
+	private static string[] AllAttackChat = new string[4] { "Divine Sword! Divine Sword!", "Face the Divine Sword's ultimate strike!", "Divine Sword, help me!", "Here comes the Divine Sword!" };
 
-	private static string[] CallChat = new string[4] { "Vệ binh! <br/> bảo vệ! ! ", "Dũng sĩ bộ lạc đâu thể hiện đi!", "Đệ tử của ta đâu mau ra đây!!!", "Lính đâu ra giết bọn chúng." };
+	private static string[] CallChat = new string[4] { "Guards!<br/>Protect me!", "Tribal heroes, show your strength!", "Apprentices, come forth!", "Soldiers, destroy them!" };
 
-	private static string[] ShootCallChat = new string[4] { "Chạy à? Chạy nữa đi!!!", "Một phát chết 3 con gián.", "Trẻ trâu mà láo à?", "Lũ gà!!! Chết này." };
+	private static string[] ShootCallChat = new string[4] { "Run! Keep running!", "One shot, 3 bugs down.", "Getting cheeky, kid?", "You chickens are finished!" };
 
 	private SimpleBoss m_living;
 
@@ -82,14 +82,14 @@ public class ThirdNormalKingSecond : ABrain
 		else if (friendBoss != null && !friendBoss.IsLiving)
 		{
 			base.Body.PlayMovie("castA", 800, 0);
-			base.Body.Say("Anh trai ơi đừng đầu hàng.<br/>Em sẽ giúp anh hồi sinh!!!", 0, 1000);
+			base.Body.Say("Don't give up, big brother!<br/>I'll revive you!", 0, 1000);
 			((PVEGame)base.Game).SendObjectFocus(friendBoss, 1, 3000, 1000);
 			base.Body.CallFuction(ReviveFriendBoss, 5000);
 		}
 		else if (friendBoss != null && friendBoss.Blood <= friendBoss.NpcInfo.Blood / 10)
 		{
 			base.Body.PlayMovie("castA", 800, 0);
-			base.Body.Say("Các ngươi làm sao đủ khả năng đánh bại anh ta!!!", 0, 1000);
+			base.Body.Say("How could you beat my brother?!", 0, 1000);
 			((PVEGame)base.Game).SendObjectFocus(friendBoss, 1, 3500, 5000);
 			base.Body.CallFuction(RecoverFriendBlood, 4000);
 		}
@@ -112,7 +112,7 @@ public class ThirdNormalKingSecond : ABrain
 		base.Game.RemoveLiving(friendBoss.Id);
 		simpleBoss = ((PVEGame)base.Game).CreateBoss(friendBoss.NpcInfo.ID, friendBoss.X, friendBoss.Y, friendBoss.Direction, 1, "raise", livingConfig);
 		simpleBoss.SetRelateDemagemRect(simpleBoss.NpcInfo.X, simpleBoss.NpcInfo.Y, simpleBoss.NpcInfo.Width, simpleBoss.NpcInfo.Height);
-		simpleBoss.Say("Ta đã hồi sinh!!! Các ngươi phải chết.", 0, 3000);
+		simpleBoss.Say("I live again! Now you die!", 0, 3000);
 		friendBoss = simpleBoss;
 	}
 

@@ -107,7 +107,7 @@ public class NTM1085 : AMissionControl
 		m_boss = base.Game.CreateBoss(bossID, 850, 360, -1, 1, "");
 		m_boss.FallFrom(850, 410, "fall", 0, 2, 1000);
 		m_boss.SetRelateDemagemRect(m_boss.NpcInfo.X, m_boss.NpcInfo.Y, m_boss.NpcInfo.Width, m_boss.NpcInfo.Height);
-		m_boss.Say("Loài người kia，gặp phải ta là hên rồi！", 0, 6000);
+		m_boss.Say("You're lucky to meet me, human!", 0, 6000);
 		m_moive.PlayMovie("in", 9000, 0);
 		m_front.PlayMovie("in", 9000, 0);
 		m_moive.PlayMovie("out", 15000, 0);

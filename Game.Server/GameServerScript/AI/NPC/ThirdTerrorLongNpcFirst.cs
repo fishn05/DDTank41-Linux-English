@@ -150,7 +150,7 @@ public class ThirdTerrorLongNpcFirst : ABrain
 
 	static ThirdTerrorLongNpcFirst()
 	{
-		GrawYqScVhQ = new string[1] { LanguageMgr.GetTranslation("Anh em tiến lên !") };
+		GrawYqScVhQ = new string[1] { LanguageMgr.GetTranslation("Forward, brothers!") };
 		string_0 = new string[2]
 		{
 			LanguageMgr.GetTranslation("GameServerScript.AI.NPC.SimpleQueenAntAi.msg15"),

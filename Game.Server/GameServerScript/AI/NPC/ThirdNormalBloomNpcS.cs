@@ -10,7 +10,7 @@ public class ThirdNormalBloomNpcS : ABrain
 
 	private static Random random = new Random();
 
-	private static string[] AntChat = new string[4] { "Cẩn thận... chúng ta phải tiêu diệt tà thần", "Không được đầu hàng !", "Tôi sẽ tiếp cho các bạn sức mạnh！", "Chúng ta sẽ đẩy lùi bộ tộc tà thần！" };
+	private static string[] AntChat = new string[4] { "Careful... We must destroy the Evil God.", "Don't give up!", "I'll lend you my strength!", "We'll drive back the Evil God Tribe!" };
 
 	public override void OnBeginSelfTurn()
 	{
