@@ -82,7 +82,7 @@ namespace Tank.Web
             {
                 bool isGet = HttpMethods.IsGet(context.Request.Method);
                 using HttpRequestMessage request = new HttpRequestMessage(isGet ? HttpMethod.Get : HttpMethod.Head, target);
-                using HttpResponseMessage response = await http.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, context.RequestAborted);
+                using HttpResponseMessage response = await SendUpstream(request, relative, context.RequestAborted);
                 context.Response.StatusCode = (int)response.StatusCode;
                 if (!response.IsSuccessStatusCode)
                 {
@@ -108,9 +108,16 @@ namespace Tank.Web
 
                 if (cacheFile != null && response.StatusCode == System.Net.HttpStatusCode.OK)
                 {
-                    Directory.CreateDirectory(Path.GetDirectoryName(cacheFile));
-                    tempFile = cacheFile + "." + Guid.NewGuid().ToString("N") + ".part";
-                    cache = new FileStream(tempFile, FileMode.CreateNew, FileAccess.Write, FileShare.None, 81920, useAsync: true);
+                    try
+                    {
+                        Directory.CreateDirectory(Path.GetDirectoryName(cacheFile));
+                        tempFile = cacheFile + "." + Guid.NewGuid().ToString("N") + ".part";
+                        cache = new FileStream(tempFile, FileMode.CreateNew, FileAccess.Write, FileShare.None, 81920, useAsync: true);
+                    }
+                    catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
+                    {
+                        log.WarnFormat("Cannot cache {0}, serving directly: {1}", relative, ex.Message);
+                    }
                 }
 
                 long expected = response.Content.Headers.ContentLength ?? -1;
@@ -124,7 +131,16 @@ namespace Tank.Web
                         total += read;
                         if (cache != null)
                         {
-                            await cache.WriteAsync(buffer.AsMemory(0, read), context.RequestAborted);
+                            try
+                            {
+                                await cache.WriteAsync(buffer.AsMemory(0, read), context.RequestAborted);
+                            }
+                            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
+                            {
+                                DisposeCache(cache);
+                                cache = null;
+                                log.WarnFormat("Cache write failed for {0}, continuing response: {1}", relative, ex.Message);
+                            }
                         }
                         await context.Response.Body.WriteAsync(buffer.AsMemory(0, read), context.RequestAborted);
                     }
@@ -132,18 +148,27 @@ namespace Tank.Web
 
                 if (cache != null)
                 {
-                    await cache.FlushAsync();
-                    cache.Dispose();
-                    cache = null;
-                    if (expected < 0 || total == expected)
+                    try
                     {
-                        File.Move(tempFile, cacheFile, overwrite: true);
-                        tempFile = null;
-                        log.InfoFormat("Cached {0} ({1} bytes)", relative, total);
+                        await cache.FlushAsync();
+                        cache.Dispose();
+                        cache = null;
+                        if (expected < 0 || total == expected)
+                        {
+                            File.Move(tempFile, cacheFile, overwrite: true);
+                            tempFile = null;
+                            log.InfoFormat("Cached {0} ({1} bytes)", relative, total);
+                        }
+                        else
+                        {
+                            log.WarnFormat("Not caching {0}: got {1} of {2} bytes", relative, total, expected);
+                        }
                     }
-                    else
+                    catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
                     {
-                        log.WarnFormat("Not caching {0}: got {1} of {2} bytes", relative, total, expected);
+                        DisposeCache(cache);
+                        cache = null;
+                        log.WarnFormat("Could not finish caching {0}: {1}", relative, ex.Message);
                     }
                 }
             }
@@ -157,19 +182,49 @@ namespace Tank.Web
             }
             finally
             {
-                cache?.Dispose();
+                DisposeCache(cache);
                 if (tempFile != null)
                 {
                     try
                     {
                         File.Delete(tempFile);
                     }
-                    catch (IOException)
+                    catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
                     {
                     }
                 }
             }
             return true;
+        }
+
+        // Disk-cache failures must never interrupt an otherwise successful resource response.
+        private static void DisposeCache(FileStream stream)
+        {
+            try
+            {
+                stream?.Dispose();
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
+            {
+                log.WarnFormat("Could not close resource cache file: {0}", ex.Message);
+            }
+        }
+
+        // Legacy Windows clients use mixed casing. Some resource CDNs store only
+        // lowercase names. Preserve exact matches and retry lowercase only on 404.
+        private async Task<HttpResponseMessage> SendUpstream(HttpRequestMessage request, string relative,
+            System.Threading.CancellationToken cancellationToken)
+        {
+            HttpResponseMessage response = await http.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, cancellationToken);
+            string lowercase = relative.ToLowerInvariant();
+            if (response.StatusCode != System.Net.HttpStatusCode.NotFound || lowercase == relative)
+            {
+                return response;
+            }
+            response.Dispose();
+            Uri fallback = new Uri(upstream, lowercase + request.RequestUri.Query);
+            using HttpRequestMessage retry = new HttpRequestMessage(request.Method, fallback);
+            return await http.SendAsync(retry, HttpCompletionOption.ResponseHeadersRead, cancellationToken);
         }
 
         /// <summary>Cache location for a request path, or null when caching is off or the path escapes the folder.</summary>

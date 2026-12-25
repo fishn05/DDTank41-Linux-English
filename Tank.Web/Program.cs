@@ -89,7 +89,7 @@ namespace Tank.Web
             // load (a cheap 304 when unchanged), or they keep running an old build from their cache.
             ServeStatic(app, "/flash", settings.FlashRoot, contentTypes, revalidate: true);
             ServeStatic(app, "/resource", settings.ResourceRoot, contentTypes, serveUnknownFileTypes: true);
-            if (!string.IsNullOrEmpty(settings.ResourceUpstream) && !string.IsNullOrEmpty(settings.ResourceCacheRoot))
+            if (!string.IsNullOrEmpty(settings.ResourceCacheRoot))
             {
                 Directory.CreateDirectory(settings.ResourceCacheRoot);
                 ServeStatic(app, "/resource", settings.ResourceCacheRoot, contentTypes, serveUnknownFileTypes: true);
@@ -153,6 +153,13 @@ namespace Tank.Web
                 MapHandler(app, path, handler);
                 count++;
             }
+            // No survey is configured in this server. The legacy loader treats any
+            // successful response other than vote.xml as no active survey.
+            app.MapMethods("/Request/VoteSubmit.ashx", new[] { "GET", "POST" }, async context =>
+            {
+                context.Response.ContentType = "text/plain; charset=utf-8";
+                await context.Response.WriteAsync("0");
+            });
             // WebForms pages needed by the login flow, ported to handlers.
             MapHandler(app, "/Request/CreateLogin.aspx", typeof(CreateLoginPage));
             MapHandler(app, "/LoginGame.aspx", typeof(LoginGamePage));
