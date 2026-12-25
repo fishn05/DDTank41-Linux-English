@@ -72,10 +72,10 @@ public class BLTTAH1124 : AMissionControl
 		boss.SetRelateDemagemRect(boss.NpcInfo.X, boss.NpcInfo.Y, boss.NpcInfo.Width, boss.NpcInfo.Height);
 		base.Game.SendObjectFocus(king, 1, 2000, 0);
 		king.PlayMovie("call", 3000, 0);
-		king.Say("Chạy à? Định chạy đi đâu?", 0, 3300);
+		king.Say("Running away? Where to?", 0, 3300);
 		base.Game.SendObjectFocus(boss, 1, 6200, 0);
 		boss.PlayMovie("castA", 7000, 0);
-		boss.Say("Đại ca. Đây là vật tế cuối cùng rồi đấy!", 0, 7300);
+		boss.Say("Boss, this is the last sacrifice!", 0, 7300);
 		king.Delay++;
 		base.Game.SendFreeFocus(827, 534, 1, 10000, 0);
 		m_moive.PlayMovie("in", 10000, 0);

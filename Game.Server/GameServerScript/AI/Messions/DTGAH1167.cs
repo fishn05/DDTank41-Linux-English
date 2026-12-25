@@ -89,7 +89,7 @@ public class DTGAH1167 : AMissionControl
 	public override void OnStartGame()
 	{
 		base.OnStartGame();
-		m_trongtai.Say("Trong kỳ vận hội này chúng ta sẽ được chiêm ngưỡng sức mạnh của Quyền Vương và 4 đấu sĩ vô danh!", 1500, 0);
+		m_trongtai.Say("Watch the Boxing Champion take on 4 unknown fighters!", 1500, 0);
 		LivingConfig livingConfig = base.Game.BaseLivingConfig();
 		livingConfig.isShowBlood = false;
 		livingConfig.KeepLife = true;

@@ -105,7 +105,7 @@ public class WAS13004 : AMissionControl
 
 	private void ReadyToBomb(SimpleBoss simpleBoss)
 	{
-		simpleBoss.Say("Tưởng vậy là xong rồi ư? Bọn ta sẽ tiễn các ngươi xuống địa ngục!", 1, 1000);
+		simpleBoss.Say("Think it's over? We'll send you to the underworld!", 1, 1000);
 		simpleBoss.PlayMovie("die", 1900, 0);
 		simpleBoss.Die(2800);
 		foreach (Player allLivingPlayer in base.Game.GetAllLivingPlayers())

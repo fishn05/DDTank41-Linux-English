@@ -84,7 +84,7 @@ public class DCR5301 : AMissionControl
 		m_helper = base.Game.CreateNpc(helperId, 1287, 859, 0, 1, livingConfig);
 		base.Game.SendHideBlood(m_helper, 0);
 		base.Game.SendObjectFocus(m_helper, 1, 700, 0);
-		m_helper.Say("Haha, ta thích cái máy này!", 0, 2000);
+		m_helper.Say("Ha! I love this machine!", 0, 2000);
 		m_helper.MoveTo(1388, 867, "walk", 4000, StepAfterWalk);
 	}
 
@@ -186,8 +186,8 @@ public class DCR5301 : AMissionControl
 	{
 		m_helper = base.Game.CreateNpc(helperId, 243, 368, 0, 1);
 		base.Game.SendObjectFocus(m_helper, 1, 0, 500);
-		m_helper.Say("Đừng có để hắn trốn thoát.", 0, 1000);
-		m_helper.Say("Grrr. Máy bị các ngươi làm hư cmnr.", 0, 3000, 2000);
+		m_helper.Say("Don't let him escape!", 0, 1000);
+		m_helper.Say("Grrr! You broke my machine!", 0, 3000, 2000);
 	}
 
 	public override void OnShooted()

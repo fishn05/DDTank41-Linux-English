@@ -70,7 +70,7 @@ public class DCR5103 : AMissionControl
 		livingConfig.IsFly = true;
 		m_boss = base.Game.CreateBoss(bossId, 1000, 500, 1, 3, "", livingConfig);
 		m_boss.SetRelateDemagemRect(m_boss.NpcInfo.X, m_boss.NpcInfo.Y, m_boss.NpcInfo.Width, m_boss.NpcInfo.Height);
-		m_boss.Say("Ta đợi lâu lắm rồi!", 0, 1000);
+		m_boss.Say("I've waited so long for this!", 0, 1000);
 		m_kingMoive.PlayMovie("in", 4000, 0);
 		m_kingFront.PlayMovie("in", 4000, 0);
 		m_kingMoive.PlayMovie("out", 7000, 0);
@@ -115,7 +115,7 @@ public class DCR5103 : AMissionControl
 	private void CreateEffectEndGame()
 	{
 		m_tempBoss.ChangeDirection(1, 500);
-		m_tempBoss.Say("Thôi ta éo đùa nữa.", 0, 1000);
+		m_tempBoss.Say("Playtime's over.", 0, 1000);
 		m_tempBoss.PlayMovie("out", 1000, 0);
 		m_tempBoss.CallFuction(CreateNpcEndGame, 4000);
 	}
@@ -124,7 +124,7 @@ public class DCR5103 : AMissionControl
 	{
 		SimpleNpc simpleNpc = base.Game.CreateNpc(npcId4, 179, 552, 1, 1, "standC", base.Game.BaseLivingConfig());
 		simpleNpc.PlayMovie("cool", 1000, 0);
-		simpleNpc.Say("Thôi hãy rời khỏi đây mau. Chúa rồng đã sống lại rồi.", 0, 4000, 2000);
+		simpleNpc.Say("Get out of here! The Dragon Lord has risen!", 0, 4000, 2000);
 		base.Game.RemoveLiving(m_tempBoss.Id);
 	}
 

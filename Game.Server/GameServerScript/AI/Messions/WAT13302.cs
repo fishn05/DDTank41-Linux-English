@@ -96,11 +96,11 @@ public class WAT13302 : AMissionControl
 	private void method_2()
 	{
 		base.Game.SendObjectFocus(simpleNpc_0, 1, 3000, 0);
-		simpleNpc_0.Say("Có lẽ nào đây là giá phải trả cho nghi thức tà thần?", 0, 4000);
+		simpleNpc_0.Say("Is this the price of the evil ritual?", 0, 4000);
 		simpleNpc_0.PlayMovie("die", 6000, 0);
 		simpleNpc_0.CallFuction(method_3, 7700);
 		base.Game.SendObjectFocus(simpleBoss_1, 1, 8000, 0);
-		simpleBoss_1.Say("Các ngươi hãy đợi đấy. Ta sẽ còn quay lại..", 1, 9000);
+		simpleBoss_1.Say("Just you wait. I'll be back...", 1, 9000);
 		simpleBoss_1.PlayMovie("die", 12000, 3000);
 		simpleBoss_1.CallFuction(method_4, 13700);
 	}

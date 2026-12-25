@@ -23,9 +23,9 @@ public class GK1274 : AMissionControl
 
 	private PhysicalObj m_kingFront;
 
-	private static string[] KillChat = new string[3] { "Chỉ được zậy thôi sao ?", "Ai ya~đánh đau quá! Ah hahahaha ?", "A~cũng được lấm." };
+	private static string[] KillChat = new string[3] { "That's it?", "Ow! That hurt! Ha ha ha!", "Not bad!" };
 
-	private static string[] ShootedChat = new string[1] { "Tưởng thắng rồi sao ? Chưa kết thúc đâu! Tôi còn quay lại!" };
+	private static string[] ShootedChat = new string[1] { "Think you've won? I'll be back!" };
 
 	public override int CalculateScoreGrade(int score)
 	{

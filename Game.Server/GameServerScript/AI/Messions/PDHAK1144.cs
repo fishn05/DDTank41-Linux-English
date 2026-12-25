@@ -72,7 +72,7 @@ public class PDHAK1144 : AMissionControl
 		_mKing.PlayMovie("in", 2000, 0);
 		base.Game.SendObjectFocus(_mKing, 2, 2000, 3000);
 		_mKing.PlayMovie("standA", 9000, 0);
-		_mKing.Say("Ngọn lửa sôi sục đang cháy trong ta!", 0, 9200);
+		_mKing.Say("The flames rage inside me!", 0, 9200);
 		_mMoive.PlayMovie("in", 13000, 0);
 		_mFront.PlayMovie("in", 13200, 0);
 		_mMoive.PlayMovie("out", 16200, 0);
@@ -125,7 +125,7 @@ public class PDHAK1144 : AMissionControl
 	{
 		base.Game.RemoveLiving(_mKing.Id);
 		_mKing2.PlayMovie("born", 0, 0);
-		_mKing2.Say("<span class=\"red\">Thực sự là giận lắm rồi. Ta sẽ nghiền nát tất cả!</span>", 0, 200);
+		_mKing2.Say("<span class=\"red\">That's it! I'll crush you all!</span>", 0, 200);
 	}
 
 	public override int UpdateUIData()

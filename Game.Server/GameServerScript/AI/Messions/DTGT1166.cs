@@ -25,9 +25,9 @@ public class DTGT1166 : AMissionControl
 
 	private int captainID = 6114;
 
-	private static string[] KillChat = new string[2] { "Gửi cho bạn trở về nhà!", "Một mình, bạn có ảo tưởng có thể đánh bại tôi?" };
+	private static string[] KillChat = new string[2] { "Time to send you home!", "You think you can beat me alone?" };
 
-	private static string[] ShootedChat = new string[2] { " Đau ah! Đau ...", "Quốc vương vạn tuế ..." };
+	private static string[] ShootedChat = new string[2] { "Ow! That hurts...", "Long live the King..." };
 
 	public override int CalculateScoreGrade(int score)
 	{
@@ -74,8 +74,8 @@ public class DTGT1166 : AMissionControl
 		base.OnStartGame();
 		base.Game.Param2 = 0;
 		base.Game.SendLivingActionMapping(m_captain, "stand", "standC");
-		m_captain.Say("Rồi, bây giờ thì đồng đội chúng ta phải gắng sức vượt qua đội xanh.", 0, 1000, 5000);
-		m_captain.Say("Xuất phát nào!", 0, 5000);
+		m_captain.Say("Team, we have to beat the blue side!", 0, 1000, 5000);
+		m_captain.Say("Let's go!", 0, 5000);
 		m_captain.PlayMovie("go", 5500, 0);
 		CreateMember();
 	}

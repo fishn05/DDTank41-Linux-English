@@ -146,8 +146,8 @@ public class WAN13103 : AMissionControl
 
 	private void ClearAllBoss()
 	{
-		boss.Say("Đều là do ngươi quấy rối, hãy đi khỏi đây mau!", 1, 3000);
-		bossHelp.Say("Thật là ngốc, ngốc quá đi!", 1, 0);
+		boss.Say("You've caused enough trouble. Get out!", 1, 3000);
+		bossHelp.Say("What a fool!", 1, 0);
 		boss.PlayMovie("die", 3000, 0);
 		boss.Die(3000);
 		bossHelp.Die(3000);

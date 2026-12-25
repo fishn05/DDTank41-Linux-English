@@ -17,9 +17,9 @@ public class GT1172 : AMissionControl
 
 	private int npcID = 1109;
 
-	private static string[] KillChat = new string[2] { "Gửi cho bạn trở về nhà!", "Một mình, bạn có ảo tưởng có thể đánh bại tôi?" };
+	private static string[] KillChat = new string[2] { "Time to send you home!", "You think you can beat me alone?" };
 
-	private static string[] ShootedChat = new string[2] { " Đau ah! Đau ...", "Quốc vương vạn tuế ..." };
+	private static string[] ShootedChat = new string[2] { "Ow! That hurts...", "Long live the King..." };
 
 	public override int CalculateScoreGrade(int score)
 	{
@@ -60,7 +60,7 @@ public class GT1172 : AMissionControl
 		m_boss.FallFrom(m_boss.X, m_boss.Y, "", 0, 2, 2000);
 		m_boss.SetRelateDemagemRect(34, -35, 11, 18);
 		m_boss.AddDelay(10);
-		m_boss.Say("Dám xâm phạm địa bàn của ta, chờ chết!", 0, 6000);
+		m_boss.Say("Trespassers! Prepare to die!", 0, 6000);
 		m_boss.PlayMovie("call", 5900, 0);
 		m_moive.PlayMovie("in", 9000, 0);
 		m_boss.PlayMovie("weakness", 10000, 5000);

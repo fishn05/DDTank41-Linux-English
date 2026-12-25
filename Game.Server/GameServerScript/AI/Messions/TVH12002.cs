@@ -134,7 +134,7 @@ public class TVH12002 : AMissionControl
 		CrockBoss = base.Game.CreateBoss(BossID, 1728, 990, -1, 1, "");
 		CrockBoss.Properties3 = 0;
 		CrockBoss.SetRelateDemagemRect(CrockBoss.NpcInfo.X, CrockBoss.NpcInfo.Y, CrockBoss.NpcInfo.Width, CrockBoss.NpcInfo.Height);
-		CrockBoss.Say("Tuyệt đối không ai được đến gần bảo bối của ta nửa bước!", 0, 3000, 2000);
+		CrockBoss.Say("Nobody goes near my treasure!", 0, 3000, 2000);
 		physicalObj_0.PlayMovie("in", 6000, 0);
 		physicalObj_1.PlayMovie("in", 6000, 0);
 		physicalObj_0.PlayMovie("out", 11000, 0);

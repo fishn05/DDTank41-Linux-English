@@ -153,7 +153,7 @@ public class TVN12001 : AMissionControl
 		{
 			base.Game.SendObjectFocus(m_boss, 1, 1, 1);
 			m_boss.PlayMovie("die", 500, 500);
-			m_boss.Say("Không thể nào...", 0, 500);
+			m_boss.Say("Impossible...", 0, 500);
 			m_boss.CallFuction(Ending, 2000);
 		}
 		else if (base.Game.TurnIndex > base.Game.TotalTurn || base.Game.GetAllLivingPlayers().Count <= 0)

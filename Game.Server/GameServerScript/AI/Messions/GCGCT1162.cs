@@ -78,13 +78,13 @@ public class GCGCT1162 : AMissionControl
 	{
 		base.Game.SendObjectFocus(m_king, 1, 1000, 0);
 		m_king.PlayMovie("speak", 1500, 0);
-		m_king.Say("Loài người sao lại mò tới đây?", 0, 1500);
+		m_king.Say("Why are humans here?", 0, 1500);
 		base.Game.SendObjectFocus(boss, 1, 4000, 0);
 		boss.PlayMovie("speak", 4500, 0);
-		boss.Say("Không cần biết. Tiêu diệt bọn chúng!", 0, 4500);
+		boss.Say("Who cares? Destroy them!", 0, 4500);
 		base.Game.SendObjectFocus(king, 1, 8000, 0);
 		king.PlayMovie("speak", 8500, 0);
-		king.Say("Bây giờ bọn ngươi bỏ chạy còn kịp đó.", 0, 8500, 1500);
+		king.Say("There's still time to run.", 0, 8500, 1500);
 	}
 
 	public override void OnNewTurnStarted()

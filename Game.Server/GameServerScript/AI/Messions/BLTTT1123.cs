@@ -68,7 +68,7 @@ public class BLTTT1123 : AMissionControl
 		base.OnStartGame();
 		m_bossBorn = base.Game.CreateBoss(m_bornBossID, 210, 444, 1, 0, "");
 		m_bossBorn.FallFrom(m_bossBorn.X, m_bossBorn.Y, "", 0, 0, 2000);
-		m_bossBorn.Say("Các ngươi hết đường thoát rồi, giữ những tên này làm vật tế! Ngư...", 0, 1800, 1500);
+		m_bossBorn.Say("No escape! Keep them for the sacrifice...", 0, 1800, 1500);
 		m_bossBorn.PlayMovie("castA", 3000, 0);
 		m_bossBorn.CallFuction(CreateBoss, 4200);
 		m_bossBorn.CallFuction(CreateNPC, 4200);
@@ -86,7 +86,7 @@ public class BLTTT1123 : AMissionControl
 		m_dauThan = base.Game.CreateBoss(m_dauthanID, 1100, 444, -1, 1, "born", livingConfig);
 		m_dauThan.SetRelateDemagemRect(m_dauThan.NpcInfo.X, m_dauThan.NpcInfo.Y, m_dauThan.NpcInfo.Width, m_dauThan.NpcInfo.Height);
 		m_dauThan.FallFrom(m_dauThan.X, m_dauThan.Y, "", 0, 0, 1000, null);
-		m_dauThan.Say(LanguageMgr.GetTranslation("Tôi sẽ dẫn các cậu phá vòng vây, nhưng cần năng lượng!"), 0, 2500, 2000);
+		m_dauThan.Say(LanguageMgr.GetTranslation("I'll break through the siege, but I need energy!"), 0, 2500, 2000);
 		base.Game.SendLivingActionMapping(m_dauThan, "renew", "nothing");
 	}
 

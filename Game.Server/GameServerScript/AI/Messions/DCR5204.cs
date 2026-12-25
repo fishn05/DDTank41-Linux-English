@@ -94,7 +94,7 @@ public class DCR5204 : AMissionControl
 		m_npcHelper = base.Game.CreateBoss(npcHelperId1, 190, 250, 1, 2, "", livingConfig);
 		m_npcHelper.Delay++;
 		base.Game.SendHideBlood(m_npcHelper, 0);
-		m_npcHelper.Say("Đừng sợ. Đã có ta ở đây.", 0, 3000, 2000);
+		m_npcHelper.Say("Don't worry. I'm here.", 0, 3000, 2000);
 	}
 
 	private void EffectCuiPao()

@@ -92,7 +92,7 @@ public class DTGAH1165 : AMissionControl
 		m_boss = base.Game.CreateNpc(bossID, 345, 860, 1, 1, "", livingConfig);
 		m_boss.PlayMovie("standC", 0, 0);
 		m_boss.PlayMovie("go", 1000, 0);
-		m_boss.Say("Ô ! Ngưới mới à, chắc bạn không biết quy tắc ở đây.", 0, 0);
+		m_boss.Say("New here? You must not know the rules.", 0, 0);
 		m_boss.CallFuction(NextAttack2, 4000);
 		m_boss.CallFuction(NextAttack, 5000);
 	}

@@ -57,7 +57,7 @@ public class AC30004 : AMissionControl
 		livingConfig.IsWorldBoss = true;
 		boss = base.Game.CreateBoss(bossID, 1379, 681, -1, 1, "", livingConfig);
 		boss.SetRelateDemagemRect(boss.NpcInfo.X, boss.NpcInfo.Y, boss.NpcInfo.Width, boss.NpcInfo.Height);
-		boss.Say(LanguageMgr.GetTranslation("Chào mừng bạn đến với Boss Thế Giới được dev bởi CYRUS Team"), 0, 200, 0);
+		boss.Say(LanguageMgr.GetTranslation("Welcome to the World Boss by Cyrus Team!"), 0, 200, 0);
 		List<Player> allFightPlayers = base.Game.GetAllFightPlayers();
 		foreach (Player item in allFightPlayers)
 		{
