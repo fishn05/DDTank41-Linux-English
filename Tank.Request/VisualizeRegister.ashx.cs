@@ -120,7 +120,7 @@ namespace Tank.Request
                         }
                         else
                         {
-                            message = LanguageMgr.GetTranslation("!string.IsNullOrEmpty(name) && !");
+                            message = LanguageMgr.GetTranslation("Tank.Request.VisualizeRegister.Fail1");
                         }
 
                     }

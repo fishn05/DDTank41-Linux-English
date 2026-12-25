@@ -18,6 +18,8 @@ package register.view
    import com.pickgliss.utils.ObjectUtils;
    import flash.display.Loader;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.events.ErrorEvent;
    import flash.events.Event;
    import flash.net.URLRequest;
@@ -189,7 +191,7 @@ package register.view
          event.loader.removeEventListener(LoaderEvent.COMPLETE,this.__onCheckNicknameComplete);
          event.loader.removeEventListener(LoaderEvent.COMPLETE,this.__onEnterGameCheckNicknameComplete);
          event.loader.removeEventListener(LoaderEvent.LOAD_ERROR,this.__onLoadCheckNickError);
-         throw new ErrorEvent("加载失败",false,false,"加载昵称检查失败\n" + event.loader.url);
+         throw new ErrorEvent("Loading failed",false,false,"Could not check character name.\n" + event.loader.url);
       }
       
       private function __onLoadServerListComplete(event:LoaderEvent) : void
@@ -205,7 +207,7 @@ package register.view
       {
          event.loader.removeEventListener(LoaderEvent.COMPLETE,this.__onLoadServerListComplete);
          event.loader.removeEventListener(LoaderEvent.LOAD_ERROR,this.__onServerListLoadError);
-         throw new ErrorEvent("加载失败",false,false,"加载服务器列表失败\n" + event.loader.url);
+         throw new ErrorEvent("Loading failed",false,false,"Could not load the server list.\n" + event.loader.url);
       }
       
       private function __onStartupComplete(event:Event) : void
@@ -276,10 +278,39 @@ package register.view
          getDefinitionByName("Loading").sendTo360Agent(RegisterState.config,RegisterState.user,3);
       }
       
+      // The stock labels are part of the button artwork. Keep input on the
+      // original controls and draw English captions in the same stage space.
+      private function caption(label:String, px:int, py:int, w:int, h:int, size:int, fill:uint, ink:uint) : void
+      {
+         var panel:Sprite = new Sprite();
+         panel.mouseEnabled = false;
+         panel.mouseChildren = false;
+         panel.graphics.beginFill(fill);
+         panel.graphics.drawRoundRect(0,0,w,h,10,10);
+         panel.graphics.endFill();
+         panel.x = px;
+         panel.y = py;
+         var field:TextField = new TextField();
+         field.defaultTextFormat = new TextFormat("Arial",size,ink,true,false,false,null,null,"center");
+         field.selectable = false;
+         field.width = w;
+         field.height = h;
+         field.text = label;
+         field.y = Math.floor((h - field.textHeight) / 2) - 2;
+         panel.addChild(field);
+         this._registerView.addChild(panel);
+      }
+
       private function initView() : void
       {
          this._registerView = ComponentFactory.Instance.creatCustomObject("register.view.RegisterView");
          addChild(this._registerView);
+         this.caption("Choose a character",30,47,271,64,25,0x12437B,0xFFFFFF);
+         this.caption("Male",342,379,61,42,17,0x07578B,0xFFFFFF);
+         this.caption("Female",633,379,65,42,16,0x97253F,0xFFFFFF);
+         this.caption("Name",314,451,131,34,21,0x102450,0xFFF2B0);
+         this.caption("New player",264,536,187,49,23,0x0D467C,0xFFFFFF);
+         this.caption("Returning player",507,536,236,49,23,0x0D467C,0xFFFFFF);
          if(!RegisterState.TrainerStandalone)
          {
             this.loader = new Loader();
@@ -351,7 +382,7 @@ package register.view
       
       private function __onLoadLoginError(evt:LoaderEvent) : void
       {
-         var alert:BaseAlerFrame = AlertManager.Instance.simpleAlert("Cảnh cáo","登录已失效，请重新登录","","",true,false,false,LayerManager.ALPHA_BLOCKGOUND);
+         var alert:BaseAlerFrame = AlertManager.Instance.simpleAlert("Warning","Your session expired. Please sign in again.","","",true,false,false,LayerManager.ALPHA_BLOCKGOUND);
          alert.addEventListener(FrameEvent.RESPONSE,this.onResponse);
       }
       
@@ -361,7 +392,7 @@ package register.view
          var xml:XML = new XML(evt.loader.content);
          if(xml.@value == "false")
          {
-            alert = AlertManager.Instance.simpleAlert("Cảnh cáo",xml.@message,"","",true,false,false,LayerManager.ALPHA_BLOCKGOUND);
+            alert = AlertManager.Instance.simpleAlert("Warning",xml.@message,"","",true,false,false,LayerManager.ALPHA_BLOCKGOUND);
             alert.addEventListener(FrameEvent.RESPONSE,this.onResponse);
          }
          else
@@ -373,7 +404,7 @@ package register.view
       
       private function __onCreatCharacterError(evt:LoaderEvent) : void
       {
-         var alert:BaseAlerFrame = AlertManager.Instance.simpleAlert("Cảnh cáo","注册形象失败","","",true,false,false,LayerManager.ALPHA_BLOCKGOUND);
+         var alert:BaseAlerFrame = AlertManager.Instance.simpleAlert("Warning","Could not create your character.","","",true,false,false,LayerManager.ALPHA_BLOCKGOUND);
          alert.addEventListener(FrameEvent.RESPONSE,this.onResponse);
       }
       

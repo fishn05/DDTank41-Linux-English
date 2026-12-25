@@ -234,9 +234,9 @@ namespace GameAdmin.Web
             return "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Tank Manager - Login</title>"
                 + "<link href=\"/Styles/Site.css\" rel=\"stylesheet\" type=\"text/css\" /></head><body>"
                 + "<div class=\"page\" style=\"padding:20px\"><h2>Tank Manager</h2>"
-                + (failed ? "<p style=\"color:#FF0000\">Sai mật khẩu.</p>" : "")
+                + (failed ? "<p style=\"color:#FF0000\">Incorrect password.</p>" : "")
                 + "<form method=\"post\" action=\"/login\"><input type=\"hidden\" name=\"ReturnUrl\" value=\"" + WebUtility.HtmlEncode(returnUrl ?? "") + "\" />"
-                + "<label>Mật khẩu: <input type=\"password\" name=\"password\" autofocus /></label> <input type=\"submit\" value=\"Đăng nhập\" />"
+                + "<label>Password: <input type=\"password\" name=\"password\" autofocus /></label> <input type=\"submit\" value=\"Sign in\" />"
                 + "</form></div></body></html>";
         }
 

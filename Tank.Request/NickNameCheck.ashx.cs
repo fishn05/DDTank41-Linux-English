@@ -30,9 +30,7 @@ namespace Tank.Request
             path += System.IO.Path.DirectorySeparatorChar;
             LanguageMgr.Setup(path);
             bool value = false;
-            //string message = "Name is Exist!";
-            //string message = LanguageMgr.GetTranslation("Tank.Request.NickNameCheck.Exist");
-            string message = LanguageMgr.GetTranslation(" Tên người chơi đã tồn tại");
+            string message = LanguageMgr.GetTranslation("Tank.Request.NickNameCheck.Exist");
             XElement result = new XElement("Result");
 
             try

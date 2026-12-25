@@ -20,14 +20,14 @@
 			body {
 				 margin: 0px auto;
             padding: 0px;
-            background-image:url(images/bg_all.jpg);
+            background: #102f57;
 			background-repeat: no-repeat;
 			background-position: center center;
 			}
 			#errorSummary {
 				text-align: center;
 				font-size: 18px;
-				color:green;
+				color: white;
 				padding-top: 300px;
 						}
 		</style>
@@ -72,11 +72,11 @@
     <body scroll="no">
 <script>
     window.onbeforeunload = function () {
-        return 'Bạn có chắc là muốn thoát không?';
+        return 'Are you sure you want to leave?';
     };
 </script>  
 	<div id="errorSummary" >
-      Đang tải game, vui lòng chờ trong giây lát!
+      Loading the game. Please wait...
 	  <br/><br/>
 	  <img alt=""  src="images/loading.gif" />
      </div>    
