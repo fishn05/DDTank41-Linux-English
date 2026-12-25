@@ -150,43 +150,43 @@
 	</components>
 	
 	<viewInfo>
-		<custom stylename="chatViewInfo.state_0" name="大厅" inputX="6" inputY="570" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_1" name="游戏" inputVisible="false" inputFaceEnabled="true" inputVisibleSwitchEnabled="true" inputX="280" inputY="453" outputLockEnabled="true" outputIsLock="true" outputBackground="3" outputContentFieldStyle="GAME_STYLE" outputChannel="0" outputX="3" outputY="117"/>
-		<custom stylename="chatViewInfo.state_2" name="工会"  inputX="18" inputY="541" outputBackground="2" outputX="12" outputY="408" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_3" name="婚礼房间列表" inputX="11" inputY="560" outputBackground="2" outputX="5" outputY="425"/>
-		<custom stylename="chatViewInfo.state_4" name="婚礼房间" inputFaceEnabled="true" inputX="11" inputY="560" outputLockEnabled="true" outputBackground="1" outputX="5" outputY="425"/>
-		<custom stylename="chatViewInfo.state_5" name="战斗房间" inputFaceEnabled="true" inputX="12" inputY="565"  outputBackground="2"  outputX="6" outputY="430" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_6" name="竞技房间列表"  inputX="12" inputY="565"  outputBackground="2" outputX="6" outputY="430" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_7" name="副本房间列表"   inputX="12" inputY="562" outputBackground="4"  outputX="6" outputY="427" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_8" name="战斗结束"  inputVisibleSwitchEnabled="true" inputX="280" inputY="480" outputLockEnabled="true" outputBackground="3" outputContentFieldStyle="GAME_STYLE" outputChannel="0" outputX="0" outputY="380"/>
-		<custom stylename="chatViewInfo.state_9" name="战斗加载"  inputX="4" inputY="571" outputBackground="5" outputX="-1" outputY="439"/>
-		<custom stylename="chatViewInfo.state_10" name="副本房间"  inputFaceEnabled="true" inputX="12" inputY="565"  outputBackground="2"  outputX="6" outputY="430"  outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_0" name="Lobby" inputX="6" inputY="570" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_1" name="Game" inputVisible="false" inputFaceEnabled="true" inputVisibleSwitchEnabled="true" inputX="280" inputY="453" outputLockEnabled="true" outputIsLock="true" outputBackground="3" outputContentFieldStyle="GAME_STYLE" outputChannel="0" outputX="3" outputY="117"/>
+		<custom stylename="chatViewInfo.state_2" name="Guild"  inputX="18" inputY="541" outputBackground="2" outputX="12" outputY="408" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_3" name="Wedding List" inputX="11" inputY="560" outputBackground="2" outputX="5" outputY="425"/>
+		<custom stylename="chatViewInfo.state_4" name="Wedding Room" inputFaceEnabled="true" inputX="11" inputY="560" outputLockEnabled="true" outputBackground="1" outputX="5" outputY="425"/>
+		<custom stylename="chatViewInfo.state_5" name="Battle Room" inputFaceEnabled="true" inputX="12" inputY="565"  outputBackground="2"  outputX="6" outputY="430" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_6" name="Arena List"  inputX="12" inputY="565"  outputBackground="2" outputX="6" outputY="430" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_7" name="Dungeon List"   inputX="12" inputY="562" outputBackground="4"  outputX="6" outputY="427" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_8" name="Battle Results"  inputVisibleSwitchEnabled="true" inputX="280" inputY="480" outputLockEnabled="true" outputBackground="3" outputContentFieldStyle="GAME_STYLE" outputChannel="0" outputX="0" outputY="380"/>
+		<custom stylename="chatViewInfo.state_9" name="Loading Battle"  inputX="4" inputY="571" outputBackground="5" outputX="-1" outputY="439"/>
+		<custom stylename="chatViewInfo.state_10" name="Dungeon Room"  inputFaceEnabled="true" inputX="12" inputY="565"  outputBackground="2"  outputX="6" outputY="430"  outputContentFieldStyle="NORMAL_STYLE"/>
 		<!-- 缺少11 -->
-		<custom stylename="chatViewInfo.state_12" name="我的公会"  inputX="13" inputY="537"  outputBackground="2" outputX="7" outputY="405" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_12" name="My Guild"  inputX="13" inputY="537"  outputBackground="2" outputX="7" outputY="405" outputContentFieldStyle="NORMAL_STYLE"/>
 		<!-- 缺少13 -->
-		<custom stylename="chatViewInfo.state_14" name="交友中心"  inputX="6" inputY="560" outputBackground="2" outputX="0" outputY="425"/>
-		<custom stylename="chatViewInfo.state_15" name="名人堂"  inputX="15" inputY="560" outputBackground="2" outputX="9" outputY="425"/>
+		<custom stylename="chatViewInfo.state_14" name="Friend Center"  inputX="6" inputY="560" outputBackground="2" outputX="0" outputY="425"/>
+		<custom stylename="chatViewInfo.state_15" name="Hall of Fame"  inputX="15" inputY="560" outputBackground="2" outputX="9" outputY="425"/>
 		<!-- 缺少16 -->
-		<custom stylename="chatViewInfo.state_17" name="大厅" inputX="6" inputY="570" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_17" name="Lobby" inputX="6" inputY="570" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
 		<!-- 目前没有温泉点券房 -->
-		<custom stylename="chatViewInfo.state_18" name="温泉点券房" inputFaceEnabled="true" inputX="6" inputY="569" outputBackground="1" outputX="0" outputY="434"/>
-		<custom stylename="chatViewInfo.state_19" name="温泉金币房"  inputFaceEnabled="true" inputX="6" inputY="569" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="434"/>
-		<custom stylename="chatViewInfo.state_20" name="新手战斗"/>
+		<custom stylename="chatViewInfo.state_18" name="Hot Springs (Coupons)" inputFaceEnabled="true" inputX="6" inputY="569" outputBackground="1" outputX="0" outputY="434"/>
+		<custom stylename="chatViewInfo.state_19" name="Hot Springs (Gold)"  inputFaceEnabled="true" inputX="6" inputY="569" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="434"/>
+		<custom stylename="chatViewInfo.state_20" name="Beginner Battle"/>
 		<!-- 缺少21 -->
-		<custom stylename="chatViewInfo.state_22" name="新手房间加载"  inputX="12" inputY="565" outputBackground="5" outputX="6" outputY="430" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_23" name="作战实验室"  inputX="12" inputY="548" outputBackground="2"  outputX="10" outputY="414" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_25" name="师徒神殿"  inputX="6" inputY="566" outputBackground="2" outputX="0" outputY="431" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_24" name="小游戏内"  inputFaceEnabled="564" inputX="8" inputY="567" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435"/>
-		<!--<custom stylename="chatViewInfo.state_26" name="小游戏大厅"  inputX="6" inputY="570" outputBackground="1" outputX="0" outputY="435"/>-->
-		<custom stylename="chatViewInfo.state_26" name="小游戏大厅" inputX="10" inputY="568" outputBackground="2" outputX="4" outputY="436" />
-		<custom stylename="chatViewInfo.state_27" name="大厅" inputX="6" inputY="570" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
-    	<custom stylename="chatViewInfo.state_28" name="世界boss房间" inputFaceEnabled="true" inputX="11" inputY="560" outputLockEnabled="true" outputBackground="1" outputX="5" outputY="425" />
-		<custom stylename="chatViewInfo.state_29" name="公会战场景" inputX="8" inputY="562" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>    	
-    	<custom stylename="chatViewInfo.state_30" name="农场探宝"  inputX="8" inputY="562" outputBackground="2" outputX="0" outputY="435"/>
-    	<custom stylename="chatViewInfo.state_31" name="超级大赢家" inputX="8" inputY="562" outputBackground="2" outputX="0" outputY="435"/>
-    	<custom stylename="chatViewInfo.state_32" name="捉虫大作战房间" inputFaceEnabled="true" inputX="8" inputY="562" outputBackground="4" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
-    	<custom stylename="chatViewInfo.state_33" name="家园"  inputX="8" inputY="562" outputLockEnabled="true" outputBackground="2" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
-		<custom stylename="chatViewInfo.state_34" name="房屋" inputVisible="false" inputFaceEnabled="true" inputVisibleSwitchEnabled="true" inputX="280" outputBackgroundVisible="false" inputY="453" outputLockEnabled="true" outputIsLock="true" outputBackground="3" outputContentFieldStyle="GAME_STYLE" outputChannel="0" outputX="3" outputY="117"/>
+		<custom stylename="chatViewInfo.state_22" name="Loading Tutorial"  inputX="12" inputY="565" outputBackground="5" outputX="6" outputY="430" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_23" name="Combat Lab"  inputX="12" inputY="548" outputBackground="2"  outputX="10" outputY="414" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_25" name="Academy"  inputX="6" inputY="566" outputBackground="2" outputX="0" outputY="431" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_24" name="Minigame"  inputFaceEnabled="564" inputX="8" inputY="567" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435"/>
+		<!--<custom stylename="chatViewInfo.state_26" name="Minigame Lobby"  inputX="6" inputY="570" outputBackground="1" outputX="0" outputY="435"/>-->
+		<custom stylename="chatViewInfo.state_26" name="Minigame Lobby" inputX="10" inputY="568" outputBackground="2" outputX="4" outputY="436" />
+		<custom stylename="chatViewInfo.state_27" name="Lobby" inputX="6" inputY="570" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_28" name="World Boss" inputFaceEnabled="true" inputX="11" inputY="560" outputLockEnabled="true" outputBackground="1" outputX="5" outputY="425" />
+		<custom stylename="chatViewInfo.state_29" name="Guild Battle" inputX="8" inputY="562" outputLockEnabled="true" outputBackground="1" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_30" name="Farm Treasure Hunt"  inputX="8" inputY="562" outputBackground="2" outputX="0" outputY="435"/>
+		<custom stylename="chatViewInfo.state_31" name="Big Winner" inputX="8" inputY="562" outputBackground="2" outputX="0" outputY="435"/>
+		<custom stylename="chatViewInfo.state_32" name="Bug Hunt" inputFaceEnabled="true" inputX="8" inputY="562" outputBackground="4" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_33" name="Home"  inputX="8" inputY="562" outputLockEnabled="true" outputBackground="2" outputX="0" outputY="435" outputContentFieldStyle="NORMAL_STYLE"/>
+		<custom stylename="chatViewInfo.state_34" name="House" inputVisible="false" inputFaceEnabled="true" inputVisibleSwitchEnabled="true" inputX="280" outputBackgroundVisible="false" inputY="453" outputLockEnabled="true" outputIsLock="true" outputBackground="3" outputContentFieldStyle="GAME_STYLE" outputChannel="0" outputX="3" outputY="117"/>
 	</viewInfo>
 
 	<bitmaps>

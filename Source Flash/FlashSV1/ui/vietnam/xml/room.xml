@@ -126,7 +126,7 @@
 		<custom classname="flash.geom.Rectangle" stylename="room.levelBtnPos1" x="19" y="153" width="283" height="419"/>
 		<custom classname="flash.geom.Rectangle" stylename="room.levelBtnPos2" x="112" y="352" width="0" height="0"/>
 		<custom classname="flash.geom.Rectangle" stylename="room.levelBtnPos3" x="47" y="227" width="407" height="0"/>
-		<custom classname="flash.geom.Rectangle" stylename="room.roomDescriptionTxtBg" x="285" y="27" width="285" height="60"/>
+		<custom classname="flash.geom.Rectangle" stylename="room.roomDescriptionTxtBg" x="315" y="27" width="255" height="60"/>
 		
 		<!--道具商店的TIP-->
 		<custom classname="ddt.command.StripTip" stylename="room.upRightPropTip" tipStyle="ddt.view.tips.OneLineTip" tipDirctions="0,2,7,3,4" width="200" height="23" x="16" y="73"/>
@@ -227,7 +227,7 @@
 		<component classname="com.pickgliss.ui.text.FilterFrameText" stylename="roomloading.nameTxt" textFormatStyle="frameTitleIITF" filterString="roomLoadingNameGF" width="101" height="20" x="93" y="11"/>
 		<component classname="com.pickgliss.ui.text.FilterFrameText" stylename="roomloading.progressTxt" textFormatStyle="roomloading.progressTF" filterString="P_g5" width="66" height="35" x="190" y="40"/>
 		<component classname="com.pickgliss.ui.text.FilterFrameText" stylename="roomloading.timerTxt" textFormatStyle="roomloading.timerTF" filterString="asset.room.timeTextGF" width="150" height="101" x="795" y="460"/>
-		<component classname="com.pickgliss.ui.text.FilterFrameText" stylename="asset.room.dungeonRoomModeDesTxt" textFormatStyle="asset.room.roomDesTF"  width="285" height="34" x="285" y="36"/>
+		<component classname="com.pickgliss.ui.text.FilterFrameText" stylename="asset.room.dungeonRoomModeDesTxt" textFormatStyle="asset.room.roomDesTF"  width="245" height="48" x="320" y="32"/>
 		<component classname="com.pickgliss.ui.text.FilterFrameText" stylename="assest.room.dungeonChooseMapDesTxt" textFormatStyle="room.MapDescriptionTF" wordWrap="true" type="dynamic" mouseEnabled="false"/>
 		<component classname="com.pickgliss.ui.text.FilterFrameText" stylename="assest.room.levelRangeTxt" textFormatStyle="asset.room.mapLevelRangeTF" filterString="asset.room.mapLevelRangeGF" wordWrap="false" type="dynamic" mouseEnabled="false" x="202" y="21" width="45" height="22" autoSize="center"/>
 		<component classname="com.pickgliss.ui.controls.container.VBox" stylename="asset.roomPlayerItem.iconContainer" x="134" y="52" spacing="4"/>
