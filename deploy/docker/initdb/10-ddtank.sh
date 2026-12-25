@@ -21,6 +21,10 @@ else
     done
   done
   sql < /ddtank/sql/fixes.sql
+  sql < /ddtank/sql/english-quests.sql
+  sql < /ddtank/sql/english-catalog.sql
+  sql < /ddtank/sql/english-maps.sql
+  sql < /ddtank/sql/english-server.sql
 fi
 
 password=$(printf '%s' "${DDTANK_DB_PASSWORD:?set DDTANK_DB_PASSWORD}" | sed "s/'/''/g; s/\\\\/\\\\\\\\/g")
