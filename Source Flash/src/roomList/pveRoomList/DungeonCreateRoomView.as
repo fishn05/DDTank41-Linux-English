@@ -26,6 +26,13 @@ package roomList.pveRoomList
          super();
       }
       
+      override protected function addEnglishRoomModeCaptions() : void
+      {
+         this.addEnglishRoomCaption("Dungeon",84,189,81,53,13);
+         this.addEnglishRoomCaption("Boss Battle",156,210,78,30,12);
+         this.addEnglishRoomCaption("Fight through multiple stages and defeat the final boss for a chance to earn rare rewards.",22,265,266,77,12,true);
+      }
+
       override protected function initContainer() : void
       {
          _alertInfo = new AlertInfo();

@@ -6,6 +6,8 @@
 # (https://github.com/jindrapetrik/jpexs-decompiler) and replaces the same class in the SWF.
 #
 # Patched classes:
+#   roomList.{pvpRoomList.RoomListBGView,pveRoomList.DungeonListBGView} add noninteractive English room-list captions.
+#   roomLoading.view.RoomLoadingView reports unfinished resources when match loading times out.
 #   phy.maps.Tile  crater brink masked with copyPixels instead of a BlendMode.ALPHA draw, which
 #                  Ruffle renders wrong (filled discs over every crater and broken walking).
 #   ddt.data.analyze.{ItemTemplete,ShopItem,ShopItemDisCount,ShopItemSort,InventoryItem}Analyzer
@@ -44,6 +46,12 @@ cd "$(dirname "$0")/.."
 FFDEC="${FFDEC:?set FFDEC to the path of ffdec.jar}"
 CLASSES=(
   phy.maps.Tile
+  roomLoading.view.RoomLoadingView
+  room.view.chooseMap.DungeonChooseMapView
+  roomList.pvpRoomList.RoomListBGView
+  roomList.pveRoomList.DungeonListBGView
+  roomList.pvpRoomList.RoomListCreateRoomView
+  roomList.pveRoomList.DungeonCreateRoomView
   ddt.data.analyze.ItemTempleteAnalyzer
   ddt.data.analyze.ShopItemAnalyzer
   ddt.data.analyze.ShopItemDisCountAnalyzer

@@ -20,6 +20,8 @@ package roomList.pvpRoomList
    import ddt.utils.FilterWordManager;
    import flash.display.Bitmap;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.events.KeyboardEvent;
    import flash.events.MouseEvent;
    import flash.ui.Keyboard;
@@ -64,8 +66,55 @@ package roomList.pvpRoomList
          super();
          this.initContainer();
          this.initEvent();
+         this.installEnglishRoomCaptions();
       }
       
+      protected var _englishRoomCaptions:Sprite;
+
+      protected function installEnglishRoomCaptions() : void
+      {
+         this._englishRoomCaptions = new Sprite();
+         this._englishRoomCaptions.mouseEnabled = false;
+         this._englishRoomCaptions.mouseChildren = false;
+         addChild(this._englishRoomCaptions);
+         this.addEnglishRoomCaption("Room Name",20,40,132,27,14);
+         this.addEnglishRoomCaption("Password",101,112,53,22,10);
+         this.addEnglishRoomCaption("Room Type",20,143,198,27,14);
+         this.addEnglishRoomCaption("OK",32,364,89,26,14);
+         this.addEnglishRoomCaption("Cancel",188,364,89,26,14);
+         this.addEnglishRoomModeCaptions();
+      }
+
+      protected function addEnglishRoomModeCaptions() : void
+      {
+         this.addEnglishRoomCaption("Practice",88,189,73,53,13);
+         this.addEnglishRoomCaption("Match",157,210,69,30,13);
+         this.addEnglishRoomCaption("Automatic matchmaking pairs you with an opponent. Play to earn battle rewards.",22,265,266,77,12,true);
+      }
+
+      protected function addEnglishRoomCaption(label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int, paragraph:Boolean = false) : void
+      {
+         this._englishRoomCaptions.graphics.lineStyle(1,0xD6A655);
+         this._englishRoomCaptions.graphics.beginFill(0x593513);
+         this._englishRoomCaptions.graphics.drawRoundRect(left,top,captionWidth,captionHeight,4,4);
+         this._englishRoomCaptions.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = paragraph ? "left" : "center";
+         field.defaultTextFormat = format;
+         field.embedFonts = false;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.multiline = true;
+         field.wordWrap = true;
+         field.x = left + 4;
+         field.y = top + (paragraph ? 6 : Math.max(2,(captionHeight - size * 1.4) / 2));
+         field.width = captionWidth - 8;
+         field.height = captionHeight - (field.y - top) - 2;
+         field.text = label;
+         this._englishRoomCaptions.addChild(field);
+      }
+
       protected function initContainer() : void
       {
          this._alertInfo = new AlertInfo();
@@ -210,6 +259,8 @@ package roomList.pvpRoomList
       
       override public function dispose() : void
       {
+         ObjectUtils.disposeObject(this._englishRoomCaptions);
+         this._englishRoomCaptions = null;
          NewHandContainer.Instance.clearArrowByID(ArrowType.WAIT_GAME);
          if(this._checkBox)
          {

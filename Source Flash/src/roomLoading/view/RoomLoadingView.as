@@ -361,6 +361,7 @@ package roomLoading.view
       {
          if(!this._selfFinish)
          {
+            trace("Match loading timed out:\n" + this._unloadedmsg);
             if(RoomManager.Instance.current.type == RoomInfo.MATCH_ROOM || RoomManager.Instance.current.type == RoomInfo.CHALLENGE_ROOM)
             {
                StateManager.setState(StateType.ROOM_LIST);
