@@ -202,9 +202,9 @@ public class ThirdHardKingFour : ABrain
 
 	private void method_5()
 	{
-		base.Body.Say("Thể xác ốm yếu này, đưa ta mượn tạm xem!", 0, 4000);
+		base.Body.Say("Let me borrow this frail body!", 0, 4000);
 		base.Body.MoveTo(761, 583, "walk", 5000);
-		base.Body.Say("Lửa địa ngục hãy cháy lên!!!", 0, 6000);
+		base.Body.Say("Blaze, hellfire!", 0, 6000);
 		base.Body.PlayMovie("beatC", 6000, 0);
 		Player[] allPlayers = base.Game.GetAllPlayers();
 		Player[] array = allPlayers;
@@ -225,7 +225,7 @@ public class ThirdHardKingFour : ABrain
 		LivingConfig livingConfig = ((PVEGame)base.Game).BaseLivingConfig();
 		livingConfig.CanTakeDamage = false;
 		simpleNpc_0 = ((PVEGame)base.Game).CreateNpc(int_2, 468, 555, 1, 1, livingConfig);
-		simpleNpc_0.Say("Lửa vĩnh cửu thật khó bị dập tắt. Hãy theo sát tôi, tôi sẽ làm giảm sức mạnh của chúng", 0, 1500, 3000);
+		simpleNpc_0.Say("Eternal flames are hard to extinguish. Stay close and I'll weaken them.", 0, 1500, 3000);
 		int_4 = 5;
 	}
 
@@ -273,12 +273,12 @@ public class ThirdHardKingFour : ABrain
 
 	static ThirdHardKingFour()
 	{
-		string_0 = new string[2] { "Tiếng gầm của hổ ...！", "Cảm nhận sự đau đớn của cổ họng！ " };
-		string_1 = new string[3] { "Lửa địa ngục...", "Tam nhị chân hỏa !", "Đốt ngươi chết luôn" };
-		string_2 = new string[2] { "Xem đây，<br/>Cây đậu đáng ghét!!", "Biến khỏi đây không ??" };
-		string_3 = new string[3] { "Thật nguy hiểm!!", "Ta không chịu thua ngươi đâu!", "Không bao giờ khuất phục." };
-		string_4 = new string[3] { "Dám đến gần ta, chết đi...", "Nhìn mặt mà ngu vãi!!!", "Ta dẫm cho nát bét!!!!" };
-		string_5 = new string[2] { "Chạy đường nào đây?", "Tìm chỗ mà núp đi nhé!!" };
-		string_6 = new string[1] { "Lửa bất diệt cháy bừng lên đi!" };
+		string_0 = new string[2] { "The tiger roars!", "Feel the force of my roar!" };
+		string_1 = new string[3] { "Hellfire...", "Sacred flame!", "Burn to ashes!" };
+		string_2 = new string[2] { "Take this,<br/>you pesky bean!", "Get out of here!" };
+		string_3 = new string[3] { "That was close!", "I won't lose to you!", "Never surrender." };
+		string_4 = new string[3] { "Come closer and perish...", "You look ridiculous!", "I'll stomp you flat!" };
+		string_5 = new string[2] { "Which way do I run?", "Find cover!" };
+		string_6 = new string[1] { "Eternal fire, blaze!" };
 	}
 }

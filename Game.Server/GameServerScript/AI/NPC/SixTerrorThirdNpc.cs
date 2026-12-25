@@ -66,7 +66,7 @@ public class SixTerrorThirdNpc : ABrain
 		{
 			if (simpleBoss.Properties1 == 1)
 			{
-				base.Body.Say("Sao mặt đỏ thế? Dùng chất kích thích à!", 0, 0);
+				base.Body.Say("Why so red? Taking stimulants?", 0, 0);
 				base.Body.PlayMovie("beat", 1000, 0);
 				((PVEGame)base.Game).SendGameFocus(simpleBoss, 3500, 0);
 				m_x = simpleBoss.X;
@@ -104,15 +104,15 @@ public class SixTerrorThirdNpc : ABrain
 			{
 			case 0:
 				player.Properties1 = 1;
-				base.Body.Say("<p class=\"red\">" + player.PlayerDetail.PlayerCharacter.NickName + "</p> đánh trọng tài là không được nha...", 0, 3500, 0);
+				base.Body.Say("<p class=\"red\">" + player.PlayerDetail.PlayerCharacter.NickName + "</p> No hitting the referee!", 0, 3500, 0);
 				break;
 			case 1:
 				player.Properties1 = 2;
-				base.Body.Say("<p class=\"red\">" + player.PlayerDetail.PlayerCharacter.NickName + "</p> đánh nữa ta đuổi cổ ra đó!", 0, 3500, 0);
+				base.Body.Say("<p class=\"red\">" + player.PlayerDetail.PlayerCharacter.NickName + "</p> Hit me again and you're out!", 0, 3500, 0);
 				break;
 			case 2:
 				player.Properties1 = 3;
-				base.Body.Say("<p class=\"red\">" + player.PlayerDetail.PlayerCharacter.NickName + "</p> chết này!", 0, 3500, 0);
+				base.Body.Say("<p class=\"red\">" + player.PlayerDetail.PlayerCharacter.NickName + "</p> Take that!", 0, 3500, 0);
 				((PVEGame)base.Game).SendGameFocus(player, 4500, 0);
 				player.Die(5000);
 				break;

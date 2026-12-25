@@ -11,7 +11,7 @@ public class NewTrainingNpc25001 : ABrain
 
 	private static Random random = new Random();
 
-	private static string[] listChat = new string[3] { "Biệt đội người máy, đang tiến đến", "Tiến lên nào các người máy A", "Chỉ là một tên nhóc, giết！" };
+	private static string[] listChat = new string[3] { "Robot squad approaching.", "Forward, Robot A squad!", "Just a kid. Attack!" };
 
 	public override void OnBeginSelfTurn()
 	{

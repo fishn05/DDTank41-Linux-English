@@ -14,7 +14,7 @@ public class ThirdTerrorBloomNpc : ABrain
 		{
 			m_canWin = true;
 			((PVEGame)base.Game).SendFreeFocus(base.Body.X, 400, 1, 0, 0);
-			base.Body.Say("Năng lượng đã đầy, nhớ bám chắc vào tôi!", 0, 6000, 2000);
+			base.Body.Say("Fully charged! Hold on tight!", 0, 6000, 2000);
 			base.Body.PlayMovie("die", 8000, 0);
 			base.Body.PlayMovie("grow", 10800, 0);
 			((PVEGame)base.Game).SendFreeFocus(base.Body.X, 400, 2, 10500, 0);

@@ -22,19 +22,19 @@ public class TwelveNormalFlyThirdBoss : ABrain
 
 	public List<SimpleNpc> Children = new List<SimpleNpc>();
 
-	private static string[] ElectricChat = new string[3] { "Nguồn điện từ 10 ngàn volt", "Điện từ trường cấp 10", "Cảm giác khó tả khi bị giựt điện phải không" };
+	private static string[] ElectricChat = new string[3] { "Electromagnetic power: 10 thousand volts!", "Electromagnetic field Lv10", "Quite a shock, isn't it?" };
 
-	private static string[] HoleChat = new string[2] { "Lỗ hổng không gian", "Lốc xoáy vũ trụ" };
+	private static string[] HoleChat = new string[2] { "Space Rift!", "Cosmic Vortex!" };
 
-	private static string[] DiamondChat = new string[2] { "Ăn này !!!!!!", "Hút này" };
+	private static string[] DiamondChat = new string[2] { "Take that!", "Get pulled in!" };
 
-	private static string[] VoltTakeChat = new string[2] { "Nếm thử chiêu này xem !!!", "Cận thận chứ" };
+	private static string[] VoltTakeChat = new string[2] { "Try this move!", "Careful!" };
 
-	private static string[] ShootedChat = new string[2] { "Hiha…", "Hello mấy bạn…" };
+	private static string[] ShootedChat = new string[2] { "Hee hee...", "Hello, friends..." };
 
-	private static string[] JumpChat = new string[3] { "Gì ó！", "Hello lại là mình đây！", "Ya hoo！" };
+	private static string[] JumpChat = new string[3] { "What's that?", "Hello, it's me again!", "Yahoo!" };
 
-	private static string[] KillAttackChat = new string[1] { "MrD！！" };
+	private static string[] KillAttackChat = new string[1] { "MRD!" };
 
 	public override void OnBeginSelfTurn()
 	{
@@ -98,7 +98,7 @@ public class TwelveNormalFlyThirdBoss : ABrain
 	private void ReadySockAttack()
 	{
 		base.Body.PlayMovie("beatA", 5800, 0);
-		base.Body.Say("Hãy chết đi !!!!", 1, 0);
+		base.Body.Say("Perish!", 1, 0);
 		base.Body.CallFuction(SockAttack, 5800);
 	}
 
@@ -117,7 +117,7 @@ public class TwelveNormalFlyThirdBoss : ABrain
 	private void ReadyDiamondAttack()
 	{
 		base.Body.PlayMovie("beatC", 5800, 0);
-		base.Body.Say("Hãy tiếp chiêu !!!!", 1, 0);
+		base.Body.Say("Face my attack!", 1, 0);
 		base.Body.CallFuction(DiamondAttack, 5800);
 	}
 

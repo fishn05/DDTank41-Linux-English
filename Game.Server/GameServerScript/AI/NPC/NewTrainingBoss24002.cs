@@ -43,7 +43,7 @@ public class NewTrainingBoss24002 : ABrain
 		if (m_attackTurn == 0)
 		{
 			m_attackTurn++;
-			base.Body.Say("Bay ra ngoài đi，núp trong đóa ko thịt được ta đâu！", 0, 3000);
+			base.Body.Say("Fly out here! You can't beat me from hiding!", 0, 3000);
 		}
 		else
 		{

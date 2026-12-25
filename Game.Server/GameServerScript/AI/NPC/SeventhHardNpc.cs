@@ -165,6 +165,6 @@ public class SeventhHardNpc : ABrain
 	static SeventhHardNpc()
 	{
 		random_0 = new Random();
-		string_0 = new string[8] { "Đừng để họ vượt qua !", "Cướp vũ khí của chúng mau lên", "Hạ hết vũ khí xuống!", "Tiêu diệt kẻ thù!", "Còn ngoan cố chúng tôi sẻ không tha", "Đối với chiến thắng đệm Boo! Brothers phí!", "Nhanh chóng tiêu diệt kẻ thù! ", "Với sức mạnh số 1! " };
+		string_0 = new string[8] { "Don't let them through!", "Quick, grab their weapons!", "Drop all weapons!", "Destroy the enemy!", "Keep resisting and we'll show no mercy.", "For victory! Charge, brothers!", "Quickly, defeat the enemy!", "With the power of number 1!" };
 	}
 }

@@ -17,15 +17,15 @@ public class TwelveNormalCrocodileBoss : ABrain
 
 	private PhysicalObj m_moive = null;
 
-	private static string[] AllAttackChat = new string[3] { "Xem các ngươi！！<br/>lợi hại như thế nào", "Lưỡi kiếm của ta！", "Nén không được đâu！！" };
+	private static string[] AllAttackChat = new string[3] { "Let's see<br/>how strong you are!", "My blade!", "No sneaking up on me!" };
 
-	private static string[] ShootChat = new string[3] { "让你知道什么叫百发百中！", "送你一个球~你可要接好啦", "你们这群无知的低等庶民" };
+	private static string[] ShootChat = new string[3] { "I'll show you perfect aim!", "Here's a ball! Catch it!", "You ignorant peasants!" };
 
-	private static string[] ShootedChat = new string[2] { "哎呀~~你们为什么要攻击我？<br/>我在干什么？", "噢~~好痛!我为什么要战斗？<br/>我必须战斗…" };
+	private static string[] ShootedChat = new string[2] { "Why are you attacking me?<br/>What am I doing?", "It hurts! Why must I fight?<br/>I must fight..." };
 
-	private static string[] AddBooldChat = new string[3] { "扭啊扭~<br/>扭啊扭~~", "哈利路亚~<br/>路亚路亚~~", "呀呀呀，<br/>好舒服啊！" };
+	private static string[] AddBooldChat = new string[3] { "Twist and turn!<br/>Twist and turn!", "Hallelujah!<br/>Hallelujah!", "Ahhh!<br/>That feels good!" };
 
-	private static string[] KillAttackChat = new string[1] { "君临天下！！" };
+	private static string[] KillAttackChat = new string[1] { "The king reigns supreme!" };
 
 	public override void OnBeginSelfTurn()
 	{
@@ -163,7 +163,7 @@ public class TwelveNormalCrocodileBoss : ABrain
 
 	public void CreateChild()
 	{
-		base.Body.Say("Lựu đạn đâu ra cho anh", 1, 0);
+		base.Body.Say("Bring me the grenades!", 1, 0);
 		base.Body.Direction = base.Game.FindlivingbyDir(base.Body);
 		base.Body.PlayMovie("beatD", 0, 1500);
 		int[] array = new int[4] { 450, 750, 1000, 1350 };

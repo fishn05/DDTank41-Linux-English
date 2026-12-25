@@ -137,10 +137,10 @@ public class NormalKingFirst : ABrain
 
 	static NormalKingFirst()
 	{
-		string_0 = new string[3] { "Coi bạn đỡ được bao lâu!", "Hạ vũ khí xuống!", "Xem nếu bạn có thể đủ khả năng, một số ít!！" };
-		string_1 = new string[3] { "Bách phát bách trúng!", "Gửi cho bạn một quả bóng - bạn phải chọn Vâng", "Đám người này chưa biết sợ!!" };
-		string_2 = new string[2] { "Ah ~ ~ Tại sao bạn tấn công? <br/> tôi đang làm gì?", "Oh ~ ~ nó thực sự đau khổ! Tại sao tôi phải chiến đấu? <br/> tôi phải chiến đấu ..." };
-		string_3 = new string[3] { "Xoắn ah xoay ~ <br/>xoắn ah xoay ~ ~ ~", "~ Hallelujah <br/>Luyaluya ~ ~ ~", "Yeah Yeah Yeah, <br/> để thoải mái!" };
-		string_4 = new string[1] { "Thánh thượng tới! !" };
+		string_0 = new string[3] { "Let's see how long you last!", "Drop your weapons!", "Let's see what you can handle!" };
+		string_1 = new string[3] { "Right on target!", "Here's a ball. Catch it!", "They still don't know fear!" };
+		string_2 = new string[2] { "Why are you attacking me?<br/>What am I doing?", "It hurts! Why am I fighting?<br/>I have to fight..." };
+		string_3 = new string[3] { "Twist and turn!<br/>Twist and turn!", "~ Hallelujah <br/>Luyaluya ~ ~ ~", "Yeah, yeah!<br/>That feels good!" };
+		string_4 = new string[1] { "His Majesty approaches!" };
 	}
 }

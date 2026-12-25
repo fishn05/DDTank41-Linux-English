@@ -202,11 +202,11 @@ public class HardKingLast : ABrain
 
 	static HardKingLast()
 	{
-		string_0 = new string[4] { "Nghiên cứu kỹ năng của tôi!", "Di chuyển mát mẻ!<br/>Bạn muốn tìm hiểu không?", "Chụi không nỗi!", "Bạn sẽ trả giá cho việc này! " };
-		string_1 = new string[1] { "Nào, <br/>cho thử sức mạnh của lựu đạn!" };
-		string_2 = new string[1] { "Bạn buộc tôi để lừa!" };
-		string_3 = new string[1] { "Bạn đến chết?" };
-		string_4 = new string[1] { "Chầu Diêm Vương!" };
-		string_5 = new string[2] { "Địa ngục là điểm đến duy nhất của bạn!", "Quá dễ bị tổn thương." };
+		string_0 = new string[4] { "Study my technique!", "Nice move!<br/>Want to learn it?", "I can't take it!", "You'll pay for this!" };
+		string_1 = new string[1] { "Come on,<br/>feel the grenade's power!" };
+		string_2 = new string[1] { "You forced my hand!" };
+		string_3 = new string[1] { "Come to meet your end?" };
+		string_4 = new string[1] { "Go meet your maker!" };
+		string_5 = new string[2] { "You're headed straight to the underworld!", "Too fragile." };
 	}
 }

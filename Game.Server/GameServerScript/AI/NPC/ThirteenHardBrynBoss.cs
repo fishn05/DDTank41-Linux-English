@@ -42,7 +42,7 @@ public class ThirteenHardBrynBoss : ABrain
 			if (m_targer.Y <= 620)
 			{
 				base.Body.CurrentDamagePlus = 15f;
-				base.Body.Say("Ngươi dám leo lên trên đó à? Chết đi!!!", 0, 2000);
+				base.Body.Say("You dare climb up there? Take this!", 0, 2000);
 				base.Body.PlayMovie("beatC", 3000, 0);
 				base.Body.BeatDirect(m_targer, "", 4000, 3, 1);
 			}
@@ -64,14 +64,14 @@ public class ThirteenHardBrynBoss : ABrain
 		if (base.Body.Properties1 != 1)
 		{
 			base.Body.CurrentDamagePlus = 2.3f;
-			base.Body.Say("Đậu xanh rau muống dám phá nghi lễ của ta.", 1, 2000);
+			base.Body.Say("How dare you ruin my ritual!", 1, 2000);
 			base.Body.PlayMovie("beatC", 3000, 0);
 			base.Body.RangeAttacking(base.Body.X - 10000, base.Body.X + 10000, "", 4000, directDamage: false);
 		}
 		else
 		{
 			base.Body.CurrentDamagePlus = 10f;
-			base.Body.Say("Hãy xem sức mạnh của tà thần đây. Đây mới chính là sức mạnh thực sự của ta.", 1, 1000);
+			base.Body.Say("Behold the Evil God's power! This is my true strength!", 1, 1000);
 			(base.Game as PVEGame).SendPlayersPicture(base.Body, 29, state: true);
 			(base.Game as PVEGame).SendPlayersPicture(base.Body, 30, state: true);
 			base.Body.CallFuction(method_2, 2000);
@@ -90,7 +90,7 @@ public class ThirteenHardBrynBoss : ABrain
 	private void method_11(List<Player> TKR579VXJvb19bSkrVo)
 	{
 		base.Body.CurrentDamagePlus = 1000f;
-		base.Body.Say("Chán sống hay sao mà đứng gần ta?", 1, 1000);
+		base.Body.Say("Standing that close? Feeling reckless?", 1, 1000);
 		base.Body.PlayMovie("beatC", 2000, 0);
 		foreach (Player item in TKR579VXJvb19bSkrVo)
 		{
@@ -113,7 +113,7 @@ public class ThirteenHardBrynBoss : ABrain
 
 	private void method_4()
 	{
-		base.Body.Say("Hãy mau thực hiện nghi thức cúng tế, sức mạnh tà thần sẽ thuộc về ta!", 1000, 3000);
+		base.Body.Say("Begin the sacrifice! The Evil God's power will be mine!", 1000, 3000);
 		base.Body.Properties1 = 0;
 		simpleBoss_0.Delay = base.Game.GetLowDelayTurn() - 1;
 	}

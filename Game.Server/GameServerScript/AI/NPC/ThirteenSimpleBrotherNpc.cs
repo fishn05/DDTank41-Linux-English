@@ -32,7 +32,7 @@ public class ThirteenSimpleBrotherNpc : ABrain
 	private void method_0()
 	{
 		base.Body.Properties1 = 0;
-		base.Body.Say("Tà thần vĩ đại, hãy ban sức mạnh của ngài cho chúng tôi!", 1, 1000);
+		base.Body.Say("Great Evil God, grant us your power!", 1, 1000);
 		base.Body.PlayMovie("walk", 2000, 0);
 		base.Body.BoltMove(1660, 485, 2500);
 		List<Player> list = new List<Player>();
@@ -66,7 +66,7 @@ public class ThirteenSimpleBrotherNpc : ABrain
 				allLivingPlayer2.AddEffect(new AddGuardTurnEffect(int_3, 2), 7000);
 			}
 			(base.Game as PVEGame).SendObjectFocus(simpleBoss_0, 0, 9000, 0);
-			simpleBoss_0.Say("Có chuyện gì vậy? Cúng tế bị sai cmnr.", 0, 10500, 2000);
+			simpleBoss_0.Say("What happened? The ritual went wrong!", 0, 10500, 2000);
 			base.Body.PlayMovie("walk", 8000, 0);
 			base.Body.BoltMove(1604, 594, 8500);
 			base.Body.CallFuction(method_1, 13000);
@@ -83,7 +83,7 @@ public class ThirteenSimpleBrotherNpc : ABrain
 	private void method_2()
 	{
 		base.Body.Properties1 = 1;
-		base.Body.Say("Lễ cúng tế sắp bắt đầu! Chúng ta sẽ có sức mạnh của tà thần! Hãy cố lên….", 1, 1000);
+		base.Body.Say("The ritual begins soon! Hold on until we gain the Evil God's power!", 1, 1000);
 		base.Body.PlayMovie("call", 1100, 4000);
 		base.Body.CallFuction(method_3, 3000);
 	}

@@ -19,13 +19,13 @@ public class ThirteenSimpleShadowBoss : ABrain
 
 	private int m_friendBoss = 13008;
 
-	private string[] Say_OpenLineDead = new string[3] { "Bọn mi còn nhớ ta không?", "Còn nhớ ta không? Ta trở về từ cõi chết đây!", "Lâu ngày không gặp, nhớ ta chứ?" };
+	private string[] Say_OpenLineDead = new string[3] { "Remember me?", "Remember me? I'm back from the dead!", "Long time no see. Miss me?" };
 
-	private string[] Say_DamageSingle = new string[5] { "Liệu có đỡ nổi không đây?", "Nếm thử cái này đi!", "Trước kia ở Vương Quốc Gà, các ngươi đã đánh bại bọn ta. Giờ thì đừng hòng nữa!", "Ngươi sẽ là mục tiêu của ta", "Liệu ngươi đỡ được không đây?" };
+	private string[] Say_DamageSingle = new string[5] { "Can you take this?", "Have a taste!", "You beat us in the Chicken Kingdom. Never again!", "You're my next target.", "Think you can block it?" };
 
-	private string[] Say_DamageGlobal = new string[4] { "Lũ khốn các ngươi phải chết hết", "Đừng mơ thắng được bọn ta", "Ngươi nghĩ ngươi đánh bại được ta à?", "Ta sẽ giết tất cả bọn khốn các ngươi" };
+	private string[] Say_DamageGlobal = new string[4] { "You're all going down!", "Dream on! You can't beat us!", "You think you can beat me?", "I'll finish every last one of you!" };
 
-	private string[] Say_Angry = new string[4] { "Ta chịu hết nổi rồi", "Ta nóng rồi đây!", "Ta chết các ngươi cũng phải chết!", "Đùa đủ rồi. Xem đây!" };
+	private string[] Say_Angry = new string[4] { "I've had enough!", "Now I'm angry!", "If I go down, you're coming with me!", "Enough games. Watch this!" };
 
 	private int m_lastBloodFriend = 0;
 
@@ -97,14 +97,14 @@ public class ThirteenSimpleShadowBoss : ABrain
 		int num = m_lastBloodFriend + m_lastBloodFriend / 100 * 10;
 		if (num >= base.Body.Blood)
 		{
-			base.Body.Say("Ta sẽ không tha thứ cho các ngươi đâu", 0, 1000);
+			base.Body.Say("I'll never forgive you!", 0, 1000);
 			base.Body.PlayMovie("die", 2000, 0);
 			base.Body.Die(5000);
 		}
 		else
 		{
 			base.Body.AddBlood(-num, 1);
-			base.Body.Say("Các ngươi nghĩ như vậy là đủ hạ gục ta à?", 0, 1000);
+			base.Body.Say("You think that's enough to beat me?", 0, 1000);
 			base.Body.PlayMovie("angry", 1000, 0);
 			base.Body.PlayMovie("beatC", 3000, 5000);
 			base.Body.CallFuction(DeadAllPlayers, 6000);
@@ -115,7 +115,7 @@ public class ThirteenSimpleShadowBoss : ABrain
 	{
 		if (base.Body.Properties1 == 1)
 		{
-			base.Body.Say("Hãy vĩnh biệt cuộc đời này đi lũ cờ hó.", 0, 2000);
+			base.Body.Say("Say goodbye, you mutts!", 0, 2000);
 			base.Body.PlayMovie("beatC", 2000, 5000);
 			base.Body.CallFuction(DeadAllPlayers, 5500);
 			base.Body.Die(5000);
@@ -123,7 +123,7 @@ public class ThirteenSimpleShadowBoss : ABrain
 		else
 		{
 			(base.Game as PVEGame).SendObjectFocus(friendBoss, 1, 1000, 0);
-			friendBoss.Say("Hãy vĩnh biệt cuộc đời này đi lũ cờ hó.", 0, 2000);
+			friendBoss.Say("Say goodbye, you mutts!", 0, 2000);
 			friendBoss.PlayMovie("beatC", 2000, 5000);
 			friendBoss.CallFuction(DeadAllPlayers, 5500);
 			friendBoss.Die(5000);

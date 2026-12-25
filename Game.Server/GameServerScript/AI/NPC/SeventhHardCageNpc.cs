@@ -34,6 +34,6 @@ public class SeventhHardCageNpc : ABrain
 	public override void OnDie()
 	{
 		base.OnDie();
-		base.Body.Say("Hoan hô được cứu rồi!!!", 0, 1000);
+		base.Body.Say("Hooray! We're saved!", 0, 1000);
 	}
 }

@@ -205,7 +205,7 @@ public class FiveNormalThirdBoss : ABrain
 		if (m_targer != null)
 		{
 			base.Body.ChangeDirection(m_targer, 500);
-			base.Body.Say("Bắt lại.. Ta cần bắt <span class=\"red\">" + m_targer.PlayerDetail.PlayerCharacter.NickName + "</span> nhốt lại.", 0, 1000);
+			base.Body.Say("Guards! Capture <span class=\"red\">" + m_targer.PlayerDetail.PlayerCharacter.NickName + "</span> and lock them up!", 0, 1000);
 			base.Body.PlayMovie("beatD", 3000, 0);
 			base.Body.CallFuction(method_10, 5000);
 		}
@@ -254,7 +254,7 @@ public class FiveNormalThirdBoss : ABrain
 
 	private void method_15()
 	{
-		base.Body.Say("Thôi ta éo đùa nữa.", 0, 500);
+		base.Body.Say("Playtime's over.", 0, 500);
 		base.Body.PlayMovie("out", 500, 0);
 		base.Body.CallFuction(method_16, 3500);
 	}
@@ -263,7 +263,7 @@ public class FiveNormalThirdBoss : ABrain
 	{
 		SimpleNpc simpleNpc = ((PVEGame)base.Game).CreateNpc(int_4, 0, 0, 1, 1, "standC", ((PVEGame)base.Game).BaseLivingConfig());
 		simpleNpc.PlayMovie("cool", 1000, 0);
-		simpleNpc.Say("Thôi hãy rời khỏi đây mau. Chúa rồng đã sống lại rồi.", 0, 4000, 2000);
+		simpleNpc.Say("Get out of here! The Dragon Lord has risen!", 0, 4000, 2000);
 	}
 
 	public override void OnDie()
@@ -294,9 +294,9 @@ public class FiveNormalThirdBoss : ABrain
 			new Point(1518, 699),
 			new Point(500, 699)
 		};
-		string_0 = new string[3] { "Phạt.. phạt...", "Xem lưỡi hái của ta này.", "Đủ trình để tiếp chiêu?" };
-		string_1 = new string[3] { "Cú này đau lắm đấy!", "Xem tuyệt chiêu của ta.", "Tra tấn là sở thích của ta." };
-		string_2 = new string[3] { "Ta chuẩn bị cho các ngươi món quà khá hot đấy.", "Món quà nhỏ dành cho các ngươi này.", "Mỏ hàn đâu ra dí ass bọn nó.." };
-		string_3 = new string[3] { "<span class=\"red\">{0}</span> hãy xem cái này nhé.", "<span class=\"red\">{0}</span> thử cái này xem.", "Hãy xem <span class=\"red\">{0}</span> bị xử kìa." };
+		string_0 = new string[3] { "Punishment... punishment...", "Behold my scythe!", "Ready for my next move?" };
+		string_1 = new string[3] { "This one's going to hurt!", "Watch my special move!", "I enjoy a little torture." };
+		string_2 = new string[3] { "I've prepared a scorching surprise for you.", "A little gift for you.", "Bring the torch! Light them up!" };
+		string_3 = new string[3] { "<span class=\"red\">{0}</span>, watch this!", "<span class=\"red\">{0}</span>, try this!", "Watch <span class=\"red\">{0}</span> take a beating!" };
 	}
 }

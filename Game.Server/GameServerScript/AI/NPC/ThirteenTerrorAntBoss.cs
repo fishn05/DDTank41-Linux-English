@@ -25,8 +25,8 @@ public class ThirteenTerrorAntBoss : ABrain
 	{
 		list_0 = new List<PhysicalObj>();
 		int_0 = 13302;
-		string_0 = new string[4] { "Hãy liếm thử mũi tên này của ta", "Xem có thốn không nhé", "Ta sẽ hạ sát hết lũ các ngươi", "Các ngươi nghĩ đủ trình hạ ta?." };
-		string_1 = new string[3] { "Băng trâm tiễn.", "Liếm thử băng trâm tiễn của ta", "Để ta giúp ngươi về trời nhanh." };
+		string_0 = new string[4] { "Taste my arrow!", "Let's see if that stings.", "I'll finish you all!", "You think you're a match for me?" };
+		string_1 = new string[3] { "Ice Needle Arrow!", "Taste my Ice Needle Arrow!", "Let me hurry you to the afterlife." };
 	}
 
 	private void method_0()

@@ -68,7 +68,7 @@ public class SixNormalThirdBoss : ABrain
 			array[0].Properties2 = 0;
 			if (base.Body.Properties1 == 1)
 			{
-				array[0].Say("Sao mặt đỏ thế? Dùng chất kích thích à!", 0, 0);
+				array[0].Say("Why so red? Taking stimulants?", 0, 0);
 				array[0].PlayMovie("beat", 1000, 0);
 				((PVEGame)base.Game).SendGameFocus(base.Body, 3500, 0);
 				base.Body.Properties1 = 0;
@@ -126,7 +126,7 @@ public class SixNormalThirdBoss : ABrain
 		else if (m_hiep == 0)
 		{
 			((PVEGame)base.Game).SendFreeFocus(array[0].X, array[0].Y - 150, 0, 0, 0);
-			array[0].Say("Hả? Quyền Vương gục rồi sao?!", 0, 800);
+			array[0].Say("What? The Boxing Champion is down?!", 0, 800);
 			array[0].PlayMovie("beat", 1000, 0);
 			array[0].Properties1 = 1;
 			((PVEGame)base.Game).SendGameFocus(base.Body, 2000, 0);
@@ -140,11 +140,11 @@ public class SixNormalThirdBoss : ABrain
 		else
 		{
 			((PVEGame)base.Game).SendFreeFocus(array[0].X, array[0].Y - 150, 0, 0, 0);
-			array[0].Say("Hả? Quyền Vương gục rồi sao?!", 0, 800);
+			array[0].Say("What? The Boxing Champion is down?!", 0, 800);
 			array[0].PlayMovie("beat", 1000, 0);
 			((PVEGame)base.Game).SendGameFocus(base.Body, 2000, 0);
 			base.Body.PlayMovie("dieB", 3000, 0);
-			array[0].Say("Ôi! Gục rồi..........", 0, 6500);
+			array[0].Say("Oh! Down for the count...", 0, 6500);
 			((PVEGame)base.Game).SendFreeFocus(array[0].X, array[0].Y - 150, 0, 6000, 0);
 			array[0].PlayMovie("beat", 6800, 0);
 			base.Body.Die(6700);

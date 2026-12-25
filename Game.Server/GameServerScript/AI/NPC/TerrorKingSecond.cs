@@ -138,7 +138,7 @@ public class TerrorKingSecond : ABrain
 		}
 		else
 		{
-			base.Body.Say("Nhỏ mà họ đã cho tôi một bài học tốt đối phương!", 1, 3300);
+			base.Body.Say("Little ones, teach them a lesson!", 1, 3300);
 			base.Body.PlayMovie("renew", 3500, 0);
 			base.Body.CallFuction(CreateChild, 6000);
 		}
@@ -247,13 +247,13 @@ public class TerrorKingSecond : ABrain
 
 	static TerrorKingSecond()
 	{
-		string_0 = new string[3] { "Trận động đất, bản thân mình! ! <br/> bạn vui lòng Ay giúp đỡ", "Hạ vũ khí xuống!", "Xem nếu bạn có thể đủ khả năng, một số ít!！" };
-		string_1 = new string[3] { "Cho bạn biết những gì một cú sút vết nứt!", "Gửi cho bạn một quả bóng - bạn phải chọn Vâng", "Nhóm của bạn của những người dân thường ngu dốt và thấp" };
-		string_2 = new string[2] { "Ah ~ ~ Tại sao bạn tấn công? <br/> tôi đang làm gì?", "Oh ~ ~ nó thực sự đau khổ! Tại sao tôi phải chiến đấu? <br/> tôi phải chiến đấu ..." };
-		string_3 = new string[3] { "Mathias không kiểm soát tôi!", "Đây là thách thức số phận của tôi!", "Không! !Đây không phải là ý chí của tôi ..." };
-		string_4 = new string[3] { "Xoắn ah xoay ~ <br/>xoắn ah xoay ~ ~ ~", "~ Hallelujah <br/>Luyaluya ~ ~ ~", "Yeah Yeah Yeah, <br/> để thoải mái!" };
-		string_5 = new string[1] { "Con rồng trong thế giới! !" };
-		string_6 = new string[3] { "Hương vị này", "Hãy để bạn bình tĩnh", "Bạn đã giận dữ với tôi." };
-		string_7 = new string[2] { "Chúa, cho tôi sức mạnh!", "Tuyệt vọng, xem tường thủy tinh của tôi!" };
+		string_0 = new string[3] { "An earthquake!<br/>Give me a hand!", "Drop your weapons!", "Let's see what you can handle!" };
+		string_1 = new string[3] { "I'll show you a perfect shot!", "Here's a ball. Catch it!", "You ignorant peasants!" };
+		string_2 = new string[2] { "Why are you attacking me?<br/>What am I doing?", "It hurts! Why am I fighting?<br/>I have to fight..." };
+		string_3 = new string[3] { "Mathias doesn't control me!", "I defy my fate!", "No! This isn't my will..." };
+		string_4 = new string[3] { "Twist and turn!<br/>Twist and turn!", "~ Hallelujah <br/>Luyaluya ~ ~ ~", "Yeah, yeah!<br/>That feels good!" };
+		string_5 = new string[1] { "The dragon descends!" };
+		string_6 = new string[3] { "Taste this!", "Cool down!", "You've made me angry." };
+		string_7 = new string[2] { "Lord, give me strength!", "Despair before my crystal wall!" };
 	}
 }

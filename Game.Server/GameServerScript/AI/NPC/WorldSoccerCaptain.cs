@@ -14,7 +14,7 @@ public class WorldSoccerCaptain : ABrain
 
 	private PhysicalObj moive;
 
-	private static string[] ShootChat = new string[1] { LanguageMgr.GetTranslation("Bóng đá là cuộc đời của mình!") };
+	private static string[] ShootChat = new string[1] { LanguageMgr.GetTranslation("Football is my life!") };
 
 	private static string[] KillPlayerChat = new string[1] { LanguageMgr.GetTranslation("KillPlayerChat") };
 
@@ -22,8 +22,8 @@ public class WorldSoccerCaptain : ABrain
 
 	private static string[] ShootedChat = new string[2]
 	{
-		LanguageMgr.GetTranslation("Giỏi thì vào đây!"),
-		LanguageMgr.GetTranslation("Đừng hòng đụng vào khung thành của ta!")
+		LanguageMgr.GetTranslation("Come at me if you dare!"),
+		LanguageMgr.GetTranslation("Stay away from my goal!")
 	};
 
 	private static string[] DiedChat = new string[1] { LanguageMgr.GetTranslation("DiedChat") };

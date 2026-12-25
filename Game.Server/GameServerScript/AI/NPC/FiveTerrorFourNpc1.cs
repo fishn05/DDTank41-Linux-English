@@ -119,7 +119,7 @@ public class FiveTerrorFourNpc1 : ABrain
 
 	static FiveTerrorFourNpc1()
 	{
-		string_0 = new string[3] { "Chú ý tường băng sắp vỡ rồi.", "Hãy giúp ta xây tường băng nào.", "Xây lại tường băng nhanh lên." };
-		string_1 = new string[4] { "Thử cái này xem.", "Con rồng ngu hãy coi đây.", "Ta bắn chít ngươi.", "Sống sao với dàn đạn của ta?" };
+		string_0 = new string[3] { "Watch out! The ice wall is breaking!", "Help me build an ice wall!", "Rebuild the ice wall, quickly!" };
+		string_1 = new string[4] { "Try this.", "Watch this, foolish dragon!", "I'll shoot you down!", "How will you survive my barrage?" };
 	}
 }
