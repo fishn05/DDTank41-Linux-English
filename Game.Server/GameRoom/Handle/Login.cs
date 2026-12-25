@@ -36,7 +36,7 @@ namespace Game.Server.GameRoom.Handle
             }
             if (m_player.MainWeapon == null)
             {
-                m_player.Out.SendMessage(eMessageType.BIGBUGLE_NOTICE, "Không mang vũ khí, không thể tham gia.");
+                m_player.Out.SendMessage(eMessageType.BIGBUGLE_NOTICE, "Equip a weapon before joining.");
                 m_player.Out.SendRoomLoginResult(false);
                 return false;
             }
@@ -114,7 +114,7 @@ namespace Game.Server.GameRoom.Handle
                             }
                             else
                             {
-                                m_player.Out.SendMessage(eMessageType.BIGBUGLE_NOTICE, LanguageMgr.GetTranslation("Phòng đã đầy!"));
+                                m_player.Out.SendMessage(eMessageType.BIGBUGLE_NOTICE, LanguageMgr.GetTranslation("The room is full!"));
                                 flag = false;
 
                             }

@@ -47,7 +47,7 @@ namespace Game.Server.GameRoom.Handle
             }
             if (Player.MainWeapon == null)
             {
-                Player.Out.SendMessage(eMessageType.BIGBUGLE_NOTICE, "Không mang vũ khí, không thể tham gia.");
+                Player.Out.SendMessage(eMessageType.BIGBUGLE_NOTICE, "Equip a weapon before joining.");
                 return false;
             }
             RoomMgr.CreateRoom(Player, name, password, (eRoomType)roomType, timeType);
