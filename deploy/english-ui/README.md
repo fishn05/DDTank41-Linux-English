@@ -52,3 +52,10 @@ status text at the original assets' configured positions. The shared Room Info
 heading is implemented in `room.view.smallMapInfoPanel.BaseSmallMapInfoPanel`.
 Both classes are included in `deploy/patch-client.sh`. This batch passed class
 compilation and SWF structure checks; browser layout review remains pending.
+
+The bot-count control in `room.view.roomView.MatchRoomView` now uses Bots: N.
+`worldboss.view.WorldBossAwardOptionLeftView` and `littleGame.view.OptionLeftView`
+use Dragon Battle and Chicken Battle titles. `ddt.view.tips.FineSuitTipsSimple`
+uses English equipment tiers and bonus stats; M. Resist is abbreviated to fit
+the existing two-column tooltip. These classes are included in the client
+rebuild script. Compilation passed; browser layout review remains pending.

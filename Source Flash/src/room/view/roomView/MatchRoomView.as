@@ -86,7 +86,7 @@ package room.view.roomView
 	  
 	  private var _leagueTxt:FilterFrameText;
       
-      /** "Đấu với: N bot": how many bots to fight when matchmaking falls back to bots (GameInSocketOut.matchBotCount). */
+      /** Number of bots to fight when matchmaking falls back to bots (GameInSocketOut.matchBotCount). */
       private var _botBtn:Sprite;
       
       private var _botTxt:TextField;
@@ -341,7 +341,7 @@ package room.view.roomView
          {
             return;
          }
-         this._botTxt.text = "Đấu với: " + this.effectiveBotCount() + " bot";
+         this._botTxt.text = "Bots: " + this.effectiveBotCount();
          var _loc1_:Number = this._botTxt.width + 16;
          this._botBtn.graphics.clear();
          this._botBtn.graphics.lineStyle(1,this._botBtnEnabled ? uint(16763955) : uint(8421504));

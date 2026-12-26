@@ -18,7 +18,7 @@
 #                  stub in Ruffle that returns cells the point is not on (selling and dragging items in the
 #                  bag did nothing).
 #   room.view.roomView.MatchRoomView, ddt.manager.GameInSocketOut
-#                  "Đấu với: N bot" button in the PvP room (1-4 bots when matchmaking falls back to bots);
+#                  "Bots: N" button in the PvP room (1-4 bots when matchmaking falls back to bots);
 #                  the count is sent with GAME_START.
 #   bagAndInfo.bag.SellGoodsBtn, bagAndInfo.cell.BagCell
 #                  valuable equipment (+7 and up, etc.) can be sold; the sell frame still asks to confirm.
@@ -28,7 +28,10 @@
 #   game.view.GameView, game.view.experience.ExpView
 #                  the reward screen after a battle skips the map snapshot and the motion-blur tweens: both
 #                  use BitmapData.draw, a slow GPU readback in Ruffle that made the game stutter there.
-#   ddt.view.tips.GoodTip
+#   worldboss.view.WorldBossAwardOptionLeftView
+  littleGame.view.OptionLeftView
+  ddt.view.tips.FineSuitTipsSimple
+  ddt.view.tips.GoodTip
 #                  the weapon tooltip shows the strengthen bonus on the damage again, e.g. "60(+216)" like
 #                  hats and clothes: the decompiled code overwrote it with an unset variable.
 #
