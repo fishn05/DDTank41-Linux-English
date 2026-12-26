@@ -39,6 +39,8 @@ package room.view.chooseMap
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.geom.Rectangle;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import room.RoomManager;
    import room.model.RoomInfo;
    
@@ -68,7 +70,7 @@ package room.view.chooseMap
       
       private var _titlePreview:Sprite;
       
-      private var _titleLoader:DisplayLoader;
+      private var _englishCaptions:Array;
       
       private var _currentSelectedItem:BaseMapItem;
       
@@ -116,6 +118,7 @@ package room.view.chooseMap
       {
          super();
          this.init();
+         this.installEnglishCaptions();
       }
       
       private function init() : void
@@ -242,6 +245,47 @@ package room.view.chooseMap
          this._frame.addEventListener(FrameEvent.RESPONSE,this.__frameEventHandler);
       }
       
+      private function installEnglishCaptions() : void
+      {
+         var headings:Sprite = new Sprite();
+         headings.mouseEnabled = false;
+         headings.mouseChildren = false;
+         this._frame.addToContent(headings);
+         this._englishCaptions = [headings];
+         this.addEnglishCaption(headings,"Room Type",20,8,145,23,13);
+         this.addEnglishCaption(headings,"Turn Time",325,8,190,23,13);
+         this.addEnglishCaption(headings,"Choose Map",25,112,175,23,13);
+         this._englishCaptions.push(this.addEnglishCaption(this._roundTime5sec,"5 sec",4,4,65,25,13));
+         this._englishCaptions.push(this.addEnglishCaption(this._roundTime7sec,"7 sec",4,4,65,25,13));
+         this._englishCaptions.push(this.addEnglishCaption(this._roundTime10sec,"10 sec",4,4,65,25,13));
+      }
+
+      private function addEnglishCaption(target:Sprite, label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : Sprite
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = left;
+         caption.y = top;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.y = Math.max(0,(captionHeight - size * 1.4) / 2);
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         caption.addChild(field);
+         target.addChild(caption);
+         return caption;
+      }
+
       private function updateRoomInfo() : void
       {
          this._explainTxt.text = RoomManager.Instance.current.Name;
@@ -342,9 +386,8 @@ package room.view.chooseMap
       private function updateDescription() : void
       {
          ObjectUtils.disposeAllChildren(this._titlePreview);
-         this._titleLoader = LoaderManager.Instance.creatLoader(this.solveTitlePath(),BaseLoader.BITMAP_LOADER);
-         this._titleLoader.addEventListener(LoaderEvent.COMPLETE,this.__onTitleComplete);
-         LoaderManager.Instance.startLoad(this._titleLoader);
+         var title:String = this._currentSelectedItem ? MapManager.getMapName(this._currentSelectedItem.mapId) : LanguageMgr.GetTranslation("tank.manager.MapManager.random");
+         this.addEnglishCaption(this._titlePreview,title,0,0,250,26,13);
          if(this._currentSelectedItem)
          {
             this._mapDecription.text = MapManager.getMapInfo(this._currentSelectedItem.mapId).Description;
@@ -387,20 +430,6 @@ package room.view.chooseMap
          return _loc1_;
       }
       
-      private function solveTitlePath() : String
-      {
-         var _loc1_:String = PathManager.SITE_MAIN + "image/map/";
-         if(this._currentSelectedItem)
-         {
-            _loc1_ += this._currentSelectedItem.mapId.toString() + "/icon.png";
-         }
-         else
-         {
-            _loc1_ += "0/icon.png";
-         }
-         return _loc1_;
-      }
-      
       private function __onPreviewComplete(param1:LoaderEvent) : void
       {
          if(param1.currentTarget.isSuccess)
@@ -408,17 +437,6 @@ package room.view.chooseMap
             if(this._mapPreview)
             {
                this._mapPreview.addChild(Bitmap(param1.currentTarget.content));
-            }
-         }
-      }
-      
-      private function __onTitleComplete(param1:LoaderEvent) : void
-      {
-         if(param1.currentTarget.isSuccess)
-         {
-            if(this._titlePreview)
-            {
-               this._titlePreview.addChild(Bitmap(param1.currentTarget.content));
             }
          }
       }
@@ -463,6 +481,11 @@ package room.view.chooseMap
          var _loc1_:BaseMapItem = null;
          if(!this._isDisposed)
          {
+            for each(var caption:Sprite in this._englishCaptions)
+            {
+               ObjectUtils.disposeObject(caption);
+            }
+            this._englishCaptions = null;
             while(this._mapList.numChildren)
             {
                _loc1_ = this._mapList.getChildAt(0) as BaseMapItem;
@@ -474,7 +497,6 @@ package room.view.chooseMap
             this._roundTime10sec.removeEventListener(MouseEvent.CLICK,this.__roundTimeClick);
             this._frame.removeEventListener(FrameEvent.RESPONSE,this.__frameEventHandler);
             this._previewLoader.removeEventListener(LoaderEvent.COMPLETE,this.__onPreviewComplete);
-            this._titleLoader.removeEventListener(LoaderEvent.COMPLETE,this.__onTitleComplete);
             this._checkBox.removeEventListener(MouseEvent.CLICK,this.__checkBoxClick);
             ObjectUtils.disposeAllChildren(this._mapPreview);
             ObjectUtils.disposeAllChildren(this._titlePreview);
@@ -508,7 +530,6 @@ package room.view.chooseMap
             this._passBg.dispose();
             this._passBg = null;
             this._passBg = null;
-            this._titleLoader = null;
             if(this._currentSelectedItem)
             {
                this._currentSelectedItem.dispose();

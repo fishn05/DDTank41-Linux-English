@@ -52,6 +52,7 @@ package room.view.chooseMap
       override public function set mapId(param1:int) : void
       {
          _mapId = param1;
+         updateEnglishMapCaption();
          this.updateMapIcon();
          buttonMode = mapId == -1 ? Boolean(Boolean(false)) : Boolean(Boolean(true));
       }

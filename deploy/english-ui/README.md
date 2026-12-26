@@ -77,3 +77,13 @@ artwork and have English captions synchronized with their frames and
 visibility. The search message is shifted slightly to clear the mode caption.
 This class is included in the client rebuild script. Compilation and SWF
 structure checks passed; browser layout review remains pending.
+
+Map tiles in `room.view.chooseMap.BaseMapItem` now show catalog names over the
+preview artwork. `DungeonMapItem` updates the same caption when its dungeon ID
+changes. Empty slots hide their name caption, and unknown IDs show Map plus
+the ID. Names wrap within an inset panel to keep the selection border visible.
+`ChallengeChooseMapView` adds English Room Type, Turn Time and Choose Map
+headings and 5/7/10-second button captions. Its selected-map title now comes
+from the catalog instead of a downloaded title image. Map preview images
+still load normally. All three classes are in the rebuild script and passed
+compilation; browser layout review remains pending.

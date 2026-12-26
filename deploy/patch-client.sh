@@ -54,6 +54,9 @@ CLASSES=(
   room.view.RoomPlayerItem
   room.view.RoomRightPropView
   room.view.roomView.BaseRoomView
+  room.view.chooseMap.BaseMapItem
+  room.view.chooseMap.DungeonMapItem
+  room.view.chooseMap.ChallengeChooseMapView
   room.view.chooseMap.MatchRoomSetView
   room.view.bigMapInfoPanel.MatchRoomBigMapInfoPanel
   room.view.bigMapInfoPanel.DungeonBigMapInfoPanel
