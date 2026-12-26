@@ -125,7 +125,7 @@ package ddt.view.vote
          var _loc2_:* = null;
          var _loc3_:SelectedCheckButton = null;
          this.clear();
-         this._voteProgress.text = "进度" + VoteManager.Instance.count + "/" + VoteManager.Instance.questionLength;
+         this._voteProgress.text = "Progress: " + VoteManager.Instance.count + "/" + VoteManager.Instance.questionLength;
          this._answerGroup = new SelectedButtonGroup();
          this._itemArr = new Array();
          this._answerIDArr = new Array();
@@ -135,7 +135,7 @@ package ddt.view.vote
          {
             _loc1_++;
             _loc3_ = ComponentFactory.Instance.creatComponentByStylename("vote.answer.selectedBtn");
-            _loc3_.text = _loc1_ + "、" + this._voteInfo.answer[_loc2_];
+            _loc3_.text = _loc1_ + ". " + this._voteInfo.answer[_loc2_];
             this._answerBG.addChild(_loc3_);
             this._answerGroup.addSelectItem(_loc3_);
             _loc3_.addEventListener(MouseEvent.CLICK,this.__playSound);

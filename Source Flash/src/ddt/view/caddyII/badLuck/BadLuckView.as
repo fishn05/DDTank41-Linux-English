@@ -105,7 +105,7 @@ package ddt.view.caddyII.badLuck
       
       private function __updateLastTime(param1:CaddyEvent) : void
       {
-         this._lastTimeTxt.text = "最后更新  " + param1.lastTime;
+         this._lastTimeTxt.text = "Last updated: " + param1.lastTime;
       }
       
       private function __changeBadLuckNumber(param1:PlayerPropertyEvent) : void

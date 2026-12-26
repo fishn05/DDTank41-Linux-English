@@ -93,7 +93,7 @@ package login
          {
             _loc2_ = (param1.loader.loadErrorMessage == null ? "" : param1.loader.loadErrorMessage + "\n") + param1.loader.analyzer.message;
          }
-         var _loc3_:BaseAlerFrame = AlertManager.Instance.simpleAlert("Alerta：",_loc2_,"Đồng ý");
+         var _loc3_:BaseAlerFrame = AlertManager.Instance.simpleAlert("Notice",_loc2_,"OK");
          _loc3_.addEventListener(FrameEvent.RESPONSE,__onAlertResponse);
       }
       
@@ -174,7 +174,7 @@ package login
          LoaderSavingManager.loadFilesInLocal();
          if(LoaderSavingManager.ReadShareError)
          {
-            MessageTipManager.getInstance().show("请清除缓存后再重新登录");
+            MessageTipManager.getInstance().show("Clear your browser cache, then sign in again.");
          }
          else
          {

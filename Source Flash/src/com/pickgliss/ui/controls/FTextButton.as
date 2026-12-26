@@ -21,7 +21,7 @@ package com.pickgliss.ui.controls
          this._btn = ComponentFactory.Instance.creatComponentByStylename(param1);
          addChild(this._btn);
          this._txt = ComponentFactory.Instance.creatComponentByStylename(param2);
-         this._txt.text = "前去充值";
+         this._txt.text = "Top Up";
          this._txt.selectable = false;
          addChild(this._txt);
       }

@@ -585,23 +585,23 @@ package vip.view
          {
             case 0:
                this.payNum = ONE_MONTH_PAY;
-               this.time = "1 mes";
+               this.time = "1 month";
                break;
             case 1:
                this.payNum = ONE_MONTH_PAY * 3;
-               this.time = "3 mes";
+               this.time = "3 months";
                break;
             case 2:
                this.payNum = ONE_MONTH_PAY * 6;
-               this.time = "6 mes";
+               this.time = "6 months";
                break;
             case 3:
                this.payNum = ONE_YEAR_PAY;
-               this.time = "1 Año";
+               this.time = "1 year";
                break;
             case 4:
                this.payNum = ONE_MONTH_PAY * parseInt(this._otherInput.text);
-               this.time = this._otherInput.text + " mes";
+               this.time = this._otherInput.text + " mo";
          }
          this._showPayMoney.htmlText = LanguageMgr.GetTranslation("ddt.vip.vipView.payMoneyShow",this.payNum);
       }

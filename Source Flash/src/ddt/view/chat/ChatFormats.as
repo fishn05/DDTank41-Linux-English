@@ -18,7 +18,7 @@ package ddt.view.chat
       
       public static const BIG_BUGGLE_COLOR:Array = [11408476,16635586,15987916,16514727,12053748];
       
-      public static const BIG_BUGGLE_TYPE_STRING:Array = ["Mối tình đầu","Chúc mừng sinh nhật","Lá lành đùm lá rách","Vua thách đấu","Đời không đối thủ"];
+      public static const BIG_BUGGLE_TYPE_STRING:Array = ["First Love","Happy Birthday","Helping Hands","Challenge Champion","Unrivaled"];
       
       public static const CLICK_CHANNEL:int = 0;
       

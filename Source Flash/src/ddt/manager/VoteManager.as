@@ -139,7 +139,7 @@ package ddt.manager
          }
          else
          {
-            MessageTipManager.getInstance().show("投票失败!");
+            MessageTipManager.getInstance().show("Unable to submit your vote.");
          }
       }
       

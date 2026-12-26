@@ -24,7 +24,7 @@ package newTitle.model
       
       public var Luck:String = "0";
       
-      public var Desc:String = "无";
+      public var Desc:String = "None";
       
       public var Valid:int;
       

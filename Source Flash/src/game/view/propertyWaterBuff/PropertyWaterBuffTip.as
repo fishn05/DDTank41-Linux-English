@@ -35,9 +35,9 @@ package game.view.propertyWaterBuff
       private function init() : void
       {
          this._bg = UICreatShortcut.creatAndAdd("game.view.propertyWaterBuffTip.bg",this);
-         this._name = UICreatShortcut.creatTextAndAdd("game.view.propertyWaterBuffTip.nameTxt","1级防御药水",this);
-         this._explication = UICreatShortcut.creatTextAndAdd("game.view.propertyWaterBuffTip.explicationTxt","防御提升70点",this);
-         this._timer = UICreatShortcut.creatTextAndAdd("game.view.propertyWaterBuffTip.timerTxt","还剩50分钟",this);
+         this._name = UICreatShortcut.creatTextAndAdd("game.view.propertyWaterBuffTip.nameTxt","Level 1 Defense Potion",this);
+         this._explication = UICreatShortcut.creatTextAndAdd("game.view.propertyWaterBuffTip.explicationTxt","Defense +70",this);
+         this._timer = UICreatShortcut.creatTextAndAdd("game.view.propertyWaterBuffTip.timerTxt","50 minutes remaining",this);
       }
       
       public function dispose() : void

@@ -130,3 +130,11 @@ both inactive and highlighted states. `ExpTotalItem` captions Total, XP and
 Merit. The separate power-bonus animation is retained. Reward values and
 counting effects keep their existing logic. Both classes compiled; browser
 layout review remains pending.
+
+Shared dialog defaults now use OK and Cancel. Additional hardcoded labels
+in login, Lucky Star, guild tasks, voting, farm helper durations, chat styles,
+VIP durations and player status are English. This batch also covers the
+defense-potion placeholder tooltip and title/event placeholders. Eighteen
+changed classes compiled. A comparison with the previous sources verified
+that this batch changes string literals only. Browser layout review remains
+pending.

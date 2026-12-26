@@ -94,6 +94,24 @@ CLASSES=(
   ddt.view.tips.GoodTip
   game.view.experience.ExpTypeTxt
   game.view.experience.ExpTotalItem
+  com.pickgliss.ui.vo.AlertInfo
+  com.pickgliss.ui.controls.FTextButton
+  login.LoginStateView
+  luckStar.LoadingLuckStarUI
+  consortion.view.selfConsortia.SelfConsortiaView
+  consortion.view.selfConsortia.consortiaTask.ConsortiaMyTaskView
+  ddt.view.vote.VoteView
+  ddt.view.caddyII.badLuck.BadLuckView
+  farm.viewx.helper.FarmHelperView
+  newTitle.model.NewTitleModel
+  ddt.data.player.PlayerState
+  ddt.manager.VoteManager
+  ddt.manager.DynamicManager
+  game.view.DefyAfficheViewFrame
+  game.view.propertyWaterBuff.PropertyWaterBuffTip
+  ddt.view.chat.ChatFormats
+  vip.view.GiveYourselfOpenView
+  guildMemberWeek.model.GuildMemberWeekModel
 )
 
 REGISTER_CLASSES=(
