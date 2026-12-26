@@ -441,27 +441,27 @@ tank.view.task.TaskCatalogContentView.dropTaskII:Confirming aborting of this mis
 tank.view.task.TaskCatalogContentView.dropTaskIII:Mission not completed.
 tank.view.task.TaskCatalogContentView.chooseYourAward:After selecting the gift press the gift button
 tank.view.tutorial.EnterTutorialFrame.lodingTip:Loading.
-tank.view.emailII.BagFrame.selectBag:Please select the package in your pocket as accessories
-tank.view.emailII.EmailIIDiamondView.emailTip:Can not open message
-tank.view.emailII.EmailIIDiamondView.deleteTip:Need to subtract
-tank.view.emailII.EmailIIDiamondView.money:Coins
-tank.view.emailII.EmailIIDiamondView.moneyDeficient:Your Xu money is not
+tank.view.emailII.BagFrame.selectBag:Select Attachments
+tank.view.emailII.EmailIIDiamondView.emailTip:Collect Attachment
+tank.view.emailII.EmailIIDiamondView.deleteTip:Collecting this attachment costs
+tank.view.emailII.EmailIIDiamondView.money: coins
+tank.view.emailII.EmailIIDiamondView.moneyDeficient:Not enough coins.
 tank.view.emailII.EmailIIStripView.sender:From:
-tank.view.emailII.EmailIIStripView.validity:Left:
-tank.view.emailII.EmailIIStripView.day:Days
-tank.view.emailII.EmaillIIBagCell.isBinds:This item is locked.
+tank.view.emailII.EmailIIStripView.validity:Expires in:
+tank.view.emailII.EmailIIStripView.day: days
+tank.view.emailII.EmaillIIBagCell.isBinds:Bound items cannot be mailed.
 tank.view.emailII.EmaillIIBagCell.RemainDate:This item has expired.
-tank.view.emailII.WritingView.sender:Please fill in the name of the recipient
-tank.view.emailII.WritingView.annex.tip:Add
-tank.view.emailII.WritingView.NickName:Can not open message
-tank.view.emailII.WritingView.topic:Can not open message
-tank.view.emailII.WritingView.contentLength:You're not getting too much content 300 text
-tank.view.emailII.WritingView.annex:Can not open message
-tank.view.emailII.WritingView.money_txt:Can not open message
+tank.view.emailII.WritingView.sender:Enter a recipient name.
+tank.view.emailII.WritingView.annex.tip:Attach
+tank.view.emailII.WritingView.NickName:You cannot send mail to yourself.
+tank.view.emailII.WritingView.topic:Enter a subject.
+tank.view.emailII.WritingView.contentLength:The message cannot exceed 200 characters.
+tank.view.emailII.WritingView.annex:Attach an item before sending cash-on-delivery mail.
+tank.view.emailII.WritingView.money_txt:Enter the payment amount.
 tank.view.emailII.LoadSendInfoError:Failed to load sent mail.
 tank.view.emailII.LoadMailAllInfoError:Failed to load mail.
 tank.view.emailII.WritingView.tip:Notice
-tank.view.emailII.WritingView.isEdit:Can not open message
+tank.view.emailII.WritingView.isEdit:Discard this unsent message?
 tank.view.im.IMFriendList.online:Online
 tank.view.im.IMFriendList.offline:Offline
 tank.view.im.IMFriendList.addFriend:Add Friend
@@ -885,10 +885,10 @@ tank.view.emailII.EmailIIStripSended.sender_txt:To:
 reBack_btn.label:Can not open message
 reply_btn.label:Reply
 write_btn.label:Can not open message
-tank.view.emailII.ReadingView.deleteSelectListener:Select the minimum 1 Can not open message
+tank.view.emailII.ReadingView.deleteSelectListener:Select at least one message.
 send:Send
-tank.view.emailII.WritingView.backTime:Can not open message 1 hours
-tank.view.emailII.WritingView.backTime2:Can not open message 6 hours
+tank.view.emailII.WritingView.backTime:Return unclaimed paid mail after 1 hour.
+tank.view.emailII.WritingView.backTime2:Return unclaimed paid mail after 6 hours.
 tank.view.tutorial.EnterTutorialFrame.loaderComplete:Please wait a moment. Let's go and help the new recruit.
 tank.game.DanderStrip.tip:WlLL is the level of player, and the player who attacks or attacks accumulates his energy, and when he is full of gas, he can use POW to attack with greater power.
 duoqi:Check the flag
@@ -1264,7 +1264,7 @@ tank.view.ConsortiaReworkNameView.consortiaNameAlert7:Please enter a name
 tank.manager.crossdisable:The world's bar is not open yet.
 tank.game.deputyWeapon.canNotUse2:The number of times your chicken shield has been used in battle is over.
 tank.game.deputyWeapon.canNotUse3:The number of times Bolo bala shields in battle is over.
-tank.view.emailII.ReadingView.useHelp:Manual
+tank.view.emailII.ReadingView.useHelp:Mail Help
 tank.game.BloodStrip.tip:When the blood runs out, it turns into a ghost, raise the blood level to increase the blood.
 tank.gameover.gainDoubleEXP:Use a Double XP Card to earn twice the experience.
 tank.game.PowerStrip.tip:players move, objects are used to burn their strength when the body is back 0You can't move and you can'T use objects.
@@ -1894,7 +1894,7 @@ ddt.cardSystem.CardsTipPanel.vice:Additional Tags
 ddt.cardSystem.CardBoxTipPanel.type:Type: {0}
 ddt.cardSystem.CardBoxTipPanel.sets:Tag set: {0}
 ddt.trainer.view.ExplainTen.explain:Increase damage by 10%
-email.writingView.helpTextLG:Attention: Transmission 20% Taxes
+email.writingView.helpTextLG:Paid mail is subject to a 20% fee.
 ddt.trainer.view.ExplainPowerThree.three:Fire 3 shots in a spread
 ddt.trainer.view.ExplainPowerThree.power:Critical Strike
 ddt.trainer.view.ExplainPowerThree.ps:These 2 items cannot be used together.

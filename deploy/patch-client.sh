@@ -118,6 +118,9 @@ CLASSES=(
   shop.view.ShopGoodItem
   game.view.card.SmallCardsView
   game.view.card.LargeCardsView
+  im.IMView
+  email.view.ReadingView
+  email.view.WritingView
 )
 
 REGISTER_CLASSES=(

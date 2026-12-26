@@ -164,3 +164,11 @@ headings and free/paid flip instructions. Extra-flip confirmation text uses
 486 coins normally and 437 for VIP players, verified against
 `Game.Logic/Cmd/PaymentTakeCardCommand.cs`. Related card-reward messages were
 polished. Both changed classes compiled; browser layout review remains pending.
+
+The friends panel (`im.IMView`) has English Friends, Guild, Social and Players
+tabs. `email.view.ReadingView` captions mailbox tabs, attachment controls and
+From/To/Subject headings. `WritingView` captions compose fields, return-time
+options and COD while leaving checkbox indicators clear. Twenty-one mail
+catalog entries were corrected against the client validation conditions,
+including the 200-character limit. All three classes compiled; browser
+layout review remains pending.
