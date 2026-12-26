@@ -17,6 +17,8 @@ This checkout uses the original `ui/vietnam` and `Language-vn.txt` paths so the 
 client and services find the English text. The English catalogs cover maps, dungeons, items, all 728 quests, 852 objectives
 and 963 client NPCs. The quest migration also updates NPC names in the database.
 The AI scripts, sign-in pages and editable Flash labels include English text.
+Stored-procedure auction notices, system mail and stock guild ranks are also
+English through `Database/mariadb/english-messages.sql`. Custom rank names are preserved.
 Some item descriptions are machine-translated and still need editorial review.
 Room and dungeon prompts, PvP reward notices and bot chat have also been revised
 in English. PvP and dungeon room lists also have English caption overlays for
@@ -39,7 +41,7 @@ stock entries and rebuild the game with the translated client files.
 
 ```bash
 cd deploy/docker
-cat ../../Database/mariadb/english-{quests,catalog,maps}.sql | \
+cat ../../Database/mariadb/english-{quests,catalog,maps,server,messages}.sql | \
   docker compose exec -T mariadb sh -c 'exec mariadb -uroot -p"$MARIADB_ROOT_PASSWORD" --default-character-set=utf8mb4'
 docker compose up -d --build game
 ```

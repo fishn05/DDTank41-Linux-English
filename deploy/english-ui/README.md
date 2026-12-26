@@ -197,3 +197,12 @@ feeding, resetting, adoption, farm-helper settings, harvesting and field
 unlocks. The malformed `ddt.farms.refreshPetsLastTimes` entry now has a valid
 colon separator and supplies the existing countdown suffix. Placeholder
 sequences, HTML tags, list separators and line endings were preserved.
+
+`Database/mariadb/english-messages.sql` installs 53 polished stored-procedure
+messages in each database and defaults missing database language settings to
+English. It includes the previously absent auction Msg7 variants and guarded
+updates for stock guild ranks. Custom rank names are preserved. The migration
+is integrated with fresh setup, restored Docker seeds and the restore script.
+An isolated MariaDB check verified 106 lookups, language defaults, fallback
+keys, custom-rank preservation and repeat application. Live databases were
+not modified.
