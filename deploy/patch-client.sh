@@ -7,6 +7,7 @@
 #
 # Patched classes:
 #   roomList.{pvpRoomList.RoomListBGView,pveRoomList.DungeonListBGView} add noninteractive English room-list captions.
+#   roomLoading.view.RoomLoadingBattleFieldItem adds English battlefield and map-name captions.
 #   roomLoading.view.RoomLoadingView reports unfinished resources when match loading times out.
 #   phy.maps.Tile  crater brink masked with copyPixels instead of a BlendMode.ALPHA draw, which
 #                  Ruffle renders wrong (filled discs over every crater and broken walking).
@@ -28,10 +29,9 @@
 #   game.view.GameView, game.view.experience.ExpView
 #                  the reward screen after a battle skips the map snapshot and the motion-blur tweens: both
 #                  use BitmapData.draw, a slow GPU readback in Ruffle that made the game stutter there.
-#   worldboss.view.WorldBossAwardOptionLeftView
-  littleGame.view.OptionLeftView
-  ddt.view.tips.FineSuitTipsSimple
-  ddt.view.tips.GoodTip
+#   worldboss.view.WorldBossAwardOptionLeftView, littleGame.view.OptionLeftView,
+#   ddt.view.tips.FineSuitTipsSimple add English event and equipment labels.
+#   ddt.view.tips.GoodTip
 #                  the weapon tooltip shows the strengthen bonus on the damage again, e.g. "60(+216)" like
 #                  hats and clothes: the decompiled code overwrote it with an unset variable.
 #
@@ -49,6 +49,7 @@ cd "$(dirname "$0")/.."
 FFDEC="${FFDEC:?set FFDEC to the path of ffdec.jar}"
 CLASSES=(
   phy.maps.Tile
+  roomLoading.view.RoomLoadingBattleFieldItem
   roomLoading.view.RoomLoadingView
   room.view.smallMapInfoPanel.BaseSmallMapInfoPanel
   room.view.smallMapInfoPanel.MissionRoomSmallMapInfoPanel
@@ -84,7 +85,12 @@ CLASSES=(
   bagAndInfo.cell.BagCell
   ddt.manager.SoundManager
   game.view.GameView
+  game.view.experience.ExpLeftView
+  game.view.experience.ExpFightExpItem
   game.view.experience.ExpView
+  worldboss.view.WorldBossAwardOptionLeftView
+  littleGame.view.OptionLeftView
+  ddt.view.tips.FineSuitTipsSimple
   ddt.view.tips.GoodTip
 )
 

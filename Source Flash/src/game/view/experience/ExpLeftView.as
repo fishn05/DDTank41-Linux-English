@@ -8,6 +8,8 @@ package game.view.experience
    import flash.display.Bitmap;
    import flash.display.MovieClip;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.filters.BlurFilter;
    import flash.filters.GlowFilter;
    import game.GameManager;
@@ -36,6 +38,8 @@ package game.view.experience
       private var _itemList:Vector.<ExpFriendItem>;
       
       private var _playersList:Vector.<Player>;
+
+      private var _englishCaptions:Array;
       
       private var _glowFilter:GlowFilter;
       
@@ -90,9 +94,45 @@ package game.view.experience
             addChild(this._itemList[_loc2_]);
             _loc2_++;
          }
+         this._englishCaptions = [];
+         this.installEnglishCaption(this._title,"Team Results",14);
+         this.installEnglishCaption(this._tabName,"Player",12);
+         this.installEnglishCaption(this._tabExp,"XP",12);
+         this.installEnglishCaption(this._tabExploit,"Merit",12);
          this.initEffect();
       }
       
+      private function createEnglishCaption(label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : Sprite
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = left;
+         caption.y = top;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         caption.addChild(field);
+         return caption;
+      }
+
+      private function installEnglishCaption(asset:Bitmap, label:String, size:int) : void
+      {
+         var caption:Sprite = this.createEnglishCaption(label,asset.x,asset.y,asset.width,Math.max(22,asset.height),size);
+         addChild(caption);
+         this._englishCaptions.push(caption);
+      }
+
       private function initEffect() : void
       {
          TweenMax.to(this._glowFilter,0.8,{
@@ -127,6 +167,11 @@ package game.view.experience
       
       public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishCaptions)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishCaptions = null;
          TweenMax.killTweensOf(this._glowFilter);
          if(this._characterLight && this._characterLight.parent)
          {

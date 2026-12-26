@@ -114,3 +114,13 @@ matchmaking scope as Local or Global and updates the text on the existing
 server-confirmed scope event. Existing button icons and actions are retained.
 The rebuild script compiles the base class before the room subclasses. All
 six changed classes compiled; browser layout review remains pending.
+
+`roomLoading.view.RoomLoadingBattleFieldItem` now captions Battlefield and
+uses the English catalog for the map name, including the existing special
+map ID for game mode 8. Preview image loading is retained. Results captions
+in `game.view.experience.ExpLeftView` cover Team Results, Player, XP and
+Merit. `ExpFightExpItem` supplies Battle XP, Bonus XP and Battle Merit headings
+for its existing sections. Counters and reward calculations are unchanged.
+The rebuild script also corrects earlier class registrations for the event
+titles and equipment tooltip. All three changed classes compiled; browser
+layout review remains pending.
