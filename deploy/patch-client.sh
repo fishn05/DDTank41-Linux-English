@@ -112,6 +112,8 @@ CLASSES=(
   ddt.view.chat.ChatFormats
   vip.view.GiveYourselfOpenView
   guildMemberWeek.model.GuildMemberWeekModel
+  shop.view.ShopRightView
+  bagAndInfo.bag.BagView
 )
 
 REGISTER_CLASSES=(

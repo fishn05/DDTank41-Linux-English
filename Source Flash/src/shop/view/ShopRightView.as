@@ -34,6 +34,8 @@ package shop.view
    import flash.display.DisplayObject;
    import flash.display.MovieClip;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.geom.Point;
@@ -172,6 +174,8 @@ package shop.view
          this.init();
       }
       
+      private var _englishControlLabels:Array;
+
       private function init() : void
       {
          this._bg = ComponentFactory.Instance.creat("asset.shop.RightViewBg");
@@ -186,8 +190,62 @@ package shop.view
          {
             this.setCurrentSex(!!PlayerManager.Instance.Self.Sex ? int(int(1)) : int(int(2)));
          }
+         this.installEnglishControlLabels();
       }
       
+      private function installEnglishControlLabels() : void
+      {
+         this._englishControlLabels = [];
+         var topLabels:Array = ["Featured","Equipment","Style","Items","Exchange","Free"];
+         var subLabels:Array = ["Hot","Featured","Sale","Weapons","Clothes","Hats","Glasses","Jewelry","Hair","Eyes","Faces","Outfits","Wings","Utility","Special","All","Weapons","Clothes","Style","Items","Free Items"];
+         var i:int = 0;
+         for(i = 0; i < this._topBtns.length; i++)
+         {
+            this.addEnglishControlLabel(this._topBtns[i],topLabels[i],11);
+         }
+         for(i = 0; i < this._subBtns.length; i++)
+         {
+            this.addEnglishControlLabel(this._subBtns[i],subLabels[i],10);
+         }
+         this.addEnglishControlLabel(this._shopExchangeGiftBtn,"Vouchers",11);
+         this.addEnglishControlLabel(this._shopExchangeMedalBtn,"Medals",11);
+         this.addEnglishControlLabel(this._shopSearchBox,"Search Results",13);
+      }
+
+      private function addEnglishControlLabel(target:Sprite, label:String, size:int = 11, vertical:Boolean = false) : void
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         var captionWidth:Number = Math.max(10,target.width - 6);
+         var captionHeight:Number = vertical ? Math.max(24,target.height - 8) : Math.max(18,Math.min(25,target.height - 4));
+         caption.x = 3;
+         caption.y = vertical ? 4 : Math.max(2,target.height - captionHeight - 2);
+         if(target == this._shopSearchBox)
+         {
+            captionWidth = Math.max(10,Math.min(420,this._shopSearchEndBtnBg.width - 6));
+            caption.y = 2;
+         }
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.multiline = vertical;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = vertical ? label.split("").join("\n") : label;
+         field.y = Math.max(0,(captionHeight - (vertical ? label.length : 1) * size * 1.4) / 2);
+         caption.addChild(field);
+         target.addChild(caption);
+         this._englishControlLabels.push(caption);
+      }
+
       private function initBtns() : void
       {
          var _loc2_:uint = 0;
@@ -902,6 +960,11 @@ package shop.view
       
       public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishControlLabels)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishControlLabels = null;
          if(this._tempCurrentPage > -1)
          {
             CURRENT_PAGE = this._tempCurrentPage;
