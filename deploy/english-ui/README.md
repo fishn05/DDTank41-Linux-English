@@ -124,3 +124,9 @@ for its existing sections. Counters and reward calculations are unchanged.
 The rebuild script also corrects earlier class registrations for the event
 titles and equipment tooltip. All three changed classes compiled; browser
 layout review remains pending.
+
+`game.view.experience.ExpTypeTxt` uses English bitmap-based reward labels in
+both inactive and highlighted states. `ExpTotalItem` captions Total, XP and
+Merit. The separate power-bonus animation is retained. Reward values and
+counting effects keep their existing logic. Both classes compiled; browser
+layout review remains pending.

@@ -92,6 +92,8 @@ CLASSES=(
   littleGame.view.OptionLeftView
   ddt.view.tips.FineSuitTipsSimple
   ddt.view.tips.GoodTip
+  game.view.experience.ExpTypeTxt
+  game.view.experience.ExpTotalItem
 )
 
 REGISTER_CLASSES=(
