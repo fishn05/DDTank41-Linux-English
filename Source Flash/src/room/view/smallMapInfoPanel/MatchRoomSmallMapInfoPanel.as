@@ -3,9 +3,13 @@ package room.view.smallMapInfoPanel
    import com.pickgliss.ui.ComponentFactory;
    import com.pickgliss.ui.controls.SimpleBitmapButton;
    import com.pickgliss.ui.image.ScaleFrameImage;
+   import com.pickgliss.utils.ObjectUtils;
    import ddt.manager.LanguageMgr;
    import ddt.manager.SoundManager;
    import flash.display.Bitmap;
+   import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.events.MouseEvent;
    import room.events.RoomPlayerEvent;
    import room.model.RoomInfo;
@@ -20,6 +24,10 @@ package room.view.smallMapInfoPanel
       private var _btn:SimpleBitmapButton;
       
       protected var _timeType:ScaleFrameImage;
+
+      private var _englishTimeCaption:Sprite;
+
+      private var _englishTimeText:TextField;
       
       public function MatchRoomSmallMapInfoPanel()
       {
@@ -39,12 +47,40 @@ package room.view.smallMapInfoPanel
          addChild(this._teamPic);
          this._timeType = ComponentFactory.Instance.creatComponentByStylename("asset.room.view.smallMapInfoPanel.secondsAsset");
          addChild(this._timeType);
-         this._timeType.setFrame(1);
+         this._englishTimeCaption = new Sprite();
+         this._englishTimeCaption.mouseEnabled = false;
+         this._englishTimeCaption.mouseChildren = false;
+         this._englishTimeCaption.x = this._timeType.x;
+         this._englishTimeCaption.y = this._timeType.y;
+         this._englishTimeCaption.graphics.lineStyle(1,0xD6A655);
+         this._englishTimeCaption.graphics.beginFill(0x593513);
+         this._englishTimeCaption.graphics.drawRoundRect(0,0,80,23,4,4);
+         this._englishTimeCaption.graphics.endFill();
+         this._englishTimeText = new TextField();
+         var format:TextFormat = new TextFormat("_sans",12,0xFFF2D0,true);
+         format.align = "center";
+         this._englishTimeText.defaultTextFormat = format;
+         this._englishTimeText.selectable = false;
+         this._englishTimeText.mouseEnabled = false;
+         this._englishTimeText.width = 80;
+         this._englishTimeText.height = 23;
+         this._englishTimeCaption.addChild(this._englishTimeText);
+         addChild(this._englishTimeCaption);
+         this.updateEnglishTurnTime(1);
          this._btn = ComponentFactory.Instance.creatComponentByStylename("asset.room.view.smallMapInfoPanel.roomSmallMapInfoPanelButtton");
          this._btn.tipData = LanguageMgr.GetTranslation("tank.room.RoomIIMapSet.room2");
          addChild(this._btn);
       }
       
+      protected function updateEnglishTurnTime(frame:int) : void
+      {
+         this._timeType.setFrame(frame);
+         this._timeType.visible = false;
+         var seconds:Array = [5,7,10,15];
+         this._englishTimeCaption.visible = frame >= 1 && frame <= seconds.length;
+         this._englishTimeText.text = this._englishTimeCaption.visible ? seconds[frame - 1] + " sec" : "";
+      }
+
       override public function set info(param1:RoomInfo) : void
       {
          super.info = param1;
@@ -102,6 +138,9 @@ package room.view.smallMapInfoPanel
       override public function dispose() : void
       {
          this.removeEvents();
+         ObjectUtils.disposeObject(this._englishTimeCaption);
+         this._englishTimeCaption = null;
+         this._englishTimeText = null;
          this._timeType.dispose();
          this._timeType = null;
          removeChild(this._teamPic);
@@ -115,7 +154,7 @@ package room.view.smallMapInfoPanel
       override protected function updateView() : void
       {
          super.updateView();
-         this._timeType.setFrame(!!Boolean(_info) ? int(int(_info.timeType)) : int(int(1)));
+         this.updateEnglishTurnTime(!!Boolean(_info) ? int(int(_info.timeType)) : int(int(1)));
       }
    }
 }

@@ -52,6 +52,8 @@ CLASSES=(
   roomLoading.view.RoomLoadingView
   room.view.smallMapInfoPanel.BaseSmallMapInfoPanel
   room.view.smallMapInfoPanel.MissionRoomSmallMapInfoPanel
+  room.view.smallMapInfoPanel.MatchRoomSmallMapInfoPanel
+  room.view.smallMapInfoPanel.ChallengeRoomSmallMapInfoPanel
   room.view.RoomPlayerItem
   room.view.RoomRightPropView
   room.view.roomView.BaseRoomView

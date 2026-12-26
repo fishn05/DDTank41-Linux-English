@@ -96,3 +96,12 @@ recommended level range keeps its existing data and field. Details hide
 when no dungeon is selected. `room.view.roomView.BaseRoomView` also captions
 the spectator section. Both changed classes compiled successfully and are
 included in the rebuild script. Browser layout review remains pending.
+
+`room.view.smallMapInfoPanel.MatchRoomSmallMapInfoPanel` now renders the turn
+time as 5 sec, 7 sec, 10 sec or 15 sec, following the existing frame values.
+The shared helper is also used by the challenge panel's initial time display.
+`ChallengeRoomSmallMapInfoPanel` renders its map title from the translated
+catalog instead of requesting a title bitmap. Map previews, the settings
+button and host controls retain their existing behavior. Both classes are
+included in the rebuild script and compiled successfully. Browser layout
+review remains pending.
