@@ -36,3 +36,11 @@ artwork through bitmap 339 and shape 340. The gift image reuses existing game
 art. Its decorative animation is replaced by a static icon. The class name,
 placement, button mode and click handler are retained. Hall 339 can be edited
 as a PNG in the patched SWF.
+
+The main waiting-room captions are implemented in ActionScript in
+`room.view.RoomRightPropView` and `room.view.roomView.BaseRoomView`. They cover
+Room, Carried Items, Battle Items, Start, Ready, Cancel and Invite. The action
+captions follow the corresponding buttons' visibility and let clicks pass
+through. Rebuild them with `deploy/patch-client.sh`; importing images does not
+apply these captions. This batch compiled successfully but still needs a
+browser layout review.

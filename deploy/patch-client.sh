@@ -47,6 +47,8 @@ FFDEC="${FFDEC:?set FFDEC to the path of ffdec.jar}"
 CLASSES=(
   phy.maps.Tile
   roomLoading.view.RoomLoadingView
+  room.view.RoomRightPropView
+  room.view.roomView.BaseRoomView
   room.view.chooseMap.DungeonChooseMapView
   roomList.pvpRoomList.RoomListBGView
   roomList.pveRoomList.DungeonListBGView
