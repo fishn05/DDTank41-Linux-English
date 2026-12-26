@@ -13,6 +13,8 @@ package room.view.smallMapInfoPanel
    import flash.display.Sprite;
    import flash.events.Event;
    import flash.geom.Rectangle;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import room.model.RoomInfo;
    
    public class BaseSmallMapInfoPanel extends Sprite implements Disposeable
@@ -30,13 +32,40 @@ package room.view.smallMapInfoPanel
       private var _smallMapContainer:Sprite;
       
       private var _loader:DisplayLoader;
+
+      private var _englishTitle:Sprite;
       
       public function BaseSmallMapInfoPanel()
       {
          super();
          this.initView();
+         this.installEnglishTitle();
       }
       
+      private function installEnglishTitle() : void
+      {
+         this._englishTitle = new Sprite();
+         this._englishTitle.mouseEnabled = false;
+         this._englishTitle.mouseChildren = false;
+         this._englishTitle.x = 4;
+         this._englishTitle.y = -1;
+         this._englishTitle.graphics.lineStyle(1,0xD6A655);
+         this._englishTitle.graphics.beginFill(0x593513);
+         this._englishTitle.graphics.drawRoundRect(0,0,140,20,4,4);
+         this._englishTitle.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",12,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.width = 140;
+         field.height = 20;
+         field.text = "Room Info";
+         this._englishTitle.addChild(field);
+         addChild(this._englishTitle);
+      }
+
       protected function initView() : void
       {
          this._bg = ComponentFactory.Instance.creatBitmap("asset.room.view.smallMapInfoPanel.roomSmallMapPanelBgAsset");
@@ -104,6 +133,8 @@ package room.view.smallMapInfoPanel
       
       public function dispose() : void
       {
+         ObjectUtils.disposeObject(this._englishTitle);
+         this._englishTitle = null;
          this._info.removeEventListener(RoomEvent.MAP_CHANGED,this.__update);
          this._info.removeEventListener(RoomEvent.MAP_TIME_CHANGED,this.__update);
          this._info.removeEventListener(RoomEvent.HARD_LEVEL_CHANGED,this.__update);

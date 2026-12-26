@@ -44,3 +44,11 @@ captions follow the corresponding buttons' visibility and let clicks pass
 through. Rebuild them with `deploy/patch-client.sh`; importing images does not
 apply these captions. This batch compiled successfully but still needs a
 browser layout review.
+
+Player-slot captions are implemented in `room.view.RoomPlayerItem`. Empty
+slots display Open Slot or Closed Slot, with Click to Open, Click to Close or
+Click to Join when the slot is interactive. Host and Ready replace the original
+status text at the original assets' configured positions. The shared Room Info
+heading is implemented in `room.view.smallMapInfoPanel.BaseSmallMapInfoPanel`.
+Both classes are included in `deploy/patch-client.sh`. This batch passed class
+compilation and SWF structure checks; browser layout review remains pending.
