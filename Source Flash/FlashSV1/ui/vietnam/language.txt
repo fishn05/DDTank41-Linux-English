@@ -185,22 +185,22 @@ tank.serverlist.ServerListPosView.full:Server full. Select another server.
 tank.serverlist.ServerListPosView.maintenance:Under maintenance
 tank.serverlist.ServerListPosView.close:Close
 tank.serverlist.ServerListView.login:Login to server failed
-shop.ShopIIBtnPanel.yellow:Your gold and Xu isn't enough.
-shop.ShopIIBtnPanel.stipple:Xu isn't enough.
-shop.ShopIIBtnPanel.gold:Gold isn't enough.
-shop.ShopIIBtnPanel.buy:Confirmed purchase?
-shop.ShopIIModel.car:Your row is full
-shop.Shop.car:Row
-shop.ShopIIPresentView.give:Set the object of the gift
-shop.ShopIIPresentView.space:The object is not to be left empty.
+shop.ShopIIBtnPanel.yellow:Not enough gold or coins.
+shop.ShopIIBtnPanel.stipple:Not enough coins.
+shop.ShopIIBtnPanel.gold:Not enough gold.
+shop.ShopIIBtnPanel.buy:Confirm purchase?
+shop.ShopIIModel.car:Your cart is full.
+shop.Shop.car:Cart
+shop.ShopIIPresentView.give:Gift Recipient
+shop.ShopIIPresentView.space:Enter a recipient name.
 shop.ShopIISaveFigurePanel.point:Points
-shop.ShopIIShoppingCarItem.stipple:Coin
-shop.ShopIIShoppingCarItem.day:Days
-shop.ShopIIShoppingCarItem.piece:Item
-shop.ShopIIShoppingCarItem.free:Free.
+shop.ShopIIShoppingCarItem.stipple:Coins
+shop.ShopIIShoppingCarItem.day: days
+shop.ShopIIShoppingCarItem.piece:items
+shop.ShopIIShoppingCarItem.free:Free
 shop.ShopIIShoppingCarItem.gold:Gold
 shop.ShopIIShoppingCarItem.money:Coins
-shop.ShopIIShoppingCarItem.forever:Forever.
+shop.ShopIIShoppingCarItem.forever:Permanent
 store.view.fusion.AccessoryDragInArea.overdue:This item has expired.
 store.view.fusion.LoadStrengthenListError:Downloading power-uppression failed!
 store.view.fusion.AccessoryDragInArea.more:You can't add more
@@ -316,44 +316,44 @@ tank.manager.TaskManager.task:Mission List Full
 tank.request.LoadServerListAction.server:Server maintaining, please try again
 ddt.UseGoodsFrame.title:Open
 tank.UseGoodsFrame.number:Please enter the number
-tank.view.bagII.BreakGoodsView.split:Split up.
-tank.view.bagII.BreakGoodsView.num:Count
-tank.view.bagII.BreakGoodsView.number:Number of separated
-tank.view.bagII.BreakGoodsView.input:Please enter the split number
-tank.view.bagII.BreakGoodsView.right:Inaccurate number of separations
-tank.view.bagII.DeleteGoodsBtn.delete:Delete
-tank.view.bagII.DeleteGoodsBtn.sure:Confirm deletion
+tank.view.bagII.BreakGoodsView.split:Split Stack
+tank.view.bagII.BreakGoodsView.num:Quantity
+tank.view.bagII.BreakGoodsView.number:Split quantity
+tank.view.bagII.BreakGoodsView.input:Enter the quantity to split off.
+tank.view.bagII.BreakGoodsView.right:Invalid split quantity.
+tank.view.bagII.DeleteGoodsBtn.delete:Discard
+tank.view.bagII.DeleteGoodsBtn.sure:Confirm discard
 tank.view.bagII.GoodsTipPanel.fire:Attack
 tank.view.bagII.GoodsTipPanel.recovery:Defense
 tank.view.bagII.GoodsTipPanel.agility:Agility
 tank.view.bagII.GoodsTipPanel.lucky:Luck
 tank.view.bagII.GoodsTipPanel.need:Level
-tank.view.bagII.GoodsTipPanel.man:Gender: Nam
+tank.view.bagII.GoodsTipPanel.man:Gender: Male
 tank.view.bagII.GoodsTipPanel.woman:Gender: Female
 tank.view.bagII.GoodsTipPanel.display:(Found not lost)
-tank.view.bagII.GoodsTipPanel.may:It can be enhanced.
+tank.view.bagII.GoodsTipPanel.may:Can be strengthened.
 tank.view.bagII.GoodsTipPanel.compose:Can become
-tank.view.bagII.GoodsTipPanel.strong:It can be enhanced.
-tank.view.bagII.GoodsTipPanel.intensify:Level power. {0} 
+tank.view.bagII.GoodsTipPanel.strong:Can be strengthened.
+tank.view.bagII.GoodsTipPanel.intensify:Strengthening level: {0}
 tank.view.bagII.GoodsTipPanel.he:Become
 tank.view.bagII.GoodsTipPanel.z:Attack
 tank.view.bagII.GoodsTipPanel.x:Defense
 tank.view.bagII.GoodsTipPanel.q:Agility
 tank.view.bagII.GoodsTipPanel.b:Luck
-tank.view.bagII.GoodsTipPanel.use:Eternal Effects
-tank.view.bagII.GoodsTipPanel.less:Rest
-tank.view.bagII.GoodsTipPanel.time:Effects
-tank.view.bagII.GoodsTipPanel.over:Timeoutd
-tank.view.bagII.GoodsTipPanel.hechengshi:Rocks make up
-tank.view.bagII.GoodsTipPanel.qianghuashi:Extensive rock
+tank.view.bagII.GoodsTipPanel.use:Permanent
+tank.view.bagII.GoodsTipPanel.less: remaining: 
+tank.view.bagII.GoodsTipPanel.time:Duration: 
+tank.view.bagII.GoodsTipPanel.over:Expired
+tank.view.bagII.GoodsTipPanel.hechengshi:Synthesis Stone
+tank.view.bagII.GoodsTipPanel.qianghuashi:Strengthening Stone
 tank.view.bagII.GoodsTipPanel.renwu:Quests
-tank.view.bagII.GoodsTipPanel.bangding:Key type: KTTSI
-tank.view.bagII.GoodsTipPanel.zhuangbei:Key type:
-tank.view.cells.BagCell.detrude:Do you want to remove this item?
-tank.view.common.AddPricePanel.xufei2:        Cost type:
+tank.view.bagII.GoodsTipPanel.bangding:Binds on use
+tank.view.bagII.GoodsTipPanel.zhuangbei:Binds on equip
+tank.view.cells.BagCell.detrude:Remove this item?
+tank.view.common.AddPricePanel.xufei2:Currency:
 tank.view.common.AddPricePanel.xu:Renew
-tank.view.common.AddPricePanel.sure:Do you want to delete this object?
-tank.view.common.AddPricePanel.pay:Payment confirmed?
+tank.view.common.AddPricePanel.sure:Discard this item?
+tank.view.common.AddPricePanel.pay:Confirm renewal?
 tank.game.ToolStripView.friend:Friends(F)
 tank.game.ToolStripView.face:Emoticons
 tank.game.ToolStripView.chat:Quick Chat
@@ -468,9 +468,9 @@ tank.view.im.IMFriendList.addFriend:Add Friend
 tank.view.im.IMFriendList.InviteFriend:Please, SNS.
 tank.view.im.IMFriendItem.delete:Delete
 tank.view.im.IMFriendItem.deleteFriend:Confirming this friend's deletion?
-shop.ShopIITryDressView.repeal:Go back to the old form.
-shop.ShopIITryDressView.returnToBegin1:Desponsor
-shop.ShopIITryDressView.returnToBegin2:Reselect the original shape
+shop.ShopIITryDressView.repeal:Undo the last change.
+shop.ShopIITryDressView.returnToBegin1:Remove all preview items.
+shop.ShopIITryDressView.returnToBegin2:Restore your original appearance.
 road.ui.controls.TabPanel.zhi: The index of the right word 0 Togo {0}
 road.ui.controls.TabPanel.zhijian: In intervals
 tank.game.ToolStripView.limit:Blood is less. 30% I can't kill myself.
@@ -483,12 +483,12 @@ tank.view.bagII.DeleteGoodsBtn.break:Less Points
 tank.room.RoomIIPlayerItem.addFriend:Add Friend
 tank.room.RoomIIPlayerItem.view:View Profile
 tank.room.RoomIIPlayerItem.exitRoom:Kick Player
-tank.view.bagII.BreakGoodsView.wrong2:Please enter quantity
+tank.view.bagII.BreakGoodsView.wrong2:Enter a quantity.
 shop.ShopIITryDressView.hideHat:Hat
 tank.task.TaskPannelPosView.loginPath:Gunny Login
-shop.ShopIISaveFigurePanel.stipple:Gold isn't enough. {0} G
-shop.ShopIISaveFigurePanel.medal: The medal is not enough. {0}
-shop.ShopIIBtnPanel.present:Confirmed?
+shop.ShopIISaveFigurePanel.stipple:Not enough gold. Required: {0} gold.
+shop.ShopIISaveFigurePanel.medal:Not enough medals. Required: {0}.
+shop.ShopIIBtnPanel.present:Send this gift?
 tank.menu.PrivateChat:Private Chat
 tank.menu.ViewInfo:View Profile
 tank.menu.AddFriend:Add Friend
@@ -670,7 +670,7 @@ tank.game.ToolStripView.cannotExit:After we start. 2 One minute, just escaped.
 tank.data.MovementInfo.begin:From {0}
 tank.data.MovementInfo.date:{0}/{1}/{2}
 tank.menu.TotalCount:Matches: {0}
-shop.ShopIIBtnPanel.message.free:Cannot send as a gift
+shop.ShopIIBtnPanel.message.free:Free items cannot be sent as gifts.
 tank.manager.PlayerManager.contributionSelf:You contributed to Guild {0} property points
 tank.manager.PlayerManager.contributionOther:<{0}>a contribution to Guild  {1} property points
 tank.manager.PlayerManager.youUpgrade: You're free <{0}> reached level <{1}>
@@ -682,7 +682,7 @@ tank.manager.PlayerManager.demotionOther: <{0}> Lower <{1}> city <{2}>
 tank.consortia.myconsortia.MyConsortiaAuditingApplyList.cancelLabel:Cancel
 choosecharacter.ChooseCharacterView.pass: Congratulations, the name that works.
 choosecharacter.ChooseCharacterView.lost: Name has been deleted
-tank.view.common.AddPricePanel.xufei1:         The item is expired, the charge is on the line.
+tank.view.common.AddPricePanel.xufei1:This item has expired. Renew it to use it again.
 hours:hours
 tank.consortia.club.CreatConsortiaFrame.yourGold:Gold isn't enough.
 tank.game.LeftPlayerCartoonView.Name:P-turn Shortcut 
@@ -696,8 +696,8 @@ tank.view.enthrallCheckFrame.checkBtn: _Other Organiser
 tank.view.enthrallCheckFrame.checkCode:Are You Human?
 tank.view.enthrallCheckFrame.checkTitle:Check your name.
 tank.view.enthrallCheckFrame.checkAlert:Wrong information, please re-enter! 
-shop.ShopIIBtnPanel.lackGold: Gold isn't enough.
-shop.ShopIIBtnPanel.fullBagAlert: Buy failed, fill your pockets
+shop.ShopIIBtnPanel.lackGold:Not enough gold.
+shop.ShopIIBtnPanel.fullBagAlert:Purchase failed. Your bag is full.
 tank.consortia.club.CreatConsortiaFrame.consortiaName:Guild has the forbidden word.
 tank.view.changeColor.lackCard:Disappeared. {0} The needle, go on?
 tank.view.changeColor.sexAlert:Sex doesn't fit.
@@ -861,8 +861,8 @@ tank.view.bagII.baglocked.BagLockedUpdateFrame.oldPassWord:Current password
 tank.view.bagII.baglocked.BagLockedUpdateFrame.newPassWord:New password
 tank.view.bagII.baglocked.BagLockedUpdateFrame.wrong:The password doesn't match. Please re-enter.
 tank.view.bagII.baglocked.BagLockedUpdateFrame.titleText:Edit code 2
-tank.view.bagII.BagIIView.bagLockedBtn:Code Settings 2
-tank.view.bagII.BagIIView.level:Not enough level
+tank.view.bagII.BagIIView.bagLockedBtn:Bag Password
+tank.view.bagII.BagIIView.level:Your level is too low.
 delet:Delete
 tank.view.bagII.GoodsTipPanel.free: Resistance
 tank.view.bagII.GoodsTipPanel.life:HP
@@ -878,7 +878,7 @@ accept:Claim
 refuse:Decline
 tank.view.common.church.ProposeResponseFrame.titleText:A proposal.
 tank.view.common.church.ProposeResponseFrame.msg:You refuse the proposal of the <{0}>! 
-tank.view.common.AddPricePanel.label:         This item expires, and it's on charge.
+tank.view.common.AddPricePanel.label:This item has expired. Renew it to use it again.
 tank.view.common.CheckCodePanel.titleText:Check code
 tank.view.continuation.ContinuationItem.initCom:Select waste time
 tank.view.emailII.EmailIIStripSended.sender_txt:To:
@@ -898,9 +898,9 @@ prePage:Previous Page
 firstPage:Trang 1
 tank.roomlist.RoomListIICreateRoomView.DESCRIPTION:Matchmaking chooses your opponents automatically. This is the main battle mode.
 tank.roomlist.RoomListIICreateRoomView.DESCRIPTION2:Practice against opponents you choose. Rewards are reduced.
-shop.DataError.NoGood:Bad data, no objects found
-shop.ShopIISaveFigurePanel.okBtn.label:Payment
-shop.ShopIISaveFigurePanel.cancelBtn.label:No pay
+shop.DataError.NoGood:Item data could not be found.
+shop.ShopIISaveFigurePanel.okBtn.label:Buy
+shop.ShopIISaveFigurePanel.cancelBtn.label:Cancel
 store.StoreIIComposeBG.consortiaRate_txt:Guild Import {0}%
 MarryIcon.hubby:It's a wife.
 MarryIcon.wife:husband.
@@ -957,7 +957,7 @@ tank.room.RoomIIView2.notenoughmoney.title:Notice
 tank.room.RoomIIView2.notenoughmoney.content:Not enough coins. Top up now?
 tank.room.RoomIIView2.confirmtostartgame:This costs 100 coins. Continue?
 continue:continue
-shop.ShopIISaveFigurePanel.gift: There's not enough of that,{0}
+shop.ShopIISaveFigurePanel.gift:Not enough vouchers. Required: {0}.
 tank.data.EquipType.offhand: back up
 tank.view.bagII.GoodsTipPanel.ciclehole: attribute plug
 tank.view.bagII.GoodsTipPanel.recthole: Defense plug.
@@ -1002,22 +1002,22 @@ tank.gameover.takecard.money:coins
 tank.gameover.takecard.gifttoken:vouchers
 tank.gameover.takecard.money:coins
 tank.game.gameplayer.proplist.full:The props are full. They're not working.
-tank.view.shortcutforge.tip:blacksmith shortcut
-tank.view.equipretrieve.tip:Training Things
-tank.view.equipretrieve.success:Making Things Successful
-tank.view.equipretrieve.helpTip:The Exemplification Theorem
-tank.view.equipretrieve.bagHasFull:Bags full, temporary items sent to mailbox
-tank.view.equipretrieve.countlack:The amount of goods is not enough.
-tank.view.equipretrieve.needsixteen:Advancing 16 can refine things.
-tank.dialog.showbugleframe.ok:buying confirmation
-tank.dialog.showbugleframe.bigbugletitle:Buy a big speaker.
-tank.dialog.showbugleframe.smallbugletitle:Quick buy small speaker
-tank.view.ReworkNameView.consortiaReworkName:Edit guild name
-tank.view.ReworkNameView.reworkName:name correction
-tank.view.ReworkNameView.okLabel:Edit Confirmation
-tank.view.ReworkNameView.inputName:Enter nickname
-tank.view.ReworkNameView.consortiaInputName:Please enter a new name
-tank.view.ReworkNameView.reworkNameComplete:fix success name, new name in 24They're in effect.
+tank.view.shortcutforge.tip:Forge
+tank.view.equipretrieve.tip:Refine Equipment
+tank.view.equipretrieve.success:Equipment refined successfully.
+tank.view.equipretrieve.helpTip:Refining Help
+tank.view.equipretrieve.bagHasFull:Your bag is full. Items were sent to your mailbox.
+tank.view.equipretrieve.countlack:Not enough items.
+tank.view.equipretrieve.needsixteen:Reach level 16 to refine equipment.
+tank.dialog.showbugleframe.ok:Confirm Purchase
+tank.dialog.showbugleframe.bigbugletitle:Buy Megaphone
+tank.dialog.showbugleframe.smallbugletitle:Buy Small Megaphone
+tank.view.ReworkNameView.consortiaReworkName:Rename Guild
+tank.view.ReworkNameView.reworkName:Rename Character
+tank.view.ReworkNameView.okLabel:Confirm
+tank.view.ReworkNameView.inputName:Enter a new nickname
+tank.view.ReworkNameView.consortiaInputName:Enter a new guild name
+tank.view.ReworkNameView.reworkNameComplete:Name changed. It may take up to 24 hours to appear.
 tank.view.bagII.GoodsTipPanel.over1: The item is expired. {0} days
 tank.view.bagII.GoodsTipPanel.over2: Cleared, please pay back in time
 tank.view.bagII.GoodsTipPanel.over3: The object is expired, it'll be smaller. {0}
@@ -1054,7 +1054,7 @@ tank.view.personalinfoII.damage:damage
 tank.view.personalinfoII.damageDetail:The basic damage you can create in combat. 
 tank.view.ClientDownloading.Tip:use post-print clitent\nEnter, faster game! \nMore, higher, higher!
 tank.view.DownloadingView.titleText:Client load 
-tank.view.bagII.BagIIView.bagFinishingBtn:Pack your bags 
+tank.view.bagII.BagIIView.bagFinishingBtn:Sort Bag
 tank.view.store.matteTips:If the props have a jewel-like hole,\ncan bring treasure to the setting 
 tank.view.GoldInadequate:The gold isn't enough. Is it the chest? 
 tank.game.GameViewBase.Hint:<FONT SIZE='16' FACE='Arial Unicode MS' KERNING='2' COLOR='#00 77bc'><B>Infinite prop cards expired, clicking on the powerbar!</B></FONT>
@@ -1078,9 +1078,9 @@ tank.view.common.bossFight:Hit BOSS
 tank.view.common.duplicateFight:Subscript:
 tank.gameover.clientGainEXP:user clitent received experience 
 tank.gameover.times:times 
-shop.view.madelLack:The badge's not enough. 
-shop.view.lackCoin:Money isn't enough. Buy failed. 
-shop.view.present:give 
+shop.view.madelLack:Not enough medals.
+shop.view.lackCoin:Purchase failed. Not enough coins.
+shop.view.present:Gift
 tank.auctionHouse.view.pleaseInputOnThere:Please enter the object name
 tank.auctionHouse.view.cloth:Clothe
 tank.auctionHouse.view.beauty:Nice.
@@ -1171,9 +1171,9 @@ tank.loginstate.guildNameModify:GUILD editor
 tank.loginstate.inputInvalidate:name including invalid character 
 tank.loginstate.allNull:The name cannot be filled with space. 
 tank.loginstate.inputNickName:Come on, nicknames!
-shop.view.restore:Go back to the beginning
-shop.view.cantPresent:a needle or a badge cannot be donated 
-shop.view.giftLack:It's not enough. 
+shop.view.restore:Restore your original appearance.
+shop.view.cantPresent:Only items purchased with coins can be sent as gifts.
+shop.view.giftLack:Not enough vouchers.
 store.states.hatOpenProperty:Successfulize, Your Hat has a new property
 store.states.hatOpenDefense:Successfulize, your hat has new defenses
 store.states.clothOpenProperty:Successfulize, your clothes have new attribute slots
@@ -1236,7 +1236,7 @@ tank.view.bagII.SellGoodsBtn.CantSellEquip:You can't sell this high value.
 tank.game.GameView.getgoodstip.broadcast:Congratulations. {0} present {1} received 
 tank.game.GameView.getgoodstip:[{0}] present {1} received  
 tank.view.common.BuggleView.cross:]Use the world speaker to broadcast the news:
-tank.dialog.showbugleframe.crossbugletitle:Buy the world’s loud speakers
+tank.dialog.showbugleframe.crossbugletitle:Buy Global Megaphone
 tank.game.GameView.unexpectedBattle:Fight!
 tank.game.GameView.dungeonBattle:Dungeon battle
 tank.room.duplicate.notOpen:This dungeon is not open yet.
@@ -1377,7 +1377,7 @@ store.view.ShortcutBuyCell.Stone1:Chu Count
 store.view.ShortcutBuyCell.Stone2:Lu Yu
 store.view.ShortcutBuyCell.Stone3:Thanh Long
 store.view.ShortcutBuyCell.Stone4:White Tiger
-shop.ShopIIModel.GoodsNumberLimit: There's not much more stuff that can be bought.
+shop.ShopIIModel.GoodsNumberLimit:You have reached the purchase limit for this item.
 church.churchScene.frame.ModifyDiscriptionFrame.word:Characters
 tank.hotSpring.money:Coins
 tank.hotSpring.gold:Gold
@@ -1410,7 +1410,7 @@ tank.timeBox.awardsInfo:The Reward
 tank.timebox.second:seconds
 tanl.timebox.tipMes:When the time's up, you'll get a good reward.
 tank.game.GameView.RouletteBattle:Entebbe Draws a Visit
-tank.dialog.showbugleframe.rouletteKey:Keys to Quick Buying
+tank.dialog.showbugleframe.rouletteKey:Buy Keys
 tank.view.store.consortiaRateI:You haven't joined the guild
 tank.view.store.consortiaRateII:Achild Gift {0}/{1}
 tank.view.store.consortiaRateIII:The studio level needs to be bigger. 0
@@ -1910,8 +1910,8 @@ ddt.room.cantOpenMuti:Advancing 6 can click here to increase the number of peopl
 ddt.playerManager.addFriend.isRefused:Friends have established their refusal to make friends!
 room.view.roomView.MatchRoomView.roundTimeTip:The clock of the countdown in the battle has dropped. 10s
 room.view.roomView.MatchRoomView.challengeTip:Enabled feature of war, can select a room in the game room or select one\n The name of someone else and choose to fight.
-shop.manager.ShopBuyManager.textImg:Buying Count
-shop.view.ShopRankingView.NoSearchResults:No result found
+shop.manager.ShopBuyManager.textImg:Quantity
+shop.view.ShopRankingView.NoSearchResults:No matching items found.
 im.playerState.awayReply:I'm not available right now. I'll be in touch.
 im.playerState.busyReply:I'm in the middle of something right now. Please contact me later.
 im.playerState.noDisturbReply:Please don't bother.
@@ -1927,8 +1927,8 @@ ddt.consortia.event.quite:{0} {1} Disfellowshipping guild {2}!
 ddt.consortia.event.join:{0} {1} New recruits. {2}! 
 im.playerState.shopping:Buy
 ddt.view.bossbox.AwardsView.TheNextTimeText:Let's go online. {0}You'll get your reward later.
-shop.view.ShopRankingView.shopSearchText:Please enter the object name
-shop.view.ShopRankingView.PleaseEnterTheKeywords:Please enter the key word
+shop.view.ShopRankingView.shopSearchText:Enter an item name
+shop.view.ShopRankingView.PleaseEnterTheKeywords:Enter a search term.
 im.imView.giftBtnTip:Gift Box
 ddt.giftSystem.openGiftBtn.text:Advancing 16 can open the gift box
 ddt.giftSystem.openCardBtn.text:Advancing 25 You can open the card album.
@@ -1958,8 +1958,8 @@ ddt.cardSystem.cardEquip.cannotOpen3:You do not have a level card 20No, no, no. 
 ddt.cardSystem.cardEquip.cannotOpen4:You do not exist 3 level tag 20No, no, no. No, I can't close the number-point card. 4
 ddt.cardSystem.upgrade.explain:Card - Advancing Profession
 ddt.cardSystem.cardView.explain:Card Card Theorem
-shop.view.ShopRightView.getSimpleAlert.title:Get free
-shop.view.ShopRightView.getSimpleAlert.msg:Every Day You Have 1 Free pick, want to do it?
+shop.view.ShopRightView.getSimpleAlert.title:Claim Free Item
+shop.view.ShopRightView.getSimpleAlert.msg:You can claim one free item each day. Claim it now?
 ddt.roomLoading.tips0:In combat, "Enter" can chat now.
 ddt.roomLoading.tips1:Use your own card card to upgrade the card
 ddt.roomLoading.tips2:Master/Teng, you've all received your reward
@@ -2296,7 +2296,7 @@ store.ShowSuccessRate.sociatyTxt:guild
 tank.data.EquipType.decorate: Jewelry
 tank.room.difficulty.all:All
 tank.room.difficulty.none:None
-tank.dialog.showbugleframe.texpQuickBuy:Buying fresh water
+tank.dialog.showbugleframe.texpQuickBuy:Buy Training Potion
 tank.view.personalinfoII.luckyday:[Plus, lucky day. ]
 tank.view.continuation.contiuationTitle:We're on the next charge.	
 tank.view.HealStone.ErrorGrade: Level {0} To go back to the top of this rock.	
@@ -2646,7 +2646,7 @@ eliteGame.readyFrame.readyOk:Ready
 store.fusion.donMoveGoods:Improving objects, unable to move objects!
 store.fusion.autoSplit.inputNumber:Import filter volume
 loading.asset:Source File
-shop.buyAvatarFail:Some items are not allowed to buy
+shop.buyAvatarFail:This item cannot be purchased here.
 email.complain.confim:Confirm this is a spam?
 tank.trainer.fightAction.newHandTip1:You're against your opponent, please correct the direction.
 tank.trainer.fightAction.newHandTip2:Too strong, try a little light.
@@ -3362,7 +3362,7 @@ worldboss.buyBuff.confirmFrame.desc3:Cost {0} Basic damage damage. 1 floor ({1})
 worldboss.buyBuff.confirmFrame.desc4:Each floor costs {0} Xu bought it 20 Close level.
 worldboss.buyBuff.confirmFrame.desc5:Cost {0} The key to basic damage 1 floor ({1})
 worldboss.buyBuff.confirmFrame.desc6:Each floor costs {0} The key is here 20 Close level.
-shop.PresentFrame.OkBtnText:Confirm 
+shop.PresentFrame.OkBtnText:Confirm
 tank.game.ToolStripView.recentContact:Closest Contact
 tank.view.im.Friend:Friends
 #5.1.5圣诞节版本
@@ -3526,5 +3526,5 @@ avatarCollection.delayConfirmFrame.promptTxt:Supplies need to be saved <FONT COL
 avatarCollection.delayConfirmFrame.noEnoughHonor:The honor is not enough.
 avatarCollection.doActive.donnotHas:This costume is not yet received
 avatarCollection.buyConfirm.tipTxt:Use {0} Did Xu buy triggers and costumes?
-shop.buyAvatarFail:Objects cannot be bought with shortcuts
+shop.buyAvatarFail:This item cannot be purchased here.
 ddt.league.restCountTipTxt:The Warrior is still: {0}/{1}

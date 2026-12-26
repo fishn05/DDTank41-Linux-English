@@ -152,3 +152,9 @@ checkout and color controls. `ShopGoodItem` captions the per-item Gift, Buy
 and Claim buttons, following their existing visibility. The inventory
 stack-splitting control is labeled Split, matching `BreakGoodsBtn` behavior.
 All changed classes compiled; browser layout review remains pending.
+
+The language catalog has 92 revised entries for shop purchases, gifting,
+search, inventory splitting, binding, expiry, refining, renewal, megaphones
+and renaming. Placeholder sequences, HTML tags and original line endings
+were checked during the update. The inventory action source was also cleaned
+up for whitespace.

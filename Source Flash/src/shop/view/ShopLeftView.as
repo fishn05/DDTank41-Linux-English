@@ -75,7 +75,7 @@ package shop.view
          this.addEnglishControlLabel(this.prop.panelCartBtn,"Checkout",11);
          this.addEnglishControlLabel(this.prop.panelColorBtn,"Colors",11);
       }
-      
+
       private function addEnglishControlLabel(target:Sprite, label:String, size:int = 11, vertical:Boolean = false) : void
       {
          var caption:Sprite = new Sprite();
