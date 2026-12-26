@@ -54,9 +54,13 @@ CLASSES=(
   room.view.smallMapInfoPanel.MissionRoomSmallMapInfoPanel
   room.view.smallMapInfoPanel.MatchRoomSmallMapInfoPanel
   room.view.smallMapInfoPanel.ChallengeRoomSmallMapInfoPanel
+  room.view.RoomViewerItem
   room.view.RoomPlayerItem
   room.view.RoomRightPropView
   room.view.roomView.BaseRoomView
+  room.view.roomView.ChallengeRoomView
+  room.view.roomView.DungeonRoomView
+  room.view.roomView.MissionRoomView
   room.view.chooseMap.BaseMapItem
   room.view.chooseMap.DungeonMapItem
   room.view.chooseMap.ChallengeChooseMapView

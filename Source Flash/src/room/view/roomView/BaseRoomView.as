@@ -121,11 +121,16 @@ package room.view.roomView
          {
             this.addEnglishActionCaption(this._roomPropView,"Spectators",16,323,198,23,14);
          }
+         this.addEnglishRoomControlCaptions();
          this.updateEnglishActionCaptions();
       }
 
+      protected function addEnglishRoomControlCaptions() : void
+      {
+      }
+
       // Separate captions follow the buttons without entering animated timelines.
-      private function addEnglishActionCaption(button:DisplayObject, label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : void
+      protected function addEnglishActionCaption(button:DisplayObject, label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : TextField
       {
          var caption:Sprite = new Sprite();
          caption.mouseEnabled = false;
@@ -147,6 +152,7 @@ package room.view.roomView
          caption.addChild(field);
          addChild(caption);
          this._englishActionCaptions.push({button:button,caption:caption,left:left,top:top});
+         return field;
       }
 
       private function updateEnglishActionCaptions() : void

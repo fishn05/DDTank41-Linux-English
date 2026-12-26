@@ -90,6 +90,8 @@ package room.view.roomView
       private var _botBtn:Sprite;
       
       private var _botTxt:TextField;
+
+      private var _englishCrossZoneText:TextField;
       
       private var _botBtnEnabled:Boolean;
       
@@ -194,6 +196,10 @@ package room.view.roomView
       private function __crossZoneChangeHandler(param1:RoomEvent) : void
       {
          this._crossZoneBtn.selected = _info.isCrossZone;
+         if(this._englishCrossZoneText)
+         {
+            this._englishCrossZoneText.text = _info.isCrossZone ? "Global" : "Local";
+         }
          if(_info.isCrossZone)
          {
             MessageTipManager.getInstance().show(LanguageMgr.GetTranslation("tank.room.RoomIIView.cross.kuaqu"));
@@ -390,6 +396,11 @@ package room.view.roomView
          }
       }
       
+      override protected function addEnglishRoomControlCaptions() : void
+      {
+         this._englishCrossZoneText = addEnglishActionCaption(this._crossZoneBtn,_info.isCrossZone ? "Global" : "Local",0,42,66,30,12);
+      }
+
       override protected function initView() : void
       {
          if(QueueManager.facebookResumeEnable)

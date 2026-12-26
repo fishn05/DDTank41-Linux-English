@@ -6,6 +6,7 @@ package room.view
    import com.pickgliss.ui.core.Disposeable;
    import com.pickgliss.ui.image.ScaleLeftRightImage;
    import com.pickgliss.ui.text.FilterFrameText;
+   import com.pickgliss.utils.ObjectUtils;
    import ddt.events.RoomEvent;
    import ddt.manager.GameInSocketOut;
    import ddt.manager.LanguageMgr;
@@ -21,6 +22,8 @@ package room.view
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.geom.Point;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import game.GameManager;
    import game.model.GameInfo;
    import im.IMController;
@@ -41,7 +44,7 @@ package room.view
       
       private var _bgWidth:int;
       
-      private var _waitingBitmap:Bitmap;
+      private var _waitingBitmap:Sprite;
       
       private var _closeBitmap:Bitmap;
       
@@ -77,7 +80,7 @@ package room.view
       {
          buttonMode = true;
          this._bg = ComponentFactory.Instance.creatComponentByStylename("room.ViewerItemBg");
-         this._waitingBitmap = ComponentFactory.Instance.creatBitmap("asset.room.ViewerWaiting");
+         this._waitingBitmap = this.createEnglishWaitingCaption();
          this._closeBitmap = ComponentFactory.Instance.creatBitmap("asset.room.ViewerClose");
          this._headFigureFrame = ComponentFactory.Instance.creatBitmap("asset.room.ViewerHeadFigureFrame");
          this._viewInfoBtn = ComponentFactory.Instance.creatComponentByStylename("asset.room.view.RoomPlayerItem.ViewInfoButton");
@@ -106,6 +109,28 @@ package room.view
          this.initEvents();
       }
       
+      private function createEnglishWaitingCaption() : Sprite
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,this._bgWidth - 12,24,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",12,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.width = this._bgWidth - 12;
+         field.height = 24;
+         field.text = "Waiting";
+         caption.addChild(field);
+         return caption;
+      }
+
       public function set opened(param1:Boolean) : void
       {
          this._opened = param1;
@@ -344,7 +369,7 @@ package room.view
             {
                this._waitingBitmap.parent.removeChild(this._waitingBitmap);
             }
-            this._waitingBitmap.bitmapData.dispose();
+            ObjectUtils.disposeObject(this._waitingBitmap);
             this._waitingBitmap = null;
          }
          if(this._closeBitmap)

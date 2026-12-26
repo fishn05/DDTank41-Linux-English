@@ -105,3 +105,12 @@ catalog instead of requesting a title bitmap. Map previews, the settings
 button and host controls retain their existing behavior. Both classes are
 included in the rebuild script and compiled successfully. Browser layout
 review remains pending.
+
+Spectator slots in `room.view.RoomViewerItem` now display Waiting in English.
+The original closed-slot icon, slot state handling and portrait controls are
+retained. A shared caption hook in `BaseRoomView` adds Swap Team to the
+challenge, dungeon and mission room controls. `MatchRoomView` captions its
+matchmaking scope as Local or Global and updates the text on the existing
+server-confirmed scope event. Existing button icons and actions are retained.
+The rebuild script compiles the base class before the room subclasses. All
+six changed classes compiled; browser layout review remains pending.

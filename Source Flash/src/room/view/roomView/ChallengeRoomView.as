@@ -136,6 +136,11 @@ package room.view.roomView
          addChild(_viewerItems[1]);
       }
       
+      override protected function addEnglishRoomControlCaptions() : void
+      {
+         addEnglishActionCaption(this._btnSwitchTeam,"Swap Team",0,44,64,25,10);
+      }
+
       override protected function initView() : void
       {
          this._bg = ComponentFactory.Instance.creatBitmap("asset.room.ChallengeRoomBg1");
