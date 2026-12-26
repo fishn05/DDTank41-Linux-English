@@ -59,3 +59,12 @@ use Dragon Battle and Chicken Battle titles. `ddt.view.tips.FineSuitTipsSimple`
 uses English equipment tiers and bonus stats; M. Resist is abbreviated to fit
 the existing two-column tooltip. These classes are included in the client
 rebuild script. Compilation passed; browser layout review remains pending.
+
+Match-room settings in `room.view.chooseMap.MatchRoomSetView` now have English
+Room Type, Match, Room Name and Password captions. They share the frame's
+content coordinates and avoid the name field, password field and checkbox.
+`room.view.bigMapInfoPanel.DungeonBigMapInfoPanel` adds Choose Dungeon to the
+existing selector button, inheriting its visibility and hover alpha. These
+changes translate the controls; any text embedded in downloaded map preview
+images is separate. Both classes are listed in the rebuild script and compiled
+successfully. Browser layout review remains pending.

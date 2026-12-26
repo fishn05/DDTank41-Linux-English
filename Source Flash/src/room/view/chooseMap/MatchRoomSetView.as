@@ -12,6 +12,7 @@ package room.view.chooseMap
    import com.pickgliss.ui.image.ScaleFrameImage;
    import com.pickgliss.ui.text.FilterFrameText;
    import com.pickgliss.ui.vo.AlertInfo;
+   import com.pickgliss.utils.ObjectUtils;
    import ddt.manager.GameInSocketOut;
    import ddt.manager.LanguageMgr;
    import ddt.manager.MessageTipManager;
@@ -21,6 +22,8 @@ package room.view.chooseMap
    import flash.display.Bitmap;
    import flash.display.Sprite;
    import flash.events.MouseEvent;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import room.RoomManager;
    import room.model.RoomInfo;
    
@@ -53,6 +56,8 @@ package room.view.chooseMap
       private var _textImage:Bitmap;
       
       private var _passBg:ScaleFrameImage;
+
+      private var _englishCaptions:Sprite;
       
       public function MatchRoomSetView()
       {
@@ -119,8 +124,41 @@ package room.view.chooseMap
          this._checkBox.addEventListener(MouseEvent.CLICK,this.__checkBoxClick);
          this._frame.addEventListener(FrameEvent.RESPONSE,this.__frameEventHandler);
          this.updateRoomInfo();
+         this.installEnglishCaptions();
       }
       
+      private function installEnglishCaptions() : void
+      {
+         this._englishCaptions = new Sprite();
+         this._englishCaptions.mouseEnabled = false;
+         this._englishCaptions.mouseChildren = false;
+         this._frame.addToContent(this._englishCaptions);
+         this.addEnglishCaption("Room Type",3,10,90,25,13);
+         this.addEnglishCaption("Match",103,8,170,28,14);
+         this.addEnglishCaption("Room Name",17,68,94,25,12);
+         this.addEnglishCaption("Password",17,100,68,24,11);
+      }
+
+      private function addEnglishCaption(label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : void
+      {
+         this._englishCaptions.graphics.lineStyle(1,0xD6A655);
+         this._englishCaptions.graphics.beginFill(0x593513);
+         this._englishCaptions.graphics.drawRoundRect(left,top,captionWidth,captionHeight,4,4);
+         this._englishCaptions.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.x = left;
+         field.y = top + Math.max(0,(captionHeight - size * 1.4) / 2);
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         this._englishCaptions.addChild(field);
+      }
+
       private function updateRoomInfo() : void
       {
          this._explainTxt.text = RoomManager.Instance.current.Name;
@@ -212,6 +250,8 @@ package room.view.chooseMap
       {
          if(!this._isDisposed)
          {
+            ObjectUtils.disposeObject(this._englishCaptions);
+            this._englishCaptions = null;
             this._frame.removeEventListener(FrameEvent.RESPONSE,this.__frameEventHandler);
             removeChild(this._frame);
             if(parent)
