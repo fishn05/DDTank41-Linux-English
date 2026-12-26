@@ -179,3 +179,9 @@ captions. They cover donations, buildings, membership actions, leader tools,
 member-table headings and application controls. Labels were checked against
 the existing click handlers. All four classes compiled; browser layout
 review remains pending.
+
+`game.view.experience.ExpResultSeal` uses English Victory, Defeat, 2x XP and
+2x Merit panels at the original asset bounds, keeping the existing star
+and light effects. `ExpView` captions Your Results while retaining the
+original title-frame border and tween. Both classes compiled; browser
+layout review remains pending.

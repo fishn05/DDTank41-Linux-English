@@ -125,6 +125,7 @@ CLASSES=(
   consortion.view.selfConsortia.MemberList
   consortion.view.selfConsortia.ChairmanChannelPanel
   consortion.view.club.ClubView
+  game.view.experience.ExpResultSeal
 )
 
 REGISTER_CLASSES=(

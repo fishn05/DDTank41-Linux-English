@@ -9,6 +9,8 @@ package game.view.experience
    import flash.display.MovieClip;
    import flash.display.Sprite;
    import flash.geom.Point;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    
    public class ExpResultSeal extends Sprite implements Disposeable
    {
@@ -24,7 +26,7 @@ package game.view.experience
       
       private var _luckyOffer:Boolean;
       
-      private var _bitmap:Bitmap;
+      private var _bitmap:Sprite;
       
       private var _starMc:MovieClip;
       
@@ -47,7 +49,7 @@ package game.view.experience
          PositionUtils.setPos(this,"experience.ResultSealPos");
          if(this._result == WIN)
          {
-            this._bitmap = ComponentFactory.Instance.creatBitmap("asset.experience.rightViewWin");
+            this._bitmap = this.createEnglishSeal("asset.experience.rightViewWin","Victory",26,0x76511A,0xE8C663);
             this._starMc = ComponentFactory.Instance.creat("experience.WinStar");
             this._effectMc = ComponentFactory.Instance.creat("experience.WinEffectLight");
             addChild(this._starMc);
@@ -55,16 +57,16 @@ package game.view.experience
          }
          else
          {
-            this._bitmap = ComponentFactory.Instance.creatBitmap("asset.experience.rightViewLose");
+            this._bitmap = this.createEnglishSeal("asset.experience.rightViewLose","Defeat",26,0x253E59,0x8EBAD6);
          }
          addChild(this._bitmap);
          if(this._luckyExp)
          {
-            this._luckyShapes.push(ComponentFactory.Instance.creat("asset.expView.LuckyExp"));
+            this._luckyShapes.push(this.createEnglishSeal("asset.expView.LuckyExp","2x XP",18,0x253E59,0x8EBAD6));
          }
          if(this._luckyOffer)
          {
-            this._luckyShapes.push(ComponentFactory.Instance.creat("asset.expView.LuckyOffer"));
+            this._luckyShapes.push(this.createEnglishSeal("asset.expView.LuckyOffer","2x Merit",16,0x253E59,0x8EBAD6));
          }
          var _loc1_:Point = ComponentFactory.Instance.creat("experience.ResultSealLuckyLeft");
          var _loc2_:int = 0;
@@ -76,6 +78,32 @@ package game.view.experience
          }
       }
       
+      private function createEnglishSeal(resource:String, label:String, size:int, fill:uint, border:uint) : Sprite
+      {
+         var asset:Bitmap = ComponentFactory.Instance.creatBitmap(resource);
+         var seal:Sprite = new Sprite();
+         seal.mouseEnabled = false;
+         seal.mouseChildren = false;
+         seal.x = asset.x;
+         seal.y = asset.y;
+         seal.graphics.lineStyle(2,border);
+         seal.graphics.beginFill(fill);
+         seal.graphics.drawRoundRect(0,0,asset.width,asset.height,16,16);
+         seal.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.y = Math.max(0,(asset.height - size * 1.4) / 2);
+         field.width = asset.width;
+         field.height = asset.height;
+         field.text = label;
+         seal.addChild(field);
+         return seal;
+      }
+
       public function dispose() : void
       {
          if(this._starMc && this._starMc.parent)
