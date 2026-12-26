@@ -121,6 +121,10 @@ CLASSES=(
   im.IMView
   email.view.ReadingView
   email.view.WritingView
+  consortion.view.selfConsortia.BuildingManager
+  consortion.view.selfConsortia.MemberList
+  consortion.view.selfConsortia.ChairmanChannelPanel
+  consortion.view.club.ClubView
 )
 
 REGISTER_CLASSES=(

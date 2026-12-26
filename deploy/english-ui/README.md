@@ -172,3 +172,10 @@ options and COD while leaving checkbox indicators clear. Twenty-one mail
 catalog entries were corrected against the client validation conditions,
 including the 200-character limit. All three classes compiled; browser
 layout review remains pending.
+
+Guild controls in `consortion.view.selfConsortia.BuildingManager`, `MemberList`,
+`ChairmanChannelPanel` and `consortion.view.club.ClubView` now have English
+captions. They cover donations, buildings, membership actions, leader tools,
+member-table headings and application controls. Labels were checked against
+the existing click handlers. All four classes compiled; browser layout
+review remains pending.
