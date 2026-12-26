@@ -27,6 +27,9 @@ else
   sql < /ddtank/sql/english-server.sql
 fi
 
+# Keep restored seeds and fresh installations on the English procedure messages.
+sql < /ddtank/sql/english-messages.sql
+
 password=$(printf '%s' "${DDTANK_DB_PASSWORD:?set DDTANK_DB_PASSWORD}" | sed "s/'/''/g; s/\\\\/\\\\\\\\/g")
 sql <<SQL
 CREATE USER IF NOT EXISTS 'ddtank'@'%' IDENTIFIED BY '$password';

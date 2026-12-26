@@ -37,7 +37,7 @@ package ddt.view.tips
       
       public function FineSuitTipsSimple()
       {
-         this._typeNameArr = ["Trang phục đá","Trang phục đồng","Trang phục bạc","Trang phục vàng","Trang phục ngọc","Trang phục ngọc"];
+         this._typeNameArr = ["Stone","Bronze","Silver","Gold","Jade","Jade"];
          super();
       }
       
@@ -53,7 +53,7 @@ package ddt.view.tips
          addChild(this._typeText);
          this._title = ComponentFactory.Instance.creat("storeFine.simpleTip.titleText");
          PositionUtils.setPos(this._title,"suitTip.title.Pos");
-         this._title.text = "Tiền thưởng";
+         this._title.text = "Bonuses";
          addChild(this._title);
          this._defenceTxt = ComponentFactory.Instance.creat("storeFine.simpleTip.propertyText");
          PositionUtils.setPos(this._defenceTxt,"suitTip.por0.Pos");
@@ -99,11 +99,11 @@ package ddt.view.tips
          }
          this._typeText.textFormatStyle = "finesuit.simpleTip.tf" + _loc4_.toString();
          this._typeText.filterString = "finesuit.simpleTip.gf" + _loc4_.toString();
-         this._defenceTxt.htmlText = "Phòng thủ <font color=\'#76ff80\'>+" + _loc2_.Defence + "</font>";
-         this._luckTxt.htmlText = "May mắn <font color=\'#76ff80\'>+" + _loc2_.Luck + "</font>";
-         this._magicDefTxt.htmlText = "Ma Kháng <font color=\'#76ff80\'>+" + _loc2_.MagicDefence + "</font>";
-         this._armorTxt.htmlText = "Hộ giáp <font color=\'#76ff80\'>+" + _loc2_.Armor + "</font>";
-         this._agilityTxt.htmlText = "Nhanh nhẹn <font color=\'#76ff80\'>+" + _loc2_.Agility + "</font>";
+         this._defenceTxt.htmlText = "Defense <font color=\'#76ff80\'>+" + _loc2_.Defence + "</font>";
+         this._luckTxt.htmlText = "Luck <font color=\'#76ff80\'>+" + _loc2_.Luck + "</font>";
+         this._magicDefTxt.htmlText = "M. Resist <font color=\'#76ff80\'>+" + _loc2_.MagicDefence + "</font>";
+         this._armorTxt.htmlText = "Armor <font color=\'#76ff80\'>+" + _loc2_.Armor + "</font>";
+         this._agilityTxt.htmlText = "Agility <font color=\'#76ff80\'>+" + _loc2_.Agility + "</font>";
          this._healthTxt.htmlText = "HP <font color=\'#76ff80\'>+" + _loc2_.hp + "</font>";
       }
    }

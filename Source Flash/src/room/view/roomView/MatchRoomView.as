@@ -86,10 +86,12 @@ package room.view.roomView
 	  
 	  private var _leagueTxt:FilterFrameText;
       
-      /** "Đấu với: N bot": how many bots to fight when matchmaking falls back to bots (GameInSocketOut.matchBotCount). */
+      /** Number of bots to fight when matchmaking falls back to bots (GameInSocketOut.matchBotCount). */
       private var _botBtn:Sprite;
       
       private var _botTxt:TextField;
+
+      private var _englishCrossZoneText:TextField;
       
       private var _botBtnEnabled:Boolean;
       
@@ -194,6 +196,10 @@ package room.view.roomView
       private function __crossZoneChangeHandler(param1:RoomEvent) : void
       {
          this._crossZoneBtn.selected = _info.isCrossZone;
+         if(this._englishCrossZoneText)
+         {
+            this._englishCrossZoneText.text = _info.isCrossZone ? "Global" : "Local";
+         }
          if(_info.isCrossZone)
          {
             MessageTipManager.getInstance().show(LanguageMgr.GetTranslation("tank.room.RoomIIView.cross.kuaqu"));
@@ -341,7 +347,7 @@ package room.view.roomView
          {
             return;
          }
-         this._botTxt.text = "Đấu với: " + this.effectiveBotCount() + " bot";
+         this._botTxt.text = "Bots: " + this.effectiveBotCount();
          var _loc1_:Number = this._botTxt.width + 16;
          this._botBtn.graphics.clear();
          this._botBtn.graphics.lineStyle(1,this._botBtnEnabled ? uint(16763955) : uint(8421504));
@@ -390,6 +396,11 @@ package room.view.roomView
          }
       }
       
+      override protected function addEnglishRoomControlCaptions() : void
+      {
+         this._englishCrossZoneText = addEnglishActionCaption(this._crossZoneBtn,_info.isCrossZone ? "Global" : "Local",0,42,66,30,12);
+      }
+
       override protected function initView() : void
       {
          if(QueueManager.facebookResumeEnable)

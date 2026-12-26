@@ -41,7 +41,7 @@ package worldboss.view
 		   this._titleBack = ComponentFactory.Instance.creatBitmap("asset.littleGame.leftTitle");
 		   addChild(this._titleBack);
 		   this._titleField = ComponentFactory.Instance.creatComponentByStylename("littleGame.HallTitleField");
-		   this._titleField.text = "Long Thần Chiến";
+		   this._titleField.text = "Dragon Battle";
 		   addChild(this._titleField);
 		   this._previewLoader = LoaderManager.Instance.creatLoader(WorldBossManager.Instance.getWorldbossResource() + "/preview/previewmap.png" ,BaseLoader.BITMAP_LOADER);
 		   this._previewLoader.addEventListener(LoaderEvent.COMPLETE,this.__previewMapComplete);

@@ -22,12 +22,15 @@ package room.view.roomView
    import ddt.states.StateType;
    import ddt.view.MainToolBar;
    import ddt.view.UIModuleSmallLoading;
+   import flash.display.DisplayObject;
    import flash.display.MovieClip;
    import flash.display.Sprite;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.events.TimerEvent;
    import flash.utils.Timer;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import invite.InviteFrame;
    import room.RoomManager;
    import room.model.RoomInfo;
@@ -75,6 +78,8 @@ package room.view.roomView
       protected var _playerItems:Array;
       
       protected var _viewerItems:Vector.<RoomViewerItem>;
+
+      private var _englishActionCaptions:Array;
       
       public function BaseRoomView(param1:RoomInfo)
       {
@@ -83,6 +88,7 @@ package room.view.roomView
          this.initTimer();
          this.initView();
          this.initEvents();
+         this.installEnglishActionCaptions();
       }
       
       protected function initView() : void
@@ -104,6 +110,66 @@ package room.view.roomView
          this.updateButtons();
       }
       
+      private function installEnglishActionCaptions() : void
+      {
+         this._englishActionCaptions = [];
+         this.addEnglishActionCaption(this._startBtn,"Start",5,72,88,29,18);
+         this.addEnglishActionCaption(this._prepareBtn,"Ready",5,82,88,29,18);
+         this.addEnglishActionCaption(this._cancelBtn,"Cancel",5,78,88,29,16);
+         this.addEnglishActionCaption(this._inviteBtn,"Invite",5,45,48,26,12);
+         if(this.isViewerRoom)
+         {
+            this.addEnglishActionCaption(this._roomPropView,"Spectators",16,323,198,23,14);
+         }
+         this.addEnglishRoomControlCaptions();
+         this.updateEnglishActionCaptions();
+      }
+
+      protected function addEnglishRoomControlCaptions() : void
+      {
+      }
+
+      // Separate captions follow the buttons without entering animated timelines.
+      protected function addEnglishActionCaption(button:DisplayObject, label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : TextField
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.y = Math.max(0,(captionHeight - size * 1.4) / 2);
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         caption.addChild(field);
+         addChild(caption);
+         this._englishActionCaptions.push({button:button,caption:caption,left:left,top:top});
+         return field;
+      }
+
+      private function updateEnglishActionCaptions() : void
+      {
+         if(!this._englishActionCaptions)
+         {
+            return;
+         }
+         for each(var entry:Object in this._englishActionCaptions)
+         {
+            entry.caption.x = entry.button.x + entry.left;
+            entry.caption.y = entry.button.y + entry.top;
+            entry.caption.visible = entry.button.visible;
+            entry.caption.filters = entry.button.filters;
+         }
+      }
+
       private function initTimer() : void
       {
          this._hostTimer = new Timer(1000);
@@ -150,6 +216,7 @@ package room.view.roomView
             this._cancelBtn.visible = true;
             this._cancelBtn.enable = false;
          }
+         this.updateEnglishActionCaptions();
       }
       
       protected function initTileList() : void
@@ -771,6 +838,11 @@ package room.view.roomView
          var _loc2_:RoomViewerItem = null;
          NewHandContainer.Instance.clearArrowByID(ArrowType.GET_ZXC_ITEM);
          this.removeEvents();
+         for each(var entry:Object in this._englishActionCaptions)
+         {
+            ObjectUtils.disposeObject(entry.caption);
+         }
+         this._englishActionCaptions = null;
          this._roomPropView.dispose();
          this._roomPropView = null;
          if(this._startBtn.parent)

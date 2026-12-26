@@ -49,6 +49,11 @@ package room.view.roomView
          _info.started = false;
       }
       
+      override protected function addEnglishRoomControlCaptions() : void
+      {
+         addEnglishActionCaption(this._btnSwitchTeam,"Swap Team",0,44,64,25,10);
+      }
+
       override protected function initView() : void
       {
          this._rightBg = ComponentFactory.Instance.creatComponentByStylename("asset.room.roomBg");

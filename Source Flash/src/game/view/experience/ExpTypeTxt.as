@@ -11,6 +11,8 @@ package game.view.experience
    import flash.display.Sprite;
    import flash.events.Event;
    import flash.geom.Point;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    
    public class ExpTypeTxt extends Sprite implements Disposeable
    {
@@ -22,9 +24,9 @@ package game.view.experience
       public static const EXPLOIT_EXP:String = "exploitExp";
        
       
-      private var _grayTxt:Bitmap;
+      private var _grayTxt:Sprite;
       
-      private var _lightTxt:Bitmap;
+      private var _lightTxt:Sprite;
       
       private var _valueTxt:FilterFrameText;
       
@@ -51,8 +53,8 @@ package game.view.experience
          switch(this._type)
          {
             case FIGHTING_EXP:
-               this._grayTxt = ComponentFactory.Instance.creatBitmap("asset.experience.fightExpItemTxt_a" + String(this._idx));
-               this._lightTxt = ComponentFactory.Instance.creatBitmap("asset.experience.fightExpItemTxt_b" + String(this._idx));
+               this._grayTxt = this.createEnglishLabel("asset.experience.fightExpItemTxt_a" + String(this._idx),0xAAAAAA);
+               this._lightTxt = this.createEnglishLabel("asset.experience.fightExpItemTxt_b" + String(this._idx),0xFFF2D0);
                this._valueTxt = ComponentFactory.Instance.creatComponentByStylename("experience.expTypeTxt");
                break;
             case ATTATCH_EXP:
@@ -65,19 +67,19 @@ package game.view.experience
                }
                else if(this._idx == 8)
                {
-                  this._grayTxt = ComponentFactory.Instance.creatBitmap("asset.experience.exploitExpItemTxt_a4");
-                  this._lightTxt = ComponentFactory.Instance.creatBitmap("asset.experience.attachExpItemTxt_b" + String(this._idx));
+                  this._grayTxt = this.createEnglishLabel("asset.experience.exploitExpItemTxt_a4",0xAAAAAA);
+                  this._lightTxt = this.createEnglishLabel("asset.experience.attachExpItemTxt_b" + String(this._idx),0xFFF2D0);
                }
                else
                {
-                  this._grayTxt = ComponentFactory.Instance.creatBitmap("asset.experience.attachExpItemTxt_a" + String(this._idx));
-                  this._lightTxt = ComponentFactory.Instance.creatBitmap("asset.experience.attachExpItemTxt_b" + String(this._idx));
+                  this._grayTxt = this.createEnglishLabel("asset.experience.attachExpItemTxt_a" + String(this._idx),0xAAAAAA);
+                  this._lightTxt = this.createEnglishLabel("asset.experience.attachExpItemTxt_b" + String(this._idx),0xFFF2D0);
                }
                this._valueTxt = ComponentFactory.Instance.creatComponentByStylename("experience.expTypeTxt");
                break;
             case EXPLOIT_EXP:
-               this._grayTxt = ComponentFactory.Instance.creatBitmap("asset.experience.exploitExpItemTxt_a" + String(this._idx));
-               this._lightTxt = ComponentFactory.Instance.creatBitmap("asset.experience.exploitExpItemTxt_b" + String(this._idx));
+               this._grayTxt = this.createEnglishLabel("asset.experience.exploitExpItemTxt_a" + String(this._idx),0xAAAAAA);
+               this._lightTxt = this.createEnglishLabel("asset.experience.exploitExpItemTxt_b" + String(this._idx),0xFFF2D0);
                this._valueTxt = ComponentFactory.Instance.creatComponentByStylename("experience.exploitTypeTxt");
          }
          if(this._valueTxt)
@@ -103,6 +105,29 @@ package game.view.experience
          }
       }
       
+      private function createEnglishLabel(resource:String, color:uint) : Sprite
+      {
+         var labels:Array = this._type == FIGHTING_EXP ? ["Kills","Damage","Battle","Ghost Bonus"] : (this._type == ATTATCH_EXP ? ["VIP","Guild","Spouse","Server Bonus","Apprentice Online","Apprentice Team","Double XP","Power Bonus","Guild Skill"] : ["Battle","Double Merit","VIP","Server Bonus","Buff","Guild"]);
+         var asset:Bitmap = ComponentFactory.Instance.creatBitmap(resource);
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = asset.x;
+         caption.y = asset.y;
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",10,color,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.y = 3;
+         field.width = asset.width;
+         field.height = asset.height;
+         field.text = labels[this._idx];
+         caption.addChild(field);
+         return caption;
+      }
+
       public function play() : void
       {
          SoundManager.instance.play("142");

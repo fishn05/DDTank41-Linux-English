@@ -24,6 +24,8 @@ package game.view.experience
    import flash.events.MouseEvent;
    import flash.filters.BlurFilter;
    import flash.text.Font;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import game.GameManager;
    import game.model.GameInfo;
    import game.model.Living;
@@ -63,7 +65,7 @@ package game.view.experience
       
       private var _resultSeal:ExpResultSeal;
       
-      private var _titleBitmap:Bitmap;
+      private var _titleBitmap:Sprite;
       
       private var _fightView:ExpFightExpItem;
       
@@ -280,7 +282,31 @@ package game.view.experience
       
       private function titleView() : void
       {
-         this._titleBitmap = ComponentFactory.Instance.creatBitmap("asset.experience.rightViewTitleBg");
+         var asset:Bitmap = ComponentFactory.Instance.creatBitmap("asset.experience.rightViewTitleBg");
+         this._titleBitmap = new Sprite();
+         this._titleBitmap.mouseEnabled = false;
+         this._titleBitmap.mouseChildren = false;
+         this._titleBitmap.x = asset.x;
+         this._titleBitmap.y = asset.y;
+         asset.x = asset.y = 0;
+         this._titleBitmap.addChild(asset);
+         var caption:Sprite = new Sprite();
+         caption.x = caption.y = 8;
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,asset.width - 16,asset.height - 16,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",22,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.y = Math.max(0,(asset.height - 16 - 31) / 2);
+         field.width = asset.width - 16;
+         field.height = asset.height - 16;
+         field.text = "Your Results";
+         caption.addChild(field);
+         this._titleBitmap.addChild(caption);
          this._rightView.addChildAt(this._titleBitmap,0);
          ExpTweenManager.Instance.appendTween(TweenMax.from(this._titleBitmap,0.5,{
             "x":1000,
@@ -570,7 +596,7 @@ package game.view.experience
          if(this._titleBitmap)
          {
             this._titleBitmap.parent.removeChild(this._titleBitmap);
-            this._titleBitmap.bitmapData.dispose();
+            ObjectUtils.disposeObject(this._titleBitmap);
             this._titleBitmap = null;
          }
          if(this._fightView)

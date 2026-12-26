@@ -11,6 +11,7 @@ package room.view.chooseMap
    import ddt.manager.LanguageMgr;
    import ddt.manager.MapManager;
    import ddt.manager.MessageTipManager;
+   import ddt.manager.MapManager;
    import ddt.manager.PathManager;
    import ddt.manager.PlayerManager;
    import ddt.manager.SoundManager;
@@ -18,6 +19,8 @@ package room.view.chooseMap
    import flash.display.Sprite;
    import flash.events.Event;
    import flash.events.MouseEvent;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    
    public class BaseMapItem extends Sprite implements Disposeable
    {
@@ -34,6 +37,10 @@ package room.view.chooseMap
       protected var _selectedBg:Bitmap;
       
       protected var _loader:DisplayLoader;
+
+      private var _englishMapCaption:Sprite;
+
+      private var _englishMapName:TextField;
       
       public function BaseMapItem()
       {
@@ -61,6 +68,37 @@ package room.view.chooseMap
          this._selectedBg = ComponentFactory.Instance.creatBitmap("asset.room.mapItemSelectedAsset");
          addChild(this._selectedBg);
          this._selectedBg.visible = false;
+         this._englishMapCaption = new Sprite();
+         this._englishMapCaption.mouseEnabled = false;
+         this._englishMapCaption.mouseChildren = false;
+         this._englishMapCaption.x = 6;
+         this._englishMapCaption.y = Math.max(0,this._bg.height - 28);
+         this._englishMapCaption.graphics.beginFill(0x593513);
+         this._englishMapCaption.graphics.drawRoundRect(0,0,this._bg.width - 12,24,4,4);
+         this._englishMapCaption.graphics.endFill();
+         this._englishMapName = new TextField();
+         var format:TextFormat = new TextFormat("_sans",10,0xFFF2D0,true);
+         format.align = "center";
+         this._englishMapName.defaultTextFormat = format;
+         this._englishMapName.selectable = false;
+         this._englishMapName.mouseEnabled = false;
+         this._englishMapName.multiline = true;
+         this._englishMapName.wordWrap = true;
+         this._englishMapName.width = this._bg.width - 12;
+         this._englishMapName.height = 24;
+         this._englishMapCaption.addChild(this._englishMapName);
+         addChild(this._englishMapCaption);
+         this.updateEnglishMapCaption();
+      }
+
+      protected function updateEnglishMapCaption() : void
+      {
+         this._englishMapCaption.visible = this._mapId >= 0;
+         if(this._mapId >= 0)
+         {
+            var name:String = MapManager.getMapName(this._mapId);
+            this._englishMapName.text = name && name.length > 0 ? name : "Map " + this._mapId;
+         }
       }
       
       protected function initEvents() : void
@@ -128,6 +166,9 @@ package room.view.chooseMap
       public function dispose() : void
       {
          this.removeEvents();
+         ObjectUtils.disposeObject(this._englishMapCaption);
+         this._englishMapCaption = null;
+         this._englishMapName = null;
          removeChild(this._bg);
          this._bg.bitmapData.dispose();
          this._bg = null;
@@ -181,6 +222,7 @@ package room.view.chooseMap
       public function set mapId(param1:int) : void
       {
          this._mapId = param1;
+         this.updateEnglishMapCaption();
          this.updateMapIcon();
          buttonMode = this.mapId != 10000;
       }

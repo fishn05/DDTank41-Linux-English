@@ -7,6 +7,7 @@
 #
 # Patched classes:
 #   roomList.{pvpRoomList.RoomListBGView,pveRoomList.DungeonListBGView} add noninteractive English room-list captions.
+#   roomLoading.view.RoomLoadingBattleFieldItem adds English battlefield and map-name captions.
 #   roomLoading.view.RoomLoadingView reports unfinished resources when match loading times out.
 #   phy.maps.Tile  crater brink masked with copyPixels instead of a BlendMode.ALPHA draw, which
 #                  Ruffle renders wrong (filled discs over every crater and broken walking).
@@ -18,7 +19,7 @@
 #                  stub in Ruffle that returns cells the point is not on (selling and dragging items in the
 #                  bag did nothing).
 #   room.view.roomView.MatchRoomView, ddt.manager.GameInSocketOut
-#                  "Đấu với: N bot" button in the PvP room (1-4 bots when matchmaking falls back to bots);
+#                  "Bots: N" button in the PvP room (1-4 bots when matchmaking falls back to bots);
 #                  the count is sent with GAME_START.
 #   bagAndInfo.bag.SellGoodsBtn, bagAndInfo.cell.BagCell
 #                  valuable equipment (+7 and up, etc.) can be sold; the sell frame still asks to confirm.
@@ -28,6 +29,8 @@
 #   game.view.GameView, game.view.experience.ExpView
 #                  the reward screen after a battle skips the map snapshot and the motion-blur tweens: both
 #                  use BitmapData.draw, a slow GPU readback in Ruffle that made the game stutter there.
+#   worldboss.view.WorldBossAwardOptionLeftView, littleGame.view.OptionLeftView,
+#   ddt.view.tips.FineSuitTipsSimple add English event and equipment labels.
 #   ddt.view.tips.GoodTip
 #                  the weapon tooltip shows the strengthen bonus on the damage again, e.g. "60(+216)" like
 #                  hats and clothes: the decompiled code overwrote it with an unset variable.
@@ -46,7 +49,25 @@ cd "$(dirname "$0")/.."
 FFDEC="${FFDEC:?set FFDEC to the path of ffdec.jar}"
 CLASSES=(
   phy.maps.Tile
+  roomLoading.view.RoomLoadingBattleFieldItem
   roomLoading.view.RoomLoadingView
+  room.view.smallMapInfoPanel.BaseSmallMapInfoPanel
+  room.view.smallMapInfoPanel.MissionRoomSmallMapInfoPanel
+  room.view.smallMapInfoPanel.MatchRoomSmallMapInfoPanel
+  room.view.smallMapInfoPanel.ChallengeRoomSmallMapInfoPanel
+  room.view.RoomViewerItem
+  room.view.RoomPlayerItem
+  room.view.RoomRightPropView
+  room.view.roomView.BaseRoomView
+  room.view.roomView.ChallengeRoomView
+  room.view.roomView.DungeonRoomView
+  room.view.roomView.MissionRoomView
+  room.view.chooseMap.BaseMapItem
+  room.view.chooseMap.DungeonMapItem
+  room.view.chooseMap.ChallengeChooseMapView
+  room.view.chooseMap.MatchRoomSetView
+  room.view.bigMapInfoPanel.MatchRoomBigMapInfoPanel
+  room.view.bigMapInfoPanel.DungeonBigMapInfoPanel
   room.view.chooseMap.DungeonChooseMapView
   roomList.pvpRoomList.RoomListBGView
   roomList.pveRoomList.DungeonListBGView
@@ -64,8 +85,50 @@ CLASSES=(
   bagAndInfo.cell.BagCell
   ddt.manager.SoundManager
   game.view.GameView
+  game.view.experience.ExpLeftView
+  game.view.experience.ExpFightExpItem
   game.view.experience.ExpView
+  worldboss.view.WorldBossAwardOptionLeftView
+  littleGame.view.OptionLeftView
+  ddt.view.tips.FineSuitTipsSimple
   ddt.view.tips.GoodTip
+  game.view.experience.ExpTypeTxt
+  game.view.experience.ExpTotalItem
+  com.pickgliss.ui.vo.AlertInfo
+  com.pickgliss.ui.controls.FTextButton
+  login.LoginStateView
+  luckStar.LoadingLuckStarUI
+  consortion.view.selfConsortia.SelfConsortiaView
+  consortion.view.selfConsortia.consortiaTask.ConsortiaMyTaskView
+  ddt.view.vote.VoteView
+  ddt.view.caddyII.badLuck.BadLuckView
+  farm.viewx.helper.FarmHelperView
+  newTitle.model.NewTitleModel
+  ddt.data.player.PlayerState
+  ddt.manager.VoteManager
+  ddt.manager.DynamicManager
+  game.view.DefyAfficheViewFrame
+  game.view.propertyWaterBuff.PropertyWaterBuffTip
+  ddt.view.chat.ChatFormats
+  vip.view.GiveYourselfOpenView
+  guildMemberWeek.model.GuildMemberWeekModel
+  shop.view.ShopRightView
+  bagAndInfo.bag.BagView
+  shop.view.ShopLeftView
+  shop.view.ShopGoodItem
+  game.view.card.SmallCardsView
+  game.view.card.LargeCardsView
+  im.IMView
+  email.view.ReadingView
+  email.view.WritingView
+  consortion.view.selfConsortia.BuildingManager
+  consortion.view.selfConsortia.MemberList
+  consortion.view.selfConsortia.ChairmanChannelPanel
+  consortion.view.club.ClubView
+  game.view.experience.ExpResultSeal
+  farm.viewx.FarmMainView
+  farm.viewx.shop.FarmShopView
+  farm.viewx.shop.FarmShopItem
 )
 
 REGISTER_CLASSES=(

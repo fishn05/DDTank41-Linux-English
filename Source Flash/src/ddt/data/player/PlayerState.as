@@ -134,7 +134,7 @@ package ddt.data.player
             case CLEAN_OUT:
                return LanguageMgr.GetTranslation("im.playerState.cleanOut");
             default:
-               return "未知";
+               return "Unknown";
          }
       }
    }

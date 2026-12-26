@@ -44,6 +44,9 @@ package email.view
    import email.data.EmailState;
    import email.manager.MailManager;
    import flash.display.Bitmap;
+   import flash.display.Sprite;
+   import flash.text.TextFormat;
+   import flash.text.TextField;
    import flash.display.MovieClip;
    import flash.events.Event;
    import flash.events.FocusEvent;
@@ -116,14 +119,54 @@ package email.view
       
       private var _currentHourBtn:SelectedButton;
       
+      private var _englishControlLabels:Array;
+
       public function WritingView()
       {
          super();
          this.initView();
          this.addEvent();
+         this._englishControlLabels = [];
+         var headings:Sprite = new Sprite();
+         headings.mouseEnabled = false;
+         headings.mouseChildren = false;
+         addToContent(headings);
+         this._englishControlLabels.push(headings);
+         this.addEnglishMailLabel(headings,"To",30,45,70,22,11);
+         this.addEnglishMailLabel(headings,"Subject",30,68,70,22,11);
+         this.addEnglishMailLabel(headings,"Compose Mail",this._titleImg.x,this._titleImg.y,this._titleImg.width,this._titleImg.height,16);
+         this.addEnglishMailLabel(this._oneHouerBtn,"1 hr",20,0,Math.max(24,this._oneHouerBtn.width - 20),23,10);
+         this.addEnglishMailLabel(this._sixHouerBtn,"6 hr",20,0,Math.max(24,this._sixHouerBtn.width - 20),23,10);
+         this.addEnglishMailLabel(this._payForBtn,"COD",20,0,Math.max(30,this._payForBtn.width - 20),23,11);
          BagAndInfoManager.Instance.hideBagAndInfo();
       }
-      
+
+      private function addEnglishMailLabel(target:Sprite, label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : TextField
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = left;
+         caption.y = top;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         caption.addChild(field);
+         target.addChild(caption);
+         this._englishControlLabels.push(caption);
+         return field;
+      }
+
       private function initView() : void
       {
          disposeChildren = true;
@@ -480,6 +523,11 @@ package email.view
       
       override public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishControlLabels)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishControlLabels = null;
          this._diamonds.setBagUnlock();
          this.removeEvent();
          if(this._bag)

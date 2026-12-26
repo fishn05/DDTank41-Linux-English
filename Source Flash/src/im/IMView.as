@@ -35,6 +35,8 @@ package im
    import ddt.view.PlayerPortraitView;
    import ddt.view.common.LevelIcon;
    import flash.display.Sprite;
+   import flash.text.TextFormat;
+   import flash.text.TextField;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.geom.Point;
@@ -116,14 +118,50 @@ package im
       
       private var _state:FilterFrameText;
       
+      private var _englishControlLabels:Array;
+
       public function IMView()
       {
          super();
          super.init();
          this.initContent();
          this.initEvent();
+         this._englishControlLabels = [];
+         this.addEnglishControlLabel(this._IMSelectedBtn,"Friends",10);
+         this.addEnglishControlLabel(this._consortiaListBtn,"Guild",10);
+         this.addEnglishControlLabel(this._CMSelectedBtn,"Social",10);
+         this.addEnglishControlLabel(this._likePersonSelectedBtn,"Players",10);
       }
-      
+
+      private function addEnglishControlLabel(target:Sprite, label:String, size:int = 11, vertical:Boolean = false) : void
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         var captionWidth:Number = Math.max(10,target.width - 6);
+         var captionHeight:Number = vertical ? Math.max(24,target.height - 8) : Math.max(18,Math.min(25,target.height - 4));
+         caption.x = 3;
+         caption.y = vertical ? 4 : Math.max(2,target.height - captionHeight - 2);
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.multiline = vertical;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = vertical ? label.split("").join("\n") : label;
+         field.y = Math.max(0,(captionHeight - (vertical ? label.length : 1) * size * 1.4) / 2);
+         caption.addChild(field);
+         target.addChild(caption);
+         this._englishControlLabels.push(caption);
+      }
+
       private function initContent() : void
       {
          var _loc1_:Point = null;
@@ -542,6 +580,11 @@ package im
       
       override public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishControlLabels)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishControlLabels = null;
          IMController.Instance.isShow = false;
          this.removeEvent();
          if(this._bg && this._bg.parent)

@@ -63,6 +63,11 @@ package room.view.roomView
          super(param1);
       }
       
+      override protected function addEnglishRoomControlCaptions() : void
+      {
+         addEnglishActionCaption(this._btnSwitchTeam,"Swap Team",0,44,64,25,10);
+      }
+
       override protected function initView() : void
       {
          if(QueueManager.facebookResumeEnable)

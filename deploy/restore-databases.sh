@@ -36,6 +36,7 @@ done
 [ "${loaded:-}" = 1 ] && sql < ../Database/mariadb/english-catalog.sql
 [ "${loaded:-}" = 1 ] && sql < ../Database/mariadb/english-maps.sql
 [ "${loaded:-}" = 1 ] && sql < ../Database/mariadb/english-server.sql
+[ "${loaded:-}" = 1 ] && sql < ../Database/mariadb/english-messages.sql
 
 # Application login (least privilege: the game databases only, not the whole server).
 password=$(printf '%s' "$DDTANK_DB_PASSWORD" | sed "s/'/''/g; s/\\\\/\\\\\\\\/g")

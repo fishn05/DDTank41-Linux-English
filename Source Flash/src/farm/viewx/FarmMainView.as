@@ -42,6 +42,8 @@ package farm.viewx
    import flash.display.MovieClip;
    import flash.display.SimpleButton;
    import flash.display.Sprite;
+   import flash.text.TextFormat;
+   import flash.text.TextField;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.geom.Point;
@@ -151,13 +153,50 @@ package farm.viewx
       
       private var _outFun:Function;
       
+      private var _englishControlLabels:Array;
+
       public function FarmMainView()
       {
          super();
          this.init();
          this.initEvent();
+         this._englishControlLabels = [];
+         this.addEnglishControlLabel(this._farmHelperBtn,"Helper",11);
+         this.addEnglishControlLabel(this._farmShopBtn,"Shop",11);
+         this.addEnglishControlLabel(this._doSeedBtn,"Plant",11);
+         this.addEnglishControlLabel(this._doMatureBtn,"Speed Up",11);
+         this.addEnglishControlLabel(this._goHomeBtn,"Home",11);
       }
-      
+
+      private function addEnglishControlLabel(target:Sprite, label:String, size:int = 11, vertical:Boolean = false) : void
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         var captionWidth:Number = Math.max(10,target.width - 6);
+         var captionHeight:Number = vertical ? Math.max(24,target.height - 8) : Math.max(18,Math.min(25,target.height - 4));
+         caption.x = 3;
+         caption.y = vertical ? 4 : Math.max(2,target.height - captionHeight - 2);
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.multiline = vertical;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = vertical ? label.split("").join("\n") : label;
+         field.y = Math.max(0,(captionHeight - (vertical ? label.length : 1) * size * 1.4) / 2);
+         caption.addChild(field);
+         target.addChild(caption);
+         this._englishControlLabels.push(caption);
+      }
+
       private function init() : void
       {
          this._bg = ComponentFactory.Instance.creatBitmap("asset.farm.mainViewBg");
@@ -1078,6 +1117,11 @@ package farm.viewx
       
       public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishControlLabels)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishControlLabels = null;
          this.removeEvent();
          if(this._bg)
          {

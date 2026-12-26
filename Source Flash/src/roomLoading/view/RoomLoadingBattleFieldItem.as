@@ -11,9 +11,13 @@ package roomLoading.view
    import com.pickgliss.utils.ObjectUtils;
    import ddt.data.UIModuleTypes;
    import ddt.manager.PathManager;
+   import ddt.manager.MapManager;
+   import ddt.manager.LanguageMgr;
    import ddt.utils.PositionUtils;
    import flash.display.Bitmap;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import game.GameManager;
    import room.RoomManager;
    import room.model.RoomInfo;
@@ -30,11 +34,10 @@ package roomLoading.view
       
       private var _fieldBg:Bitmap;
       
-      private var _fieldNameLoader:DisplayLoader;
       
       private var _map:Bitmap;
       
-      private var _fieldName:Bitmap;
+      private var _fieldName:Sprite;
       
       public function RoomLoadingBattleFieldItem(param1:int = -1)
       {
@@ -75,9 +78,19 @@ package roomLoading.view
          this._mapLoader = LoaderManager.Instance.creatLoader(this.solveMapPath(1),BaseLoader.BITMAP_LOADER);
          this._mapLoader.addEventListener(LoaderEvent.COMPLETE,this.__onLoadComplete);
          LoaderManager.Instance.startLoad(this._mapLoader);
-         this._fieldNameLoader = LoaderManager.Instance.creatLoader(this.solveMapPath(2),BaseLoader.BITMAP_LOADER);
-         this._fieldNameLoader.addEventListener(LoaderEvent.COMPLETE,this.__onLoadComplete);
-         LoaderManager.Instance.startLoad(this._fieldNameLoader);
+         var nameId:int = GameManager.Instance.Current && GameManager.Instance.Current.gameMode == 8 ? 1133 : this._mapId;
+         var name:String = MapManager.getMapName(nameId);
+         if(!name || name.length == 0)
+         {
+            name = LanguageMgr.GetTranslation("tank.manager.MapManager.random");
+         }
+         this._fieldName = this.createEnglishCaption(name,10,111,this._fieldBg.width - 10,36,12);
+         var nameField:TextField = this._fieldName.getChildAt(0) as TextField;
+         nameField.multiline = true;
+         nameField.wordWrap = true;
+         addChild(this._fieldBg);
+         addChild(this._fieldName);
+         addChild(this.createEnglishCaption("Battlefield",5,0,145,25,14));
       }
       
       private function __onLoadComplete(param1:LoaderEvent) : void
@@ -88,11 +101,6 @@ package roomLoading.view
             {
                this._map = PositionUtils.setPos(Bitmap(this._mapLoader.content),"roomLoading.BattleFieldItemMapPos");
                this._map = Bitmap(this._mapLoader.content);
-            }
-            else if(param1.currentTarget == this._fieldNameLoader)
-            {
-               this._fieldName = PositionUtils.setPos(Bitmap(this._fieldNameLoader.content),"roomLoading.BattleFieldItemNamePos");
-               this._fieldName = Bitmap(this._fieldNameLoader.content);
             }
          }
          if(this._map)
@@ -125,11 +133,34 @@ package roomLoading.view
          return _loc3_ + (this._mapId.toString() + "/" + _loc2_ + ".png");
       }
       
+      private function createEnglishCaption(label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : Sprite
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = left;
+         caption.y = top;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         caption.addChild(field);
+         return caption;
+      }
+
       public function dispose() : void
       {
          ObjectUtils.disposeAllChildren(this);
          this._mapLoader.removeEventListener(LoaderEvent.COMPLETE,this.__onLoadComplete);
-         this._fieldNameLoader.removeEventListener(LoaderEvent.COMPLETE,this.__onLoadComplete);
          if(parent)
          {
             parent.removeChild(this);

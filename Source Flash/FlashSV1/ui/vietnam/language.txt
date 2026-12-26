@@ -185,22 +185,22 @@ tank.serverlist.ServerListPosView.full:Server full. Select another server.
 tank.serverlist.ServerListPosView.maintenance:Under maintenance
 tank.serverlist.ServerListPosView.close:Close
 tank.serverlist.ServerListView.login:Login to server failed
-shop.ShopIIBtnPanel.yellow:Your gold and Xu isn't enough.
-shop.ShopIIBtnPanel.stipple:Xu isn't enough.
-shop.ShopIIBtnPanel.gold:Gold isn't enough.
-shop.ShopIIBtnPanel.buy:Confirmed purchase?
-shop.ShopIIModel.car:Your row is full
-shop.Shop.car:Row
-shop.ShopIIPresentView.give:Set the object of the gift
-shop.ShopIIPresentView.space:The object is not to be left empty.
+shop.ShopIIBtnPanel.yellow:Not enough gold or coins.
+shop.ShopIIBtnPanel.stipple:Not enough coins.
+shop.ShopIIBtnPanel.gold:Not enough gold.
+shop.ShopIIBtnPanel.buy:Confirm purchase?
+shop.ShopIIModel.car:Your cart is full.
+shop.Shop.car:Cart
+shop.ShopIIPresentView.give:Gift Recipient
+shop.ShopIIPresentView.space:Enter a recipient name.
 shop.ShopIISaveFigurePanel.point:Points
-shop.ShopIIShoppingCarItem.stipple:Coin
-shop.ShopIIShoppingCarItem.day:Days
-shop.ShopIIShoppingCarItem.piece:Item
-shop.ShopIIShoppingCarItem.free:Free.
+shop.ShopIIShoppingCarItem.stipple:Coins
+shop.ShopIIShoppingCarItem.day: days
+shop.ShopIIShoppingCarItem.piece:items
+shop.ShopIIShoppingCarItem.free:Free
 shop.ShopIIShoppingCarItem.gold:Gold
 shop.ShopIIShoppingCarItem.money:Coins
-shop.ShopIIShoppingCarItem.forever:Forever.
+shop.ShopIIShoppingCarItem.forever:Permanent
 store.view.fusion.AccessoryDragInArea.overdue:This item has expired.
 store.view.fusion.LoadStrengthenListError:Downloading power-uppression failed!
 store.view.fusion.AccessoryDragInArea.more:You can't add more
@@ -316,44 +316,44 @@ tank.manager.TaskManager.task:Mission List Full
 tank.request.LoadServerListAction.server:Server maintaining, please try again
 ddt.UseGoodsFrame.title:Open
 tank.UseGoodsFrame.number:Please enter the number
-tank.view.bagII.BreakGoodsView.split:Split up.
-tank.view.bagII.BreakGoodsView.num:Count
-tank.view.bagII.BreakGoodsView.number:Number of separated
-tank.view.bagII.BreakGoodsView.input:Please enter the split number
-tank.view.bagII.BreakGoodsView.right:Inaccurate number of separations
-tank.view.bagII.DeleteGoodsBtn.delete:Delete
-tank.view.bagII.DeleteGoodsBtn.sure:Confirm deletion
+tank.view.bagII.BreakGoodsView.split:Split Stack
+tank.view.bagII.BreakGoodsView.num:Quantity
+tank.view.bagII.BreakGoodsView.number:Split quantity
+tank.view.bagII.BreakGoodsView.input:Enter the quantity to split off.
+tank.view.bagII.BreakGoodsView.right:Invalid split quantity.
+tank.view.bagII.DeleteGoodsBtn.delete:Discard
+tank.view.bagII.DeleteGoodsBtn.sure:Confirm discard
 tank.view.bagII.GoodsTipPanel.fire:Attack
 tank.view.bagII.GoodsTipPanel.recovery:Defense
 tank.view.bagII.GoodsTipPanel.agility:Agility
 tank.view.bagII.GoodsTipPanel.lucky:Luck
 tank.view.bagII.GoodsTipPanel.need:Level
-tank.view.bagII.GoodsTipPanel.man:Gender: Nam
+tank.view.bagII.GoodsTipPanel.man:Gender: Male
 tank.view.bagII.GoodsTipPanel.woman:Gender: Female
 tank.view.bagII.GoodsTipPanel.display:(Found not lost)
-tank.view.bagII.GoodsTipPanel.may:It can be enhanced.
+tank.view.bagII.GoodsTipPanel.may:Can be strengthened.
 tank.view.bagII.GoodsTipPanel.compose:Can become
-tank.view.bagII.GoodsTipPanel.strong:It can be enhanced.
-tank.view.bagII.GoodsTipPanel.intensify:Level power. {0} 
+tank.view.bagII.GoodsTipPanel.strong:Can be strengthened.
+tank.view.bagII.GoodsTipPanel.intensify:Strengthening level: {0}
 tank.view.bagII.GoodsTipPanel.he:Become
 tank.view.bagII.GoodsTipPanel.z:Attack
 tank.view.bagII.GoodsTipPanel.x:Defense
 tank.view.bagII.GoodsTipPanel.q:Agility
 tank.view.bagII.GoodsTipPanel.b:Luck
-tank.view.bagII.GoodsTipPanel.use:Eternal Effects
-tank.view.bagII.GoodsTipPanel.less:Rest
-tank.view.bagII.GoodsTipPanel.time:Effects
-tank.view.bagII.GoodsTipPanel.over:Timeoutd
-tank.view.bagII.GoodsTipPanel.hechengshi:Rocks make up
-tank.view.bagII.GoodsTipPanel.qianghuashi:Extensive rock
+tank.view.bagII.GoodsTipPanel.use:Permanent
+tank.view.bagII.GoodsTipPanel.less: remaining: 
+tank.view.bagII.GoodsTipPanel.time:Duration: 
+tank.view.bagII.GoodsTipPanel.over:Expired
+tank.view.bagII.GoodsTipPanel.hechengshi:Synthesis Stone
+tank.view.bagII.GoodsTipPanel.qianghuashi:Strengthening Stone
 tank.view.bagII.GoodsTipPanel.renwu:Quests
-tank.view.bagII.GoodsTipPanel.bangding:Key type: KTTSI
-tank.view.bagII.GoodsTipPanel.zhuangbei:Key type:
-tank.view.cells.BagCell.detrude:Do you want to remove this item?
-tank.view.common.AddPricePanel.xufei2:        Cost type:
+tank.view.bagII.GoodsTipPanel.bangding:Binds on use
+tank.view.bagII.GoodsTipPanel.zhuangbei:Binds on equip
+tank.view.cells.BagCell.detrude:Remove this item?
+tank.view.common.AddPricePanel.xufei2:Currency:
 tank.view.common.AddPricePanel.xu:Renew
-tank.view.common.AddPricePanel.sure:Do you want to delete this object?
-tank.view.common.AddPricePanel.pay:Payment confirmed?
+tank.view.common.AddPricePanel.sure:Discard this item?
+tank.view.common.AddPricePanel.pay:Confirm renewal?
 tank.game.ToolStripView.friend:Friends(F)
 tank.game.ToolStripView.face:Emoticons
 tank.game.ToolStripView.chat:Quick Chat
@@ -441,36 +441,36 @@ tank.view.task.TaskCatalogContentView.dropTaskII:Confirming aborting of this mis
 tank.view.task.TaskCatalogContentView.dropTaskIII:Mission not completed.
 tank.view.task.TaskCatalogContentView.chooseYourAward:After selecting the gift press the gift button
 tank.view.tutorial.EnterTutorialFrame.lodingTip:Loading.
-tank.view.emailII.BagFrame.selectBag:Please select the package in your pocket as accessories
-tank.view.emailII.EmailIIDiamondView.emailTip:Can not open message
-tank.view.emailII.EmailIIDiamondView.deleteTip:Need to subtract
-tank.view.emailII.EmailIIDiamondView.money:Coins
-tank.view.emailII.EmailIIDiamondView.moneyDeficient:Your Xu money is not
+tank.view.emailII.BagFrame.selectBag:Select Attachments
+tank.view.emailII.EmailIIDiamondView.emailTip:Collect Attachment
+tank.view.emailII.EmailIIDiamondView.deleteTip:Collecting this attachment costs
+tank.view.emailII.EmailIIDiamondView.money: coins
+tank.view.emailII.EmailIIDiamondView.moneyDeficient:Not enough coins.
 tank.view.emailII.EmailIIStripView.sender:From:
-tank.view.emailII.EmailIIStripView.validity:Left:
-tank.view.emailII.EmailIIStripView.day:Days
-tank.view.emailII.EmaillIIBagCell.isBinds:This item is locked.
+tank.view.emailII.EmailIIStripView.validity:Expires in:
+tank.view.emailII.EmailIIStripView.day: days
+tank.view.emailII.EmaillIIBagCell.isBinds:Bound items cannot be mailed.
 tank.view.emailII.EmaillIIBagCell.RemainDate:This item has expired.
-tank.view.emailII.WritingView.sender:Please fill in the name of the recipient
-tank.view.emailII.WritingView.annex.tip:Add
-tank.view.emailII.WritingView.NickName:Can not open message
-tank.view.emailII.WritingView.topic:Can not open message
-tank.view.emailII.WritingView.contentLength:You're not getting too much content 300 text
-tank.view.emailII.WritingView.annex:Can not open message
-tank.view.emailII.WritingView.money_txt:Can not open message
+tank.view.emailII.WritingView.sender:Enter a recipient name.
+tank.view.emailII.WritingView.annex.tip:Attach
+tank.view.emailII.WritingView.NickName:You cannot send mail to yourself.
+tank.view.emailII.WritingView.topic:Enter a subject.
+tank.view.emailII.WritingView.contentLength:The message cannot exceed 200 characters.
+tank.view.emailII.WritingView.annex:Attach an item before sending cash-on-delivery mail.
+tank.view.emailII.WritingView.money_txt:Enter the payment amount.
 tank.view.emailII.LoadSendInfoError:Failed to load sent mail.
 tank.view.emailII.LoadMailAllInfoError:Failed to load mail.
 tank.view.emailII.WritingView.tip:Notice
-tank.view.emailII.WritingView.isEdit:Can not open message
+tank.view.emailII.WritingView.isEdit:Discard this unsent message?
 tank.view.im.IMFriendList.online:Online
 tank.view.im.IMFriendList.offline:Offline
 tank.view.im.IMFriendList.addFriend:Add Friend
 tank.view.im.IMFriendList.InviteFriend:Please, SNS.
 tank.view.im.IMFriendItem.delete:Delete
 tank.view.im.IMFriendItem.deleteFriend:Confirming this friend's deletion?
-shop.ShopIITryDressView.repeal:Go back to the old form.
-shop.ShopIITryDressView.returnToBegin1:Desponsor
-shop.ShopIITryDressView.returnToBegin2:Reselect the original shape
+shop.ShopIITryDressView.repeal:Undo the last change.
+shop.ShopIITryDressView.returnToBegin1:Remove all preview items.
+shop.ShopIITryDressView.returnToBegin2:Restore your original appearance.
 road.ui.controls.TabPanel.zhi: The index of the right word 0 Togo {0}
 road.ui.controls.TabPanel.zhijian: In intervals
 tank.game.ToolStripView.limit:Blood is less. 30% I can't kill myself.
@@ -483,12 +483,12 @@ tank.view.bagII.DeleteGoodsBtn.break:Less Points
 tank.room.RoomIIPlayerItem.addFriend:Add Friend
 tank.room.RoomIIPlayerItem.view:View Profile
 tank.room.RoomIIPlayerItem.exitRoom:Kick Player
-tank.view.bagII.BreakGoodsView.wrong2:Please enter quantity
+tank.view.bagII.BreakGoodsView.wrong2:Enter a quantity.
 shop.ShopIITryDressView.hideHat:Hat
 tank.task.TaskPannelPosView.loginPath:Gunny Login
-shop.ShopIISaveFigurePanel.stipple:Gold isn't enough. {0} G
-shop.ShopIISaveFigurePanel.medal: The medal is not enough. {0}
-shop.ShopIIBtnPanel.present:Confirmed?
+shop.ShopIISaveFigurePanel.stipple:Not enough gold. Required: {0} gold.
+shop.ShopIISaveFigurePanel.medal:Not enough medals. Required: {0}.
+shop.ShopIIBtnPanel.present:Send this gift?
 tank.menu.PrivateChat:Private Chat
 tank.menu.ViewInfo:View Profile
 tank.menu.AddFriend:Add Friend
@@ -670,7 +670,7 @@ tank.game.ToolStripView.cannotExit:After we start. 2 One minute, just escaped.
 tank.data.MovementInfo.begin:From {0}
 tank.data.MovementInfo.date:{0}/{1}/{2}
 tank.menu.TotalCount:Matches: {0}
-shop.ShopIIBtnPanel.message.free:Cannot send as a gift
+shop.ShopIIBtnPanel.message.free:Free items cannot be sent as gifts.
 tank.manager.PlayerManager.contributionSelf:You contributed to Guild {0} property points
 tank.manager.PlayerManager.contributionOther:<{0}>a contribution to Guild  {1} property points
 tank.manager.PlayerManager.youUpgrade: You're free <{0}> reached level <{1}>
@@ -682,7 +682,7 @@ tank.manager.PlayerManager.demotionOther: <{0}> Lower <{1}> city <{2}>
 tank.consortia.myconsortia.MyConsortiaAuditingApplyList.cancelLabel:Cancel
 choosecharacter.ChooseCharacterView.pass: Congratulations, the name that works.
 choosecharacter.ChooseCharacterView.lost: Name has been deleted
-tank.view.common.AddPricePanel.xufei1:         The item is expired, the charge is on the line.
+tank.view.common.AddPricePanel.xufei1:This item has expired. Renew it to use it again.
 hours:hours
 tank.consortia.club.CreatConsortiaFrame.yourGold:Gold isn't enough.
 tank.game.LeftPlayerCartoonView.Name:P-turn Shortcut 
@@ -696,8 +696,8 @@ tank.view.enthrallCheckFrame.checkBtn: _Other Organiser
 tank.view.enthrallCheckFrame.checkCode:Are You Human?
 tank.view.enthrallCheckFrame.checkTitle:Check your name.
 tank.view.enthrallCheckFrame.checkAlert:Wrong information, please re-enter! 
-shop.ShopIIBtnPanel.lackGold: Gold isn't enough.
-shop.ShopIIBtnPanel.fullBagAlert: Buy failed, fill your pockets
+shop.ShopIIBtnPanel.lackGold:Not enough gold.
+shop.ShopIIBtnPanel.fullBagAlert:Purchase failed. Your bag is full.
 tank.consortia.club.CreatConsortiaFrame.consortiaName:Guild has the forbidden word.
 tank.view.changeColor.lackCard:Disappeared. {0} The needle, go on?
 tank.view.changeColor.sexAlert:Sex doesn't fit.
@@ -705,7 +705,7 @@ tank.view.buff.freeCard:Enable function 15 date of death {0} Penny, you want to 
 tank.view.buff.doubleExp:Enable this cost function {0} Penny, you want to continue?
 tank.view.buff.preventKick:Enable function 30 date of death {0} Penny, you want to continue?
 tank.view.buff.addPrice:Add to this function {0} Penny, you want to continue?
-tank.gameover.DisableGetCard:No killing, no turning cards.
+tank.gameover.DisableGetCard:Defeat an enemy to earn a reward card.
 tank.view.buffInfo.outDate: {0} Your deadline after {1} minutes
 tank.serverlist.ServerListPosView.your:Your level is too high. Select another channel.
 tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consumeTxt:{0} asset {1}; {2} gold
@@ -861,8 +861,8 @@ tank.view.bagII.baglocked.BagLockedUpdateFrame.oldPassWord:Current password
 tank.view.bagII.baglocked.BagLockedUpdateFrame.newPassWord:New password
 tank.view.bagII.baglocked.BagLockedUpdateFrame.wrong:The password doesn't match. Please re-enter.
 tank.view.bagII.baglocked.BagLockedUpdateFrame.titleText:Edit code 2
-tank.view.bagII.BagIIView.bagLockedBtn:Code Settings 2
-tank.view.bagII.BagIIView.level:Not enough level
+tank.view.bagII.BagIIView.bagLockedBtn:Bag Password
+tank.view.bagII.BagIIView.level:Your level is too low.
 delet:Delete
 tank.view.bagII.GoodsTipPanel.free: Resistance
 tank.view.bagII.GoodsTipPanel.life:HP
@@ -878,17 +878,17 @@ accept:Claim
 refuse:Decline
 tank.view.common.church.ProposeResponseFrame.titleText:A proposal.
 tank.view.common.church.ProposeResponseFrame.msg:You refuse the proposal of the <{0}>! 
-tank.view.common.AddPricePanel.label:         This item expires, and it's on charge.
+tank.view.common.AddPricePanel.label:This item has expired. Renew it to use it again.
 tank.view.common.CheckCodePanel.titleText:Check code
 tank.view.continuation.ContinuationItem.initCom:Select waste time
 tank.view.emailII.EmailIIStripSended.sender_txt:To:
 reBack_btn.label:Can not open message
 reply_btn.label:Reply
 write_btn.label:Can not open message
-tank.view.emailII.ReadingView.deleteSelectListener:Select the minimum 1 Can not open message
+tank.view.emailII.ReadingView.deleteSelectListener:Select at least one message.
 send:Send
-tank.view.emailII.WritingView.backTime:Can not open message 1 hours
-tank.view.emailII.WritingView.backTime2:Can not open message 6 hours
+tank.view.emailII.WritingView.backTime:Return unclaimed paid mail after 1 hour.
+tank.view.emailII.WritingView.backTime2:Return unclaimed paid mail after 6 hours.
 tank.view.tutorial.EnterTutorialFrame.loaderComplete:Please wait a moment. Let's go and help the new recruit.
 tank.game.DanderStrip.tip:WlLL is the level of player, and the player who attacks or attacks accumulates his energy, and when he is full of gas, he can use POW to attack with greater power.
 duoqi:Check the flag
@@ -898,9 +898,9 @@ prePage:Previous Page
 firstPage:Trang 1
 tank.roomlist.RoomListIICreateRoomView.DESCRIPTION:Matchmaking chooses your opponents automatically. This is the main battle mode.
 tank.roomlist.RoomListIICreateRoomView.DESCRIPTION2:Practice against opponents you choose. Rewards are reduced.
-shop.DataError.NoGood:Bad data, no objects found
-shop.ShopIISaveFigurePanel.okBtn.label:Payment
-shop.ShopIISaveFigurePanel.cancelBtn.label:No pay
+shop.DataError.NoGood:Item data could not be found.
+shop.ShopIISaveFigurePanel.okBtn.label:Buy
+shop.ShopIISaveFigurePanel.cancelBtn.label:Cancel
 store.StoreIIComposeBG.consortiaRate_txt:Guild Import {0}%
 MarryIcon.hubby:It's a wife.
 MarryIcon.wife:husband.
@@ -950,14 +950,14 @@ tank.data.auctionHouse.AuctionGoodsInfo.tmiddle:30 _Other Organiser 2 hours
 tank.data.auctionHouse.AuctionGoodsInfo.tlong:2 Time to go. 12 hours
 tank.data.auctionHouse.AuctionGoodsInfo.tvery:more 12 hours
 store.view.fusion.StoreIIFusionBG.useNoExtends:Finishing the attribute making up non-community, determining go on?<br><FONT SIZE='12' FACE='Arial' KERNING='2' COLOR='#FF0000'>Note: The exercise content will have the deadline for the shortest use of the exercise object.</FONT>
-tank.gameover.NotEnoughPayToTakeCard:Money is not enough, can't do a flip.
+tank.gameover.NotEnoughPayToTakeCard:Not enough coins for an extra card flip.
 tank.room.RoomIIView2.noplacetoinvite:There are no empty slots in this room.
 tank.view.changeColor.lackCard1:The exchange took some time. {0} Penny, you want to continue?
 tank.room.RoomIIView2.notenoughmoney.title:Notice
 tank.room.RoomIIView2.notenoughmoney.content:Not enough coins. Top up now?
 tank.room.RoomIIView2.confirmtostartgame:This costs 100 coins. Continue?
 continue:continue
-shop.ShopIISaveFigurePanel.gift: There's not enough of that,{0}
+shop.ShopIISaveFigurePanel.gift:Not enough vouchers. Required: {0}.
 tank.data.EquipType.offhand: back up
 tank.view.bagII.GoodsTipPanel.ciclehole: attribute plug
 tank.view.bagII.GoodsTipPanel.recthole: Defense plug.
@@ -974,9 +974,9 @@ tank.dungeon.tryagain.content:Challenge this stage again?<br><FONT COLOR='#FF000
 tank.invite.InvitePlayerItem.levelInadequate:This player level and the level of rooms are not suitable
 tank.roomlist.RoomListIIPveBGView.levelCheck:Your level and the level of the room are not suitable, please choose again
 tank.view.common.shortcutBuyItem:buy{0}minus {1} Money, go on?
-tank.gameover.payConfirm.title:buy 1 card flip
-tank.gameover.payConfirm.contentCommon:This flip will subtract 486 the coin (short) will fall 49 xu),\nOkay?
-tank.gameover.payConfirm.contentVip:Dear VIP, this one's only minus.\n 437 item(s down) 49 "A coin," yes?
+tank.gameover.payConfirm.title:Extra Card Flip
+tank.gameover.payConfirm.contentCommon:This extra card flip costs 486 coins.\nContinue?
+tank.gameover.payConfirm.contentVip:Your VIP price for this extra card flip is 437 coins.\nContinue?
 tank.missionsettle.dungeon.leaveConfirm.title:Release the first one
 tank.missionsettle.dungeon.leaveConfirm.contents:<font color='#ff0000'> The deputy is not finished yet, but getting away is not going to get the reward when it's done! </font>
 tank.missionsettle.explore.leaveConfirm.title:Free to fight.
@@ -1002,22 +1002,22 @@ tank.gameover.takecard.money:coins
 tank.gameover.takecard.gifttoken:vouchers
 tank.gameover.takecard.money:coins
 tank.game.gameplayer.proplist.full:The props are full. They're not working.
-tank.view.shortcutforge.tip:blacksmith shortcut
-tank.view.equipretrieve.tip:Training Things
-tank.view.equipretrieve.success:Making Things Successful
-tank.view.equipretrieve.helpTip:The Exemplification Theorem
-tank.view.equipretrieve.bagHasFull:Bags full, temporary items sent to mailbox
-tank.view.equipretrieve.countlack:The amount of goods is not enough.
-tank.view.equipretrieve.needsixteen:Advancing 16 can refine things.
-tank.dialog.showbugleframe.ok:buying confirmation
-tank.dialog.showbugleframe.bigbugletitle:Buy a big speaker.
-tank.dialog.showbugleframe.smallbugletitle:Quick buy small speaker
-tank.view.ReworkNameView.consortiaReworkName:Edit guild name
-tank.view.ReworkNameView.reworkName:name correction
-tank.view.ReworkNameView.okLabel:Edit Confirmation
-tank.view.ReworkNameView.inputName:Enter nickname
-tank.view.ReworkNameView.consortiaInputName:Please enter a new name
-tank.view.ReworkNameView.reworkNameComplete:fix success name, new name in 24They're in effect.
+tank.view.shortcutforge.tip:Forge
+tank.view.equipretrieve.tip:Refine Equipment
+tank.view.equipretrieve.success:Equipment refined successfully.
+tank.view.equipretrieve.helpTip:Refining Help
+tank.view.equipretrieve.bagHasFull:Your bag is full. Items were sent to your mailbox.
+tank.view.equipretrieve.countlack:Not enough items.
+tank.view.equipretrieve.needsixteen:Reach level 16 to refine equipment.
+tank.dialog.showbugleframe.ok:Confirm Purchase
+tank.dialog.showbugleframe.bigbugletitle:Buy Megaphone
+tank.dialog.showbugleframe.smallbugletitle:Buy Small Megaphone
+tank.view.ReworkNameView.consortiaReworkName:Rename Guild
+tank.view.ReworkNameView.reworkName:Rename Character
+tank.view.ReworkNameView.okLabel:Confirm
+tank.view.ReworkNameView.inputName:Enter a new nickname
+tank.view.ReworkNameView.consortiaInputName:Enter a new guild name
+tank.view.ReworkNameView.reworkNameComplete:Name changed. It may take up to 24 hours to appear.
 tank.view.bagII.GoodsTipPanel.over1: The item is expired. {0} days
 tank.view.bagII.GoodsTipPanel.over2: Cleared, please pay back in time
 tank.view.bagII.GoodsTipPanel.over3: The object is expired, it'll be smaller. {0}
@@ -1054,7 +1054,7 @@ tank.view.personalinfoII.damage:damage
 tank.view.personalinfoII.damageDetail:The basic damage you can create in combat. 
 tank.view.ClientDownloading.Tip:use post-print clitent\nEnter, faster game! \nMore, higher, higher!
 tank.view.DownloadingView.titleText:Client load 
-tank.view.bagII.BagIIView.bagFinishingBtn:Pack your bags 
+tank.view.bagII.BagIIView.bagFinishingBtn:Sort Bag
 tank.view.store.matteTips:If the props have a jewel-like hole,\ncan bring treasure to the setting 
 tank.view.GoldInadequate:The gold isn't enough. Is it the chest? 
 tank.game.GameViewBase.Hint:<FONT SIZE='16' FACE='Arial Unicode MS' KERNING='2' COLOR='#00 77bc'><B>Infinite prop cards expired, clicking on the powerbar!</B></FONT>
@@ -1076,11 +1076,11 @@ tank.view.common.guildFight:GUILD Battle
 tank.view.common.exploreFight:Test 
 tank.view.common.bossFight:Hit BOSS
 tank.view.common.duplicateFight:Subscript:
-tank.gameover.clientGainEXP:user clitent received experience 
-tank.gameover.times:times 
-shop.view.madelLack:The badge's not enough. 
-shop.view.lackCoin:Money isn't enough. Buy failed. 
-shop.view.present:give 
+tank.gameover.clientGainEXP:XP received
+tank.gameover.times: times
+shop.view.madelLack:Not enough medals.
+shop.view.lackCoin:Purchase failed. Not enough coins.
+shop.view.present:Gift
 tank.auctionHouse.view.pleaseInputOnThere:Please enter the object name
 tank.auctionHouse.view.cloth:Clothe
 tank.auctionHouse.view.beauty:Nice.
@@ -1171,9 +1171,9 @@ tank.loginstate.guildNameModify:GUILD editor
 tank.loginstate.inputInvalidate:name including invalid character 
 tank.loginstate.allNull:The name cannot be filled with space. 
 tank.loginstate.inputNickName:Come on, nicknames!
-shop.view.restore:Go back to the beginning
-shop.view.cantPresent:a needle or a badge cannot be donated 
-shop.view.giftLack:It's not enough. 
+shop.view.restore:Restore your original appearance.
+shop.view.cantPresent:Only items purchased with coins can be sent as gifts.
+shop.view.giftLack:Not enough vouchers.
 store.states.hatOpenProperty:Successfulize, Your Hat has a new property
 store.states.hatOpenDefense:Successfulize, your hat has new defenses
 store.states.clothOpenProperty:Successfulize, your clothes have new attribute slots
@@ -1236,7 +1236,7 @@ tank.view.bagII.SellGoodsBtn.CantSellEquip:You can't sell this high value.
 tank.game.GameView.getgoodstip.broadcast:Congratulations. {0} present {1} received 
 tank.game.GameView.getgoodstip:[{0}] present {1} received  
 tank.view.common.BuggleView.cross:]Use the world speaker to broadcast the news:
-tank.dialog.showbugleframe.crossbugletitle:Buy the world’s loud speakers
+tank.dialog.showbugleframe.crossbugletitle:Buy Global Megaphone
 tank.game.GameView.unexpectedBattle:Fight!
 tank.game.GameView.dungeonBattle:Dungeon battle
 tank.room.duplicate.notOpen:This dungeon is not open yet.
@@ -1264,9 +1264,9 @@ tank.view.ConsortiaReworkNameView.consortiaNameAlert7:Please enter a name
 tank.manager.crossdisable:The world's bar is not open yet.
 tank.game.deputyWeapon.canNotUse2:The number of times your chicken shield has been used in battle is over.
 tank.game.deputyWeapon.canNotUse3:The number of times Bolo bala shields in battle is over.
-tank.view.emailII.ReadingView.useHelp:Manual
+tank.view.emailII.ReadingView.useHelp:Mail Help
 tank.game.BloodStrip.tip:When the blood runs out, it turns into a ghost, raise the blood level to increase the blood.
-tank.gameover.gainDoubleEXP:Use double-time cards to get x.2 Experience.
+tank.gameover.gainDoubleEXP:Use a Double XP Card to earn twice the experience.
 tank.game.PowerStrip.tip:players move, objects are used to burn their strength when the body is back 0You can't move and you can'T use objects.
 #2.30versio:#2.30version
 tank.fightLib.AwardBox.FullBag:Bags full, supplies in mailboxes.
@@ -1363,7 +1363,7 @@ tank.hotSpring.room.create.title:Create a room
 tank.hotSpring.room.defaultName:Alone in a hot, relaxed stream
 tank.view.bagII.BagIIView.BindsInfo:Continue to make objects key objects, <br><FONT SIZE='16' FACE='Arial Unicode MS' KERNING='2' COLOR='#FF0000'>Want to continue?</FONT>
 tank.fightLib.FightLibAwardView.exp:EXP
-tank.gameover.ExperienceView:The point of the couple’s experience is 1.5
+tank.gameover.ExperienceView:Spouse XP bonus: 1.5x
 tank.command.fightLibCommands.script.FightLibGuideScripit.welcome:Welcome to the gym, here we arrange. \n Some practice to enhance your fighting skills.
 store.view.ShortcutBuyCell.lingju:Stop the gang.
 store.view.ShortcutBuyCell.jiezi: Ring
@@ -1377,7 +1377,7 @@ store.view.ShortcutBuyCell.Stone1:Chu Count
 store.view.ShortcutBuyCell.Stone2:Lu Yu
 store.view.ShortcutBuyCell.Stone3:Thanh Long
 store.view.ShortcutBuyCell.Stone4:White Tiger
-shop.ShopIIModel.GoodsNumberLimit: There's not much more stuff that can be bought.
+shop.ShopIIModel.GoodsNumberLimit:You have reached the purchase limit for this item.
 church.churchScene.frame.ModifyDiscriptionFrame.word:Characters
 tank.hotSpring.money:Coins
 tank.hotSpring.gold:Gold
@@ -1410,7 +1410,7 @@ tank.timeBox.awardsInfo:The Reward
 tank.timebox.second:seconds
 tanl.timebox.tipMes:When the time's up, you'll get a good reward.
 tank.game.GameView.RouletteBattle:Entebbe Draws a Visit
-tank.dialog.showbugleframe.rouletteKey:Keys to Quick Buying
+tank.dialog.showbugleframe.rouletteKey:Buy Keys
 tank.view.store.consortiaRateI:You haven't joined the guild
 tank.view.store.consortiaRateII:Achild Gift {0}/{1}
 tank.view.store.consortiaRateIII:The studio level needs to be bigger. 0
@@ -1894,7 +1894,7 @@ ddt.cardSystem.CardsTipPanel.vice:Additional Tags
 ddt.cardSystem.CardBoxTipPanel.type:Type: {0}
 ddt.cardSystem.CardBoxTipPanel.sets:Tag set: {0}
 ddt.trainer.view.ExplainTen.explain:Increase damage by 10%
-email.writingView.helpTextLG:Attention: Transmission 20% Taxes
+email.writingView.helpTextLG:Paid mail is subject to a 20% fee.
 ddt.trainer.view.ExplainPowerThree.three:Fire 3 shots in a spread
 ddt.trainer.view.ExplainPowerThree.power:Critical Strike
 ddt.trainer.view.ExplainPowerThree.ps:These 2 items cannot be used together.
@@ -1910,8 +1910,8 @@ ddt.room.cantOpenMuti:Advancing 6 can click here to increase the number of peopl
 ddt.playerManager.addFriend.isRefused:Friends have established their refusal to make friends!
 room.view.roomView.MatchRoomView.roundTimeTip:The clock of the countdown in the battle has dropped. 10s
 room.view.roomView.MatchRoomView.challengeTip:Enabled feature of war, can select a room in the game room or select one\n The name of someone else and choose to fight.
-shop.manager.ShopBuyManager.textImg:Buying Count
-shop.view.ShopRankingView.NoSearchResults:No result found
+shop.manager.ShopBuyManager.textImg:Quantity
+shop.view.ShopRankingView.NoSearchResults:No matching items found.
 im.playerState.awayReply:I'm not available right now. I'll be in touch.
 im.playerState.busyReply:I'm in the middle of something right now. Please contact me later.
 im.playerState.noDisturbReply:Please don't bother.
@@ -1927,8 +1927,8 @@ ddt.consortia.event.quite:{0} {1} Disfellowshipping guild {2}!
 ddt.consortia.event.join:{0} {1} New recruits. {2}! 
 im.playerState.shopping:Buy
 ddt.view.bossbox.AwardsView.TheNextTimeText:Let's go online. {0}You'll get your reward later.
-shop.view.ShopRankingView.shopSearchText:Please enter the object name
-shop.view.ShopRankingView.PleaseEnterTheKeywords:Please enter the key word
+shop.view.ShopRankingView.shopSearchText:Enter an item name
+shop.view.ShopRankingView.PleaseEnterTheKeywords:Enter a search term.
 im.imView.giftBtnTip:Gift Box
 ddt.giftSystem.openGiftBtn.text:Advancing 16 can open the gift box
 ddt.giftSystem.openCardBtn.text:Advancing 25 You can open the card album.
@@ -1958,8 +1958,8 @@ ddt.cardSystem.cardEquip.cannotOpen3:You do not have a level card 20No, no, no. 
 ddt.cardSystem.cardEquip.cannotOpen4:You do not exist 3 level tag 20No, no, no. No, I can't close the number-point card. 4
 ddt.cardSystem.upgrade.explain:Card - Advancing Profession
 ddt.cardSystem.cardView.explain:Card Card Theorem
-shop.view.ShopRightView.getSimpleAlert.title:Get free
-shop.view.ShopRightView.getSimpleAlert.msg:Every Day You Have 1 Free pick, want to do it?
+shop.view.ShopRightView.getSimpleAlert.title:Claim Free Item
+shop.view.ShopRightView.getSimpleAlert.msg:You can claim one free item each day. Claim it now?
 ddt.roomLoading.tips0:In combat, "Enter" can chat now.
 ddt.roomLoading.tips1:Use your own card card to upgrade the card
 ddt.roomLoading.tips2:Master/Teng, you've all received your reward
@@ -2296,7 +2296,7 @@ store.ShowSuccessRate.sociatyTxt:guild
 tank.data.EquipType.decorate: Jewelry
 tank.room.difficulty.all:All
 tank.room.difficulty.none:None
-tank.dialog.showbugleframe.texpQuickBuy:Buying fresh water
+tank.dialog.showbugleframe.texpQuickBuy:Buy Training Potion
 tank.view.personalinfoII.luckyday:[Plus, lucky day. ]
 tank.view.continuation.contiuationTitle:We're on the next charge.	
 tank.view.HealStone.ErrorGrade: Level {0} To go back to the top of this rock.	
@@ -2611,8 +2611,8 @@ IM.messagebox.title:Info Box(G)
 IM.addFirend.repet:Group name exists
 IM.other.noEnough.five:Friends have not opened chat functions
 IM.privateChatFrame.send.tipdata:Press Enter to Send
-tank.gameover.takecard.score:Point t.
-tank.gameover.takecard.medal:The medal.
+tank.gameover.takecard.score:Points
+tank.gameover.takecard.medal:Medals
 tank.littlegame.scorelack:The gathering point is not enough.
 cardSystem.preview.descript.level:(Short) 0/ Header 10/ Header 20/ Header 30)
 consortia.task.releasetitle:The Guild Mission
@@ -2646,7 +2646,7 @@ eliteGame.readyFrame.readyOk:Ready
 store.fusion.donMoveGoods:Improving objects, unable to move objects!
 store.fusion.autoSplit.inputNumber:Import filter volume
 loading.asset:Source File
-shop.buyAvatarFail:Some items are not allowed to buy
+shop.buyAvatarFail:This item cannot be purchased here.
 email.complain.confim:Confirm this is a spam?
 tank.trainer.fightAction.newHandTip1:You're against your opponent, please correct the direction.
 tank.trainer.fightAction.newHandTip2:Too strong, try a little light.
@@ -2789,64 +2789,64 @@ setFacebookParam.bogu.putong:¡He pasado Bogumal! ¡Vengan a jugagadak-Español 
 setFacebookParam.bogu.kunnan:¡He pasado Bogu Difocilil! ¡Vengan a jugagadak-Español conmigo para recibir tu premio!
 setFacebookParam.xieshen.kunnan:¡He pasado Demonio Tribal nalve difociliil! ¡Vengan a jugadak-Español conmigo para recibir tu premio!
 InviteFriendsMainView.FbClick.sendMsg:Heihachi Qiang Hei Xui +12 There's a PET system and the Golden Tablet. {0} in the invite of friends to join me in a lot of exciting rewards!!!
-ddt.pets.rePetName:Rename the Pet
-ddt.pets.release:Drop pet
-ddt.pets.revert:Restore
-ddt.pets.feed:petting pet
-ddt.pets.feedNoFood:Please put the pet food first.
-ddt.pets.rePetNameTitle:Rename the Pet
-ddt.pets.reInputPetName:Enter New Name
-ddt.pets.growthText:Growing Up
-ddt.pets.revertPetAlertMsg:Do you really want to restore your pet? {0} The pets are going back to LV.1,\n And you get food accordingly.
-ddt.pets.revertPetCostMsg:Restored to {0} Xu, do you really want to recover?
-ddt.pets.hungerMsg:Hey, man, you're too hungry for me to eat or I'm out of here.
+ddt.pets.rePetName:Rename
+ddt.pets.release:Release
+ddt.pets.revert:Reset
+ddt.pets.feed:Feed
+ddt.pets.feedNoFood:Add pet food first.
+ddt.pets.rePetNameTitle:Rename Pet
+ddt.pets.reInputPetName:Enter a new name
+ddt.pets.growthText:Growth
+ddt.pets.revertPetAlertMsg:Reset {0} to level 1? You will receive pet food in return.
+ddt.pets.revertPetCostMsg:Resetting costs {0} coins. Continue?
+ddt.pets.hungerMsg:Your pet is hungry. Feed it to keep it happy.
 ddt.pets.expLimitMsg:Maximum level reached!
-ddt.pets.petHapyyStatus:Present Joy
-ddt.pets.petHapyyheart:State
-ddt.petsBag.petStatus:Anger.||Normal||Pleased||Fun.
-ddt.pets.petUnFight:Pet can't go to war.
-ddt.pets.petHappyDesc:Pet Can Use {0} attribute.
-ddt.pets.skillTipLost:consume
-ddt.pets.skillTipDesc:skill
-ddt.pets.skillTipMagicValue:{0}Magic. 
-ddt.pets.foodAmountSelect:Food Number
-ddt.pets.foodAmountTipText:Number \nfood:
-ddt.pets.upgradeNeedFoodAmount:You need<FONT COLOR='#FF0000'>{0}</FONT>Food to raise the pet level.
-ddt.pets.attactDetail:Increase the attack index for you
-ddt.pets.defenseDetail:Increase your defense index
-ddt.pets.agilityDetail:Raise the fast index for you
-ddt.pets.luckDetail:Increase lucky index for you
+ddt.pets.petHapyyStatus:Happiness
+ddt.pets.petHapyyheart:Status
+ddt.petsBag.petStatus:Angry||Normal||Happy||Delighted
+ddt.pets.petUnFight:This pet cannot join the battle.
+ddt.pets.petHappyDesc:Your pet provides {0} of its attributes.
+ddt.pets.skillTipLost:Cost
+ddt.pets.skillTipDesc:Skill
+ddt.pets.skillTipMagicValue:{0} MP
+ddt.pets.foodAmountSelect:Food Quantity
+ddt.pets.foodAmountTipText:Food\nquantity:
+ddt.pets.upgradeNeedFoodAmount:Needs <FONT COLOR='#FF0000'>{0}</FONT> food to level up.
+ddt.pets.attactDetail:Increases your Attack.
+ddt.pets.defenseDetail:Increases your Defense.
+ddt.pets.agilityDetail:Increases your Agility.
+ddt.pets.luckDetail:Increases your Luck.
 ddt.pets.hp:HP
-ddt.pets.hpDetail:Increase the blood limit for you
-ddt.pets.rePetNameAlertContonet:Name to settle: Xu
+ddt.pets.hpDetail:Increases your maximum HP.
+ddt.pets.rePetNameAlertContonet:Rename cost (coins):
 ddt.pets.petSkill:Pet Skills
 ddt.pets.fightSkill:Battle Skills
 ddt.petsBag.readme:Pet Guide
-ddt.petsBag.formTitleTxt:Forma Pet
-ddt.petsBag.LevAction:This will activate when pet reaches Lv.{0}
-ddt.petsBag.VipAction:PHOTO 7 If you do, you'll open this box.
-ddt.petsBag.evolutionView:Pette Evolution Guide
+ddt.petsBag.formTitleTxt:Pet Evolution
+ddt.petsBag.LevAction:Unlocks at pet level {0}.
+ddt.petsBag.VipAction:VIP 7 unlocks this slot.
+ddt.petsBag.evolutionView:Pet Evolution Guide
 ddt.petsBag.eatPets.autoUse:Use All
-ddt.petsBag.eatPets.pleaseChoosePets:Please choose your pet.
+ddt.petsBag.eatPets.pleaseChoosePets:Choose a pet.
 ddt.petsBag.eatPets.tipsNameLv:{0}  Lv.{1}
-ddt.petsBag.eatpets.petDesTitle: Pet 3 star or upper 3 How can you turn on him? 
-ddt.petsBag.eatpets.eatAllPets: Conversion all pets. 3 star or upper 3 What, go on?
-ddt.petsBag.eatpets.eatGreatPets: In this chemical there's senior pets, go on? \n <font color='#ff0000'>Pets will be erased after they've de-created.</font> 
-ddt.petsBag.eatPets.maxLevel:Level reached maximum.
-ddt.petsBag.isOpen:Level {0} will be activated.
-ddt.loader.PetsAdvancedDataFail:Failed to load star level pett
-ddt.pets.fight:Fight
-ddt.pets.unfight:Redeal
-ddt.pets.advancedTxt:Making Pets
+ddt.petsBag.eatpets.petDesTitle:Pets with 3 stars or more can be converted.
+ddt.petsBag.eatpets.eatAllPets:Convert all eligible pets with 3 stars or more?
+ddt.petsBag.eatpets.eatGreatPets:This selection includes high-grade pets. Continue?\n <font color='#ff0000'>Converted pets are permanently removed.</font>
+ddt.petsBag.eatPets.maxLevel:Maximum level reached.
+ddt.petsBag.isOpen:Unlocks at level {0}.
+ddt.loader.PetsAdvancedDataFail:Failed to load pet star-level data.
+ddt.pets.fight:Deploy
+ddt.pets.unfight:Withdraw
+ddt.pets.advancedTxt:Pet Advancement
 ddt.pets.risingStar.tisingStarTxt:All
-ddt.pets.risingStar.maxStarTxt:The highest level has reached
+ddt.pets.risingStar.maxStarTxt:Maximum star level reached.
 ddt.pets.risingStar.helpTxt1:1It cost the mono-cam to raise the star level.
 ddt.pets.risingStar.helpTxt2:2"Key Road Single received during the attack." \n    The Time Circle.
 ddt.pets.risingStar.helpTxt3:3After increasing Pet level, attributes and points of growth \n    But the city will go up or down at random. \n    The whole thing will definitely increase.
-ddt.pets.evolution.helpTxt:The additional evolutionary properties will add to the battle themselves. 
-ddt.pets.evolution.cannotEvolutionTxt:Pets have to go to battle to evolve.
-ddt.pets.advanced.noPropTxt:{0} Not enough!
-ddt.pets.openTxt:The pet system will activate when it gets to the level. {0}!
+ddt.pets.evolution.helpTxt:Evolution bonuses also increase your battle attributes.
+ddt.pets.evolution.cannotEvolutionTxt:Deploy your pet before evolving it.
+ddt.pets.advanced.noPropTxt:Not enough {0}.
+ddt.pets.openTxt:The pet system unlocks at level {0}.
 ddt.pets.break.eatNum.NotEnough:The number of sacrificed pets isn't enough.
 ddt.pets.break.stars.NotEnough:The animal sacrifices aren't enough
 ddt.pets.break.samsang.NotEnough:Tam Shei isn't enough
@@ -2866,9 +2866,9 @@ ddt.pets.break.detail:After a breakthrough in level 60The limit is level. 63\nAf
 ddt.pets.break.breakCurGradeInfo:Lv Breakup{0} need: Pet= {1}, sao ≥ {3}E.R. level. {2}
 ddt.pets.break.fullGrade:Pets have broken through to the limit. 
 ddt.pets.convert:Convert
-ddt.pets.convertCannotTxt:Advanced Pet Unable to Move
-ddt.pets.convertCannotTxt2:Pet doesn't have the level?
-ddt.farms.convertPet:Convert <FONT COLOR='#FF0000'>Pet {0} sao</FONT> To be the Source of Pets and Petrobes,\nAfter we move Pet will be erased, okay?
+ddt.pets.convertCannotTxt:Pets at this star level cannot be converted.
+ddt.pets.convertCannotTxt2:This pet does not have enough stars to be converted.
+ddt.farms.convertPet:Convert this <FONT COLOR='#FF0000'>{0}-star pet</FONT> into pet materials?\nThe pet will be permanently removed.
 petBag.view.titleText:Pet System
 assets.petsBag.petbagTextLG:Attention, pet president.
 wishBeadMainView.tipTxt:Treasures of Blessings \nto receive at event
@@ -3135,100 +3135,100 @@ ddt.growthPackage.buyPriceMsg:<FONT COLOR="#FF0000">You want to activate the gif
 growthPackage.explainTxt.txt:Load it with a card or transfer it at the Web!
 ddt.HallStateView.farm:Farming Business Creates\nFood for pets.		
 ddt.vip.PrivilegeViewItem.FarmAssistant:M.Muell support		
-ddt.farms.refresh:Create New		
-ddt.farms.desc:Petism		
-ddt.farms.refreshPetsAlert:New Pets		
-ddt.farms.helper.buyTxt:Buy Confirmation		
-ddt.farms.helper.buyTxt1:The props aren't enough, to the ranch store?		
-ddt.farms.refreshPetsAlertContonet:Create what needs or 1 New form card pet
-ddt.farms.refreshPetsNOAlert:No prompting today.		
-ddt.farms.adoptPetsAlertTitle:Confirm adopted		
-ddt.farms.adoptPetsAlertContonet:Confirming pet adoption?		
-ddt.farms.refreshPetsAlertTitle:_Other Organiser		
-ddt.farms.refreshPetsAlertContonetI:You've created new pets 4 What, keep going?		
-ddt.farms.refreshPetsLastTimes	tạo mới	
+ddt.farms.refresh:Refresh
+ddt.farms.desc:Pets
+ddt.farms.refreshPetsAlert:Refresh Pets
+ddt.farms.helper.buyTxt:Confirm Purchase
+ddt.farms.helper.buyTxt1:Not enough items. Open the farm shop?
+ddt.farms.refreshPetsAlertContonet:Refreshing requires one Pet Refresh Card.
+ddt.farms.refreshPetsNOAlert:Do not remind me again today.
+ddt.farms.adoptPetsAlertTitle:Adopt Pet
+ddt.farms.adoptPetsAlertContonet:Adopt this pet?
+ddt.farms.refreshPetsAlertTitle:Refresh Pets
+ddt.farms.refreshPetsAlertContonetI:A 4-star pet is available. Refresh anyway?
+ddt.farms.refreshPetsLastTimes: until refresh
 ddt.farms.shopPayButton:Buy		
-ddt.farms.shopPayAlert:You Need to Pay		
-ddt.farms.petRefreshVolume:New Pet Card		
-ddt.farms.shopPayTitle:Buy Confirmation		
-ddt.farms.composeComfirmNumPnlTitle:Confirm the number of transplants		
+ddt.farms.shopPayAlert:Cost
+ddt.farms.petRefreshVolume:Pet Refresh Card
+ddt.farms.shopPayTitle:Confirm Purchase
+ddt.farms.composeComfirmNumPnlTitle:Crafting Quantity
 ddt.farms.confirmHelperMoneyAlertFrame.selectOneText:7 days		
-ddt.farms.confirmHelperMoneyAlertFrame.selectTwoText:1 months		
+ddt.farms.confirmHelperMoneyAlertFrame.selectTwoText:1 month
 ddt.farms.confirmHelperMoneyAlertFrame.payMoneyShow:{0} coins		
-ddt.farms.confirmComposeFoodAlertFrame.promptText:Select the food you want to put together		
-ddt.farms.shopPayTitle:Buy Confirmation		
-ddt.farm.farmNameTxt:The Farm of {0}		
-ddt.farm.farmNameTxt:The Farm of {0}		
-ddt.farm.spreadTitle:Widen the Field		
-ddt.farm.spreadTime:Time Expanded		
-ddt.farm.spreadTime1:1 week(s)		
-ddt.farm.spreadTime2:1 months		
-ddt.farm.spreadTime3:Open whole		
-ddt.farm.spread.payMoney:You Need to Pay		
+ddt.farms.confirmComposeFoodAlertFrame.promptText:Select the food to craft.
+ddt.farms.shopPayTitle:Confirm Purchase
+ddt.farm.farmNameTxt:{0}'s Farm
+ddt.farm.farmNameTxt:{0}'s Farm
+ddt.farm.spreadTitle:Unlock Field
+ddt.farm.spreadTime:Unlock Duration
+ddt.farm.spreadTime1:1 week
+ddt.farm.spreadTime2:1 month
+ddt.farm.spreadTime3:Permanent
+ddt.farm.spread.payMoney:Cost
 ddt.farm.spread.Money:{0} coins		
-ddt.farmHouse.readme:Pet food training.		
-ddt.farm.gainField.fail:Farm Harvest Failed		
-ddt.farm.gainField.success:Harvesting the Farmers Successfully		
-ddt.farm.payField.fail:Desolation Failed		
-ddt.farm.payField.success:Desolation Successfully		
-ddt.farm.DoMature.fail:Increase Failed		
-ddt.farm.DoMature.success:Successful Increase		
-ddt.farm.seeding.fail:Plant failed		
-ddt.farm.seeding.success:Successful Building		
-ddt.farm.goFarm.internal:Change the farm to wait 2 seconds		
-ddt.farm.goFarm.internal:Change the farm to wait 2 seconds		
-ddt.farm.steal.farm:The greens were successful.		
-ddt.farm.steal.farm:The greens were successful.		
-ddt.farm.goods.name:Name	{0}\n{1}	
-ddt.farm.goods.grown:Count{0}/{1}		
-ddt.farm.goods.mini:Time nine.	{0} minutes	
-ddt.farm.goods.houer:Time nine.	{0} hours {1} minutes	
-ddt.farm.field.noGrown:Not yet ripe, unable to harvest.		
-ddt.farm.helperList.fieldIndexText:Field Code		
-ddt.farm.helperList.seedIDText:The farmer.		
-ddt.farm.helperList.fertilizerIDText:Decompost		
+ddt.farmHouse.readme:Pet Food Crafting
+ddt.farm.gainField.fail:Harvest failed.
+ddt.farm.gainField.success:Crops harvested.
+ddt.farm.payField.fail:Could not unlock this field.
+ddt.farm.payField.success:Field unlocked.
+ddt.farm.DoMature.fail:Could not speed up growth.
+ddt.farm.DoMature.success:Growth accelerated.
+ddt.farm.seeding.fail:Planting failed.
+ddt.farm.seeding.success:Seeds planted.
+ddt.farm.goFarm.internal:Wait 2 seconds before visiting another farm.
+ddt.farm.goFarm.internal:Wait 2 seconds before visiting another farm.
+ddt.farm.steal.farm:Crops collected.
+ddt.farm.steal.farm:Crops collected.
+ddt.farm.goods.name:Name: {0}\n{1}
+ddt.farm.goods.grown:Quantity: {0}/{1}
+ddt.farm.goods.mini:Ready in {0} minutes
+ddt.farm.goods.houer:Ready in {0} hours {1} minutes
+ddt.farm.field.noGrown:These crops are not ready to harvest.
+ddt.farm.helperList.fieldIndexText:Field
+ddt.farm.helperList.seedIDText:Seeds
+ddt.farm.helperList.fertilizerIDText:Fertilizer
 ddt.farm.helperList.isAutoText:Status		
 ddt.farm.helperList.pleaseSelect:Select		
-ddt.farm.helperList.yesAuto:Field {0} custom-select settings		
-ddt.farm.helperList.noAuto:Field {0} non-selective format settings		
-ddt.farm.helperItem.selectSeedFail:The number of seeds chosen is 0Can't set up to grow		
-ddt.farm.helperItem.pleaseSelectSeed:Please select the seed and perform this operation		
-ddt.farm.helper.SetTxt3:Let's pick the number of seeds.		
-ddt.farm.helper.SetTxt4:Select the number of fertilizers		
-ddt.farm.helper.SetTxt6:Bags don't have this kind of seed		
-ddt.farm.helper.SetTxt7:Bags don't have this kind of fertilizer.		
-ddt.farm.helperItem.pleaseSelectSeedI:Select fertilizer and proceed with this operation		
-ddt.farms.killCropComfirmNumPnlTitle:Confirm agricultural abort.		
-ddt.farms.comfirmKillCropMsg:You confirm abort {0}?		
-ddt.farms.comfirmKillCropMsg2:You confirm abort {0}?\nThis operation will stop the farmer		
-ddt.farm.helperItem.selectFertilizerFail:The number of fertilizers chosen to be 0Let's buy fertilizer.		
-ddt.farm.killCrop.success:Destroy Successful Farmers		
-ddt.farm.helperShow.text1:Before using you, look at the instructions!		
-ddt.farm.helperSelSeed.text:Choose the seed that you want to plant.		
-ddt.farm.helperSeltime.text:Select the time of trust		
-ddt.farm.helperNeedSeed.text:The Seeds Need		
-ddt.farm.helperGetSeed.text:Pet food.		
-ddt.farm.helperNeedTime.text:The Harvest Time Remains		
-ddt.farm.StartBtn.text:Open		
+ddt.farm.helperList.yesAuto:Field {0}: helper enabled
+ddt.farm.helperList.noAuto:Field {0}: helper disabled
+ddt.farm.helperItem.selectSeedFail:Choose at least one seed.
+ddt.farm.helperItem.pleaseSelectSeed:Choose seeds first.
+ddt.farm.helper.SetTxt3:Choose the seed quantity.
+ddt.farm.helper.SetTxt4:Choose the fertilizer quantity.
+ddt.farm.helper.SetTxt6:You do not have these seeds.
+ddt.farm.helper.SetTxt7:You do not have this fertilizer.
+ddt.farm.helperItem.pleaseSelectSeedI:Choose fertilizer first.
+ddt.farms.killCropComfirmNumPnlTitle:Remove Crops
+ddt.farms.comfirmKillCropMsg:Remove {0}?
+ddt.farms.comfirmKillCropMsg2:Remove {0}?\nThis will stop the farm helper.
+ddt.farm.helperItem.selectFertilizerFail:Choose at least one fertilizer.
+ddt.farm.killCrop.success:Crops removed.
+ddt.farm.helperShow.text1:Read the instructions before using the helper.
+ddt.farm.helperSelSeed.text:Choose the seeds to plant.
+ddt.farm.helperSeltime.text:Choose the helper duration.
+ddt.farm.helperNeedSeed.text:Seeds Required
+ddt.farm.helperGetSeed.text:Pet Food
+ddt.farm.helperNeedTime.text:Time Until Harvest
+ddt.farm.StartBtn.text:Start
 ddt.farm.CloseBtn.text:Stop		
-ddt.farm.beginFrame.title:Open Confirmation		
-ddt.farms.stopHelperComfirm:Confirm closing support		
-ddt.farms.stopHelperComfirmText:Do you want to close the farmer's side?		
-ddt.farm.beginFrame.expText:Confirming extended support?		
-ddt.farm.beginFrame.expText1:You are missing {0} Seeds, agreed to pay {1}		
-ddt.farm.beginFrame.expText2:Buy fast and open?		
-ddt.farm.beginFrame.expText3:(Helpers will self-destruct the existing crop)		
-ddt.farm.beginFrame.expText4:The keys aren't enough!		
-ddt.farm.helpBtn.text:Help?		
-ddt.farm.killCrop.fail:Destroying Farmers Failed		
-ddt.farm.helper.help.readme:Guide the farmers.		
-ddt.farm.hepper.help.Reset:Settings		
-ddt.farm.hepper.help.Set:Setup help		
-ddt.farms.helperMoneyComfirmPnlTitle:Paybacks		
-ddt.farms.helperMoneyComfirm.timeText:Payment time		
-ddt.farms.helperMoneyComfirm.payText:You Need to Pay		
-ddt.farms.helperMoneyComfirmPnlSuccess:Successfully Payed Responsor		
-farm.componse.selected.me:Select the food you want to put together		
+ddt.farm.beginFrame.title:Start Farm Helper
+ddt.farms.stopHelperComfirm:Stop Farm Helper
+ddt.farms.stopHelperComfirmText:Stop the farm helper?
+ddt.farm.beginFrame.expText:Extend the farm helper duration?
+ddt.farm.beginFrame.expText1:You need {0} more seeds. Pay {1}
+ddt.farm.beginFrame.expText2:to buy them and start the helper?
+ddt.farm.beginFrame.expText3:(The helper will remove crops currently in the fields.)
+ddt.farm.beginFrame.expText4:Not enough coins.
+ddt.farm.helpBtn.text:Help
+ddt.farm.killCrop.fail:Could not remove these crops.
+ddt.farm.helper.help.readme:Farm Helper Guide
+ddt.farm.hepper.help.Reset:Settings
+ddt.farm.hepper.help.Set:Helper Settings
+ddt.farms.helperMoneyComfirmPnlTitle:Extend Farm Helper
+ddt.farms.helperMoneyComfirm.timeText:Duration
+ddt.farms.helperMoneyComfirm.payText:Cost
+ddt.farms.helperMoneyComfirmPnlSuccess:Farm helper duration extended.
+farm.componse.selected.me:Select the food to craft.
 ddt.Farm.friendList.item.enterFriend:You can only go to your friends' farm.		
 ddt.goFarm.need20:Open Lv Farm25!		
 ddt.farm.farmHouse.click:Archive feature not opened		
@@ -3362,7 +3362,7 @@ worldboss.buyBuff.confirmFrame.desc3:Cost {0} Basic damage damage. 1 floor ({1})
 worldboss.buyBuff.confirmFrame.desc4:Each floor costs {0} Xu bought it 20 Close level.
 worldboss.buyBuff.confirmFrame.desc5:Cost {0} The key to basic damage 1 floor ({1})
 worldboss.buyBuff.confirmFrame.desc6:Each floor costs {0} The key is here 20 Close level.
-shop.PresentFrame.OkBtnText:Confirm 
+shop.PresentFrame.OkBtnText:Confirm
 tank.game.ToolStripView.recentContact:Closest Contact
 tank.view.im.Friend:Friends
 #5.1.5圣诞节版本
@@ -3526,5 +3526,5 @@ avatarCollection.delayConfirmFrame.promptTxt:Supplies need to be saved <FONT COL
 avatarCollection.delayConfirmFrame.noEnoughHonor:The honor is not enough.
 avatarCollection.doActive.donnotHas:This costume is not yet received
 avatarCollection.buyConfirm.tipTxt:Use {0} Did Xu buy triggers and costumes?
-shop.buyAvatarFail:Objects cannot be bought with shortcuts
+shop.buyAvatarFail:This item cannot be purchased here.
 ddt.league.restCountTipTxt:The Warrior is still: {0}/{1}

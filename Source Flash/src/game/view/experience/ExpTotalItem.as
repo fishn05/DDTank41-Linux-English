@@ -9,6 +9,8 @@ package game.view.experience
    import ddt.utils.PositionUtils;
    import flash.display.Bitmap;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import game.GameManager;
    import room.model.RoomInfo;
    
@@ -31,6 +33,8 @@ package game.view.experience
       private var _bitmap:Bitmap;
       
       private var _speed:Number;
+
+      private var _englishCaptions:Array;
       
       private var _enthrallBit:Bitmap;
       
@@ -63,6 +67,39 @@ package game.view.experience
          {
             addChild(this._exploitTxt);
          }
+         this._englishCaptions = [];
+         this.addEnglishTotal(this._bitmap,"Total",20);
+         this.addEnglishTotal(this._expTxt,"XP",18);
+         if(this._exploitTxt)
+         {
+            this.addEnglishTotal(this._exploitTxt,"Merit",18);
+         }
+      }
+
+      private function addEnglishTotal(asset:Bitmap, label:String, size:int) : void
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = asset.x;
+         caption.y = asset.y;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,asset.width,asset.height,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.y = Math.max(0,(asset.height - size * 1.4) / 2);
+         field.width = asset.width;
+         field.height = asset.height;
+         field.text = label;
+         caption.addChild(field);
+         addChild(caption);
+         this._englishCaptions.push(caption);
       }
       
       private function addExploitTxt() : void
@@ -132,6 +169,11 @@ package game.view.experience
       
       public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishCaptions)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishCaptions = null;
          if(this._expTxt)
          {
             ObjectUtils.disposeObject(this._expTxt);

@@ -24,6 +24,8 @@ package room.view
    import flash.display.Bitmap;
    import flash.display.Sprite;
    import flash.events.MouseEvent;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import room.RoomManager;
    import trainer.data.Step;
    
@@ -34,6 +36,8 @@ package room.view
        
       
       private var _bg:Bitmap;
+
+      private var _englishCaptions:Sprite;
       
       private var _upCells:Array;
       
@@ -58,6 +62,7 @@ package room.view
          super();
          this.initView();
          this.initEvents();
+         this.installEnglishCaptions();
       }
       
       private function initView() : void
@@ -107,6 +112,38 @@ package room.view
          this.creatTipShapeTip();
       }
       
+      // Keep room numbers, names and item slots clear of the translated headings.
+      private function installEnglishCaptions() : void
+      {
+         this._englishCaptions = new Sprite();
+         this._englishCaptions.mouseEnabled = false;
+         this._englishCaptions.mouseChildren = false;
+         addChild(this._englishCaptions);
+         this.addEnglishCaption("Room",7,3,68,28,18);
+         this.addEnglishCaption("Carried Items",18,70,198,23,14);
+         this.addEnglishCaption("Battle Items",18,163,198,23,14);
+      }
+
+      private function addEnglishCaption(label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : void
+      {
+         this._englishCaptions.graphics.lineStyle(1,0xD6A655);
+         this._englishCaptions.graphics.beginFill(0x593513);
+         this._englishCaptions.graphics.drawRoundRect(left,top,captionWidth,captionHeight,4,4);
+         this._englishCaptions.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.x = left;
+         field.y = top + Math.max(0,(captionHeight - size * 1.4) / 2);
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         this._englishCaptions.addChild(field);
+      }
+
       private function getPropNum() : int
       {
          if(PlayerManager.Instance.Self.IsWeakGuildFinish(Step.FROZE_PROP_OPEN))
@@ -202,6 +239,8 @@ package room.view
       public function dispose() : void
       {
          this.removeEvents();
+         ObjectUtils.disposeObject(this._englishCaptions);
+         this._englishCaptions = null;
          removeChild(this._bg);
          this._bg.bitmapData.dispose();
          this._bg = null;

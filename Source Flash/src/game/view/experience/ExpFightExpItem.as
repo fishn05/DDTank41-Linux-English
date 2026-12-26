@@ -8,6 +8,8 @@ package game.view.experience
    import flash.display.Sprite;
    import flash.events.Event;
    import flash.geom.Point;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import game.GameManager;
    import room.model.RoomInfo;
    
@@ -30,6 +32,8 @@ package game.view.experience
       protected var _value:Number;
       
       protected var _valueArr:Array;
+
+      private var _englishTitle:Sprite;
       
       public function ExpFightExpItem(param1:Array)
       {
@@ -57,6 +61,9 @@ package game.view.experience
          this._typeTxts = new Vector.<ExpTypeTxt>();
          addChild(this._bg);
          addChild(this._titleBitmap);
+         var heading:String = this._itemType == ExpTypeTxt.FIGHTING_EXP ? "Battle XP" : (this._itemType == ExpTypeTxt.ATTATCH_EXP ? "Bonus XP" : "Battle Merit");
+         this._englishTitle = this.createEnglishCaption(heading,this._titleBitmap.x,this._titleBitmap.y,Math.max(100,this._titleBitmap.width),Math.max(25,this._titleBitmap.height),13);
+         addChild(this._englishTitle);
          this._step = 0;
          _loc3_ = 0;
          var _loc4_:int = 0;
@@ -112,8 +119,34 @@ package game.view.experience
          return this._numTxt.targetValue;
       }
       
+      private function createEnglishCaption(label:String, left:Number, top:Number, captionWidth:Number, captionHeight:Number, size:int) : Sprite
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = left;
+         caption.y = top;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = label;
+         caption.addChild(field);
+         return caption;
+      }
+
       public function dispose() : void
       {
+         ObjectUtils.disposeObject(this._englishTitle);
+         this._englishTitle = null;
          if(this._numTxt)
          {
             this._numTxt.removeEventListener(Event.CHANGE,this.__onTextChange);

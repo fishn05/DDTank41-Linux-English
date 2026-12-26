@@ -41,6 +41,8 @@ package room.view
    import flash.events.MouseEvent;
    import flash.geom.Point;
    import flash.geom.Rectangle;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import game.GameManager;
    import game.model.GameInfo;
    import im.IMController;
@@ -66,7 +68,7 @@ package room.view
       
       private var _addFriendBtn:SimpleBitmapButton;
       
-      private var _hostPic:Bitmap;
+      private var _hostPic:Sprite;
       
       private var _guildName:FilterFrameText;
       
@@ -78,7 +80,7 @@ package room.view
       
       private var _signalExplain:ScaleFrameImage;
       
-      private var _ready:Bitmap;
+      private var _ready:Sprite;
       
       private var _face:FaceContainer;
       
@@ -111,6 +113,10 @@ package room.view
       private var _switchInEnabled:Boolean;
       
       private var _characterContainer:Sprite;
+
+      private var _englishSlotCaption:Sprite;
+
+      private var _englishSlotText:TextField;
       
       public function RoomPlayerItem(param1:int)
       {
@@ -118,6 +124,12 @@ package room.view
          this._place = param1;
          this.initView();
          this.initEvents();
+         this._englishSlotCaption = this.createEnglishCaption("",154,30,14);
+         this._englishSlotCaption.x = 8;
+         this._englishSlotCaption.y = 140;
+         this._englishSlotText = this._englishSlotCaption.getChildAt(0) as TextField;
+         addChild(this._englishSlotCaption);
+         this.updateEnglishSlotCaption();
       }
       
       private function initView() : void
@@ -175,6 +187,65 @@ package room.view
          }
       }
       
+      private function createEnglishCaption(label:String, captionWidth:Number, captionHeight:Number, size:int) : Sprite
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.y = Math.max(0,(captionHeight - size * 1.4) / 2);
+         field.text = label;
+         caption.addChild(field);
+         return caption;
+      }
+
+      private function createEnglishStatus(resource:String, label:String) : Sprite
+      {
+         // Use the original status asset only to retain its configured placement.
+         var asset:Bitmap = ComponentFactory.Instance.creatBitmap(resource);
+         var caption:Sprite = this.createEnglishCaption(label,Math.max(70,asset.width),Math.max(23,asset.height),13);
+         caption.x = asset.x;
+         caption.y = asset.y;
+         return caption;
+      }
+
+      private function updateEnglishSlotCaption() : void
+      {
+         if(!this._englishSlotCaption)
+         {
+            return;
+         }
+         this._englishSlotCaption.visible = this._info == null;
+         if(this._info)
+         {
+            return;
+         }
+         this._englishSlotText.text = this._opened ? "Open Slot" : "Closed Slot";
+         if(this._hitArea.visible)
+         {
+            if(RoomManager.Instance.current.selfRoomPlayer.isHost)
+            {
+               this._englishSlotText.text = this._opened ? "Click to Close" : "Click to Open";
+            }
+            else if(this._switchInEnabled && this._opened)
+            {
+               this._englishSlotText.text = "Click to Join";
+            }
+         }
+         addChild(this._englishSlotCaption);
+      }
+
       private function updatePet() : void
       {
          if(this._info && this._info.playerInfo && this._info.playerInfo.currentPet && this._info.playerInfo.currentPet.IsEquip)
@@ -221,6 +292,7 @@ package room.view
          {
             this._hitArea.visible = this._switchInEnabled;
          }
+         this.updateEnglishSlotCaption();
       }
       
       private function initEvents() : void
@@ -594,7 +666,7 @@ package room.view
             {
                if(!this._ready)
                {
-                  this._ready = ComponentFactory.Instance.creatBitmap("asset.room.view.roomPlayerItemReadyIconAsset");
+                  this._ready = this.createEnglishStatus("asset.room.view.roomPlayerItemReadyIconAsset","Ready");
                }
                addChild(this._ready);
                this._ready.visible = true;
@@ -733,6 +805,7 @@ package room.view
             }
             this._viewInfoBtn.visible = this._addFriendBtn.visible = this._kickOutBtn.visible = false;
          }
+         this.updateEnglishSlotCaption();
       }
       
       private function updatePlayerState() : void
@@ -743,7 +816,7 @@ package room.view
             {
                if(!this._ready)
                {
-                  this._ready = ComponentFactory.Instance.creatBitmap("asset.room.view.roomPlayerItemReadyIconAsset");
+                  this._ready = this.createEnglishStatus("asset.room.view.roomPlayerItemReadyIconAsset","Ready");
                }
                addChild(this._ready);
                this._ready.visible = true;
@@ -756,7 +829,7 @@ package room.view
             {
                if(!this._hostPic)
                {
-                  this._hostPic = ComponentFactory.Instance.creatBitmap("asset.room.view.roomPlayerItemHostAsset");
+                  this._hostPic = this.createEnglishStatus("asset.room.view.roomPlayerItemHostAsset","Host");
                }
                addChild(this._hostPic);
                this._hostPic.visible = true;
@@ -782,6 +855,9 @@ package room.view
       public function dispose() : void
       {
          this.removeEvents();
+         ObjectUtils.disposeObject(this._englishSlotCaption);
+         this._englishSlotCaption = null;
+         this._englishSlotText = null;
          this._bg.dispose();
          this._bg = null;
          this._kickOutBtn.dispose();
@@ -796,7 +872,7 @@ package room.view
             {
                this._hostPic.parent.removeChild(this._hostPic);
             }
-            this._hostPic.bitmapData.dispose();
+            ObjectUtils.disposeObject(this._hostPic);
          }
          this._hostPic = null;
          this._guildName.dispose();
@@ -816,7 +892,7 @@ package room.view
          if(this._ready)
          {
             removeChild(this._ready);
-            this._ready.bitmapData.dispose();
+            ObjectUtils.disposeObject(this._ready);
          }
          this._ready = null;
          if(this._characterContainer)

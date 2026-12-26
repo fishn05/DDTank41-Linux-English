@@ -97,7 +97,7 @@ package ddt.manager
       
       public function sinaCallBack() : void
       {
-         ChatManager.Instance.sysChatYellow("微博发送成功!");
+         ChatManager.Instance.sysChatYellow("Your post was shared.");
          SocketManager.Instance.out.sendSnsMsg(0);
       }
    }

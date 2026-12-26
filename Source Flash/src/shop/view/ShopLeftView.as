@@ -20,6 +20,8 @@ package shop.view
    import ddt.view.character.CharactoryFactory;
    import ddt.view.character.RoomCharacter;
    import flash.display.Sprite;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import flash.events.Event;
    import flash.events.MouseEvent;
    import flash.utils.getTimer;
@@ -55,14 +57,54 @@ package shop.view
       
       private var latestRandom:int = 0;
       
+      private var _englishControlLabels:Array;
+
       public function ShopLeftView()
       {
          super();
          this.prop = new ShopLeftViewPropCollection();
          this.prop.setup();
          this.prop.addChildrenTo(this);
+         this._englishControlLabels = [];
+         this.addEnglishControlLabel(this.prop.dressBtn,"Try On",12);
+         this.addEnglishControlLabel(this.prop.cartBtn,"Cart",12);
+         this.addEnglishControlLabel(this.prop.saveFigureBtn,"Save Look",11);
+         this.addEnglishControlLabel(this.prop.presentBtn,"Gift",12);
+         this.addEnglishControlLabel(this.prop.purchaseBtn,"Buy",12);
+         this.addEnglishControlLabel(this.prop.leftMoneyPanelBuyBtn,"Buy All",12);
+         this.addEnglishControlLabel(this.prop.panelCartBtn,"Checkout",11);
+         this.addEnglishControlLabel(this.prop.panelColorBtn,"Colors",11);
       }
-      
+
+      private function addEnglishControlLabel(target:Sprite, label:String, size:int = 11, vertical:Boolean = false) : void
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         var captionWidth:Number = Math.max(10,target.width - 6);
+         var captionHeight:Number = vertical ? Math.max(24,target.height - 8) : Math.max(18,Math.min(25,target.height - 4));
+         caption.x = 3;
+         caption.y = vertical ? 4 : Math.max(2,target.height - captionHeight - 2);
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.multiline = vertical;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = vertical ? label.split("").join("\n") : label;
+         field.y = Math.max(0,(captionHeight - (vertical ? label.length : 1) * size * 1.4) / 2);
+         caption.addChild(field);
+         target.addChild(caption);
+         this._englishControlLabels.push(caption);
+      }
+
       public function adjustBottomView(param1:uint) : void
       {
          this.prop.middlePanelBg.setFrame(param1 + 1);
@@ -780,6 +822,11 @@ package shop.view
       
       public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishControlLabels)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishControlLabels = null;
          this.removeEvents();
          this.prop.disposeAllChildrenFrom(this);
          this.prop = null;

@@ -48,7 +48,7 @@ package consortion.view.selfConsortia
       private function init() : void
       {
          this._DissolveConsortia = ComponentFactory.Instance.creat("DissolveConsortia");
-         this._DissolveConsortia.text = "赶紧解散";
+         this._DissolveConsortia.text = "Disband Guild";
          this._BG = ClassUtils.CreatInstance("asset.consortion.BG") as MovieClip;
          PositionUtils.setPos(this._BG,"consortionClub.BG.pos");
          this._BG2 = ComponentFactory.Instance.creatBitmap("asset.consortion.BG2");

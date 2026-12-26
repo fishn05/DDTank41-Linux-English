@@ -42,7 +42,7 @@ package littleGame.view
          this._titleBack = ComponentFactory.Instance.creatBitmap("asset.littleGame.leftTitle");
          addChild(this._titleBack);
          this._titleField = ComponentFactory.Instance.creatComponentByStylename("littleGame.HallTitleField");
-         this._titleField.text = "Đại chiến gà";
+         this._titleField.text = "Chicken Battle";
          addChild(this._titleField);
          this._previewLoader = LoaderManager.Instance.creatLoader(PathManager.solveLittleGameMapPreview(1),BaseLoader.BITMAP_LOADER);
          this._previewLoader.addEventListener(LoaderEvent.COMPLETE,this.__previewMapComplete);

@@ -100,7 +100,7 @@ package consortion.view.selfConsortia.consortiaTask
          var _loc2_:ConsortionSkillInfo = ConsortionModelControl.Instance.model.getSkillInfoByID(this._taskInfo.buffID);
          if(_loc2_ != null)
          {
-            this._skillNameTxt.text = _loc2_.name + " *1天";
+            this._skillNameTxt.text = _loc2_.name + " (1 day)";
          }
          this._contentTxt1.text = "1. " + this._taskInfo.itemList[0]["content"];
          this._contentTxt2.text = "2. " + this._taskInfo.itemList[1]["content"];

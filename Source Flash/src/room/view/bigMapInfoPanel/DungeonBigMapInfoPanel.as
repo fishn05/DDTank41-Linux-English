@@ -6,6 +6,7 @@ package room.view.bigMapInfoPanel
    import com.pickgliss.ui.LayerManager;
    import com.pickgliss.ui.controls.SimpleBitmapButton;
    import com.pickgliss.ui.controls.alert.BaseAlerFrame;
+   import com.pickgliss.utils.ObjectUtils;
    import ddt.events.RoomEvent;
    import ddt.manager.LanguageMgr;
    import ddt.manager.PathManager;
@@ -13,7 +14,10 @@ package room.view.bigMapInfoPanel
    import ddt.manager.StateManager;
    import ddt.states.StateType;
    import ddt.view.MainToolBar;
+   import flash.display.Sprite;
    import flash.events.MouseEvent;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import room.RoomManager;
    import room.view.chooseMap.DungeonChooseMapFrame;
    
@@ -22,6 +26,8 @@ package room.view.bigMapInfoPanel
        
       
       private var _chooseBtn:SimpleBitmapButton;
+
+      private var _englishChooseCaption:Sprite;
       
       public function DungeonBigMapInfoPanel()
       {
@@ -103,6 +109,7 @@ package room.view.bigMapInfoPanel
          this._chooseBtn.displacement = false;
          this._chooseBtn.visible = false;
          addChild(this._chooseBtn);
+         this.installEnglishChooseCaption();
          _dropList = new DropList();
          _dropList.x = _pos1.x;
          _dropList.y = _pos1.y;
@@ -119,6 +126,33 @@ package room.view.bigMapInfoPanel
          MainToolBar.Instance.backFunction = this.leaveAlert;
       }
       
+      private function installEnglishChooseCaption() : void
+      {
+         // Parenting the caption to the control preserves its visibility and hover alpha.
+         this._englishChooseCaption = new Sprite();
+         this._englishChooseCaption.mouseEnabled = false;
+         this._englishChooseCaption.mouseChildren = false;
+         this._englishChooseCaption.x = 4;
+         this._englishChooseCaption.y = 32;
+         var captionWidth:Number = Math.max(1,this._chooseBtn.width - 8);
+         this._englishChooseCaption.graphics.lineStyle(1,0xD6A655);
+         this._englishChooseCaption.graphics.beginFill(0x593513);
+         this._englishChooseCaption.graphics.drawRoundRect(0,0,captionWidth,45,6,6);
+         this._englishChooseCaption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",23,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.y = 5;
+         field.width = captionWidth;
+         field.height = 40;
+         field.text = "Choose Dungeon";
+         this._englishChooseCaption.addChild(field);
+         this._chooseBtn.addChild(this._englishChooseCaption);
+      }
+
       private function leaveAlert() : void
       {
          if((RoomManager.Instance.current.isOpenBoss || RoomManager.Instance.current.mapId == 12016) && !RoomManager.Instance.current.selfRoomPlayer.isViewer)
@@ -227,6 +261,8 @@ package room.view.bigMapInfoPanel
       override public function dispose() : void
       {
          super.dispose();
+         ObjectUtils.disposeObject(this._englishChooseCaption);
+         this._englishChooseCaption = null;
          this._chooseBtn.dispose();
          this._chooseBtn = null;
          MainToolBar.Instance.backFunction = null;

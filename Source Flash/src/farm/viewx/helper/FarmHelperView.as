@@ -128,7 +128,7 @@ package farm.viewx.helper
          this._listArray = new Array();
          this._listArrayID = new Array();
          this._listSeedNum = new Array();
-         this._listTimeTextArray = ["12giờ","24giờ"];
+         this._listTimeTextArray = ["12 hours","24 hours"];
          this._listTimeArray = new Array(12 * 60,24 * 60);
          this._currentTime = 12 * 60;
          this._titleBg = ComponentFactory.Instance.creat("assets.farm.farmHelper.title");

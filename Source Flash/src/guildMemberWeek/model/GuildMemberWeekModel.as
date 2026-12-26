@@ -28,9 +28,9 @@ package guildMemberWeek.model
       
       public var CanAddPointBook:Boolean = true;
       
-      public var ActivityStartTime:String = "活动开始时间";
+      public var ActivityStartTime:String = "Event start time";
       
-      public var ActivityEndTime:String = "活动结束时间";
+      public var ActivityEndTime:String = "Event end time";
       
       public var items:Array;
       

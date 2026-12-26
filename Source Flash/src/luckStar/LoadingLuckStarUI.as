@@ -96,7 +96,7 @@ package luckStar
       {
          var _loc1_:URLVariables = RequestVairableCreater.creatWidthKey(true);
          var _loc2_:BaseLoader = LoaderManager.Instance.creatLoader(PathManager.solveRequestPath("LuckStarActivityRank.ashx"),BaseLoader.REQUEST_LOADER,_loc1_);
-         _loc2_.loadErrorMessage = "请求幸运星模版失败!";
+         _loc2_.loadErrorMessage = "Unable to load the Lucky Star rankings.";
          _loc2_.analyzer = new LuckStarRankAnalyzer(LuckStarManager.Instance.updateLuckyStarRank);
          _loc2_.addEventListener(LoaderEvent.LOAD_ERROR,this.__onLoadError);
          return _loc2_;
@@ -112,7 +112,7 @@ package luckStar
                _loc2_ = param1.loader.loadErrorMessage + "\n" + param1.loader.analyzer.message;
             }
          }
-         var _loc3_:BaseAlerFrame = AlertManager.Instance.simpleAlert(LanguageMgr.GetTranslation("alert"),_loc2_,"确定");
+         var _loc3_:BaseAlerFrame = AlertManager.Instance.simpleAlert(LanguageMgr.GetTranslation("alert"),_loc2_,"OK");
          _loc3_.addEventListener(FrameEvent.RESPONSE,this.__onAlertResponse);
       }
       

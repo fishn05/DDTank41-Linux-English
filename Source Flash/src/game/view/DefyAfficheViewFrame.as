@@ -76,7 +76,7 @@ package game.view
          {
             if(FilterWordManager.isGotForbiddenWords(this._textInput.text,"name"))
             {
-               MessageTipManager.getInstance().show("公告中包含非法字符");
+               MessageTipManager.getInstance().show("The announcement contains unsupported characters.");
                return false;
             }
          }

@@ -17,6 +17,8 @@ package game.view.card
    import flash.events.TimerEvent;
    import flash.geom.Point;
    import flash.utils.Timer;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
    import game.GameManager;
    import game.model.GameInfo;
    import game.model.Player;
@@ -71,7 +73,7 @@ package game.view.card
       
       protected var _timerForView:Timer;
       
-      protected var _title:Bitmap;
+      protected var _title:Sprite;
       
       protected var _onAllComplete:int;
       
@@ -94,7 +96,7 @@ package game.view.card
          this._gameInfo = GameManager.Instance.Current;
          this._roomInfo = RoomManager.Instance.current;
          this._resultCards = this._gameInfo.resultCard.concat();
-         this._title = ComponentFactory.Instance.creatBitmap("asset.takeoutCard.TitleBitmap");
+         this._title = this.createEnglishCardCaption("asset.takeoutCard.TitleBitmap","Reward Cards",23);
          this._countDownView = new CardCountDown();
          PositionUtils.setPos(this._countDownView,"takeoutCard.SmallCardViewCountDownPos");
          addChild(this._countDownView);
@@ -115,6 +117,35 @@ package game.view.card
          }
       }
       
+      protected function createEnglishCardCaption(resource:String, label:String, size:int) : Sprite
+      {
+         var asset:Bitmap = ComponentFactory.Instance.creatBitmap(resource);
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         caption.x = asset.x;
+         caption.y = asset.y;
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,asset.width,asset.height,6,6);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.multiline = true;
+         field.wordWrap = true;
+         field.x = 4;
+         field.y = 2;
+         field.width = asset.width - 8;
+         field.height = asset.height - 4;
+         field.text = label;
+         caption.addChild(field);
+         return caption;
+      }
+
       protected function initEvent() : void
       {
          addEventListener(Event.ADDED_TO_STAGE,this.startTween);
