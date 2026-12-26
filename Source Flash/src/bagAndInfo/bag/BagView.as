@@ -259,7 +259,7 @@ package bagAndInfo.bag
          this.addEnglishControlLabel(this._propBtn,"Items",10,true);
          this.addEnglishControlLabel(this._cardBtn,"Cards",10,true);
          this.addEnglishControlLabel(this._keySetBtn,"Keys",10);
-         this.addEnglishControlLabel(this._breakBtn,"Salvage",10);
+         this.addEnglishControlLabel(this._breakBtn,"Split",10);
          this.addEnglishControlLabel(this._sellBtn,"Sell",10);
          this.addEnglishControlLabel(this._continueBtn,"Renew",10);
          this.addEnglishControlLabel(this._sortBagBtn,"Sort",11);

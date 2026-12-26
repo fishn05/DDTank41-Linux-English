@@ -114,6 +114,8 @@ CLASSES=(
   guildMemberWeek.model.GuildMemberWeekModel
   shop.view.ShopRightView
   bagAndInfo.bag.BagView
+  shop.view.ShopLeftView
+  shop.view.ShopGoodItem
 )
 
 REGISTER_CLASSES=(

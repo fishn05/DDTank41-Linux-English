@@ -142,7 +142,13 @@ pending.
 Shop categories in `shop.view.ShopRightView` now have English top and subcategory
 captions, voucher/medal exchange labels and a search-results heading.
 `bagAndInfo.bag.BagView` captions Equip, Items and Cards using upright stacked
-letters to fit the vertical tabs, plus Keys, Salvage, Sell, Renew, Sort and
+letters to fit the vertical tabs, plus Keys, Split, Sell, Renew, Sort and
 Refine. Captions belong to their controls, following their visibility and
 filters and allowing clicks through. Both changed classes compiled. Browser
 layout review remains pending.
+
+`shop.view.ShopLeftView` captions the try-on, cart, save-look, gift, purchase,
+checkout and color controls. `ShopGoodItem` captions the per-item Gift, Buy
+and Claim buttons, following their existing visibility. The inventory
+stack-splitting control is labeled Split, matching `BreakGoodsBtn` behavior.
+All changed classes compiled; browser layout review remains pending.
