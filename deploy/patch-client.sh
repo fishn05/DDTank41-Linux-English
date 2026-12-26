@@ -116,6 +116,8 @@ CLASSES=(
   bagAndInfo.bag.BagView
   shop.view.ShopLeftView
   shop.view.ShopGoodItem
+  game.view.card.SmallCardsView
+  game.view.card.LargeCardsView
 )
 
 REGISTER_CLASSES=(

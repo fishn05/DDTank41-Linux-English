@@ -705,7 +705,7 @@ tank.view.buff.freeCard:Enable function 15 date of death {0} Penny, you want to 
 tank.view.buff.doubleExp:Enable this cost function {0} Penny, you want to continue?
 tank.view.buff.preventKick:Enable function 30 date of death {0} Penny, you want to continue?
 tank.view.buff.addPrice:Add to this function {0} Penny, you want to continue?
-tank.gameover.DisableGetCard:No killing, no turning cards.
+tank.gameover.DisableGetCard:Defeat an enemy to earn a reward card.
 tank.view.buffInfo.outDate: {0} Your deadline after {1} minutes
 tank.serverlist.ServerListPosView.your:Your level is too high. Select another channel.
 tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consumeTxt:{0} asset {1}; {2} gold
@@ -950,7 +950,7 @@ tank.data.auctionHouse.AuctionGoodsInfo.tmiddle:30 _Other Organiser 2 hours
 tank.data.auctionHouse.AuctionGoodsInfo.tlong:2 Time to go. 12 hours
 tank.data.auctionHouse.AuctionGoodsInfo.tvery:more 12 hours
 store.view.fusion.StoreIIFusionBG.useNoExtends:Finishing the attribute making up non-community, determining go on?<br><FONT SIZE='12' FACE='Arial' KERNING='2' COLOR='#FF0000'>Note: The exercise content will have the deadline for the shortest use of the exercise object.</FONT>
-tank.gameover.NotEnoughPayToTakeCard:Money is not enough, can't do a flip.
+tank.gameover.NotEnoughPayToTakeCard:Not enough coins for an extra card flip.
 tank.room.RoomIIView2.noplacetoinvite:There are no empty slots in this room.
 tank.view.changeColor.lackCard1:The exchange took some time. {0} Penny, you want to continue?
 tank.room.RoomIIView2.notenoughmoney.title:Notice
@@ -974,9 +974,9 @@ tank.dungeon.tryagain.content:Challenge this stage again?<br><FONT COLOR='#FF000
 tank.invite.InvitePlayerItem.levelInadequate:This player level and the level of rooms are not suitable
 tank.roomlist.RoomListIIPveBGView.levelCheck:Your level and the level of the room are not suitable, please choose again
 tank.view.common.shortcutBuyItem:buy{0}minus {1} Money, go on?
-tank.gameover.payConfirm.title:buy 1 card flip
-tank.gameover.payConfirm.contentCommon:This flip will subtract 486 the coin (short) will fall 49 xu),\nOkay?
-tank.gameover.payConfirm.contentVip:Dear VIP, this one's only minus.\n 437 item(s down) 49 "A coin," yes?
+tank.gameover.payConfirm.title:Extra Card Flip
+tank.gameover.payConfirm.contentCommon:This extra card flip costs 486 coins.\nContinue?
+tank.gameover.payConfirm.contentVip:Your VIP price for this extra card flip is 437 coins.\nContinue?
 tank.missionsettle.dungeon.leaveConfirm.title:Release the first one
 tank.missionsettle.dungeon.leaveConfirm.contents:<font color='#ff0000'> The deputy is not finished yet, but getting away is not going to get the reward when it's done! </font>
 tank.missionsettle.explore.leaveConfirm.title:Free to fight.
@@ -1076,8 +1076,8 @@ tank.view.common.guildFight:GUILD Battle
 tank.view.common.exploreFight:Test 
 tank.view.common.bossFight:Hit BOSS
 tank.view.common.duplicateFight:Subscript:
-tank.gameover.clientGainEXP:user clitent received experience 
-tank.gameover.times:times 
+tank.gameover.clientGainEXP:XP received
+tank.gameover.times: times
 shop.view.madelLack:Not enough medals.
 shop.view.lackCoin:Purchase failed. Not enough coins.
 shop.view.present:Gift
@@ -1266,7 +1266,7 @@ tank.game.deputyWeapon.canNotUse2:The number of times your chicken shield has be
 tank.game.deputyWeapon.canNotUse3:The number of times Bolo bala shields in battle is over.
 tank.view.emailII.ReadingView.useHelp:Manual
 tank.game.BloodStrip.tip:When the blood runs out, it turns into a ghost, raise the blood level to increase the blood.
-tank.gameover.gainDoubleEXP:Use double-time cards to get x.2 Experience.
+tank.gameover.gainDoubleEXP:Use a Double XP Card to earn twice the experience.
 tank.game.PowerStrip.tip:players move, objects are used to burn their strength when the body is back 0You can't move and you can'T use objects.
 #2.30versio:#2.30version
 tank.fightLib.AwardBox.FullBag:Bags full, supplies in mailboxes.
@@ -1363,7 +1363,7 @@ tank.hotSpring.room.create.title:Create a room
 tank.hotSpring.room.defaultName:Alone in a hot, relaxed stream
 tank.view.bagII.BagIIView.BindsInfo:Continue to make objects key objects, <br><FONT SIZE='16' FACE='Arial Unicode MS' KERNING='2' COLOR='#FF0000'>Want to continue?</FONT>
 tank.fightLib.FightLibAwardView.exp:EXP
-tank.gameover.ExperienceView:The point of the couple’s experience is 1.5
+tank.gameover.ExperienceView:Spouse XP bonus: 1.5x
 tank.command.fightLibCommands.script.FightLibGuideScripit.welcome:Welcome to the gym, here we arrange. \n Some practice to enhance your fighting skills.
 store.view.ShortcutBuyCell.lingju:Stop the gang.
 store.view.ShortcutBuyCell.jiezi: Ring
@@ -2611,8 +2611,8 @@ IM.messagebox.title:Info Box(G)
 IM.addFirend.repet:Group name exists
 IM.other.noEnough.five:Friends have not opened chat functions
 IM.privateChatFrame.send.tipdata:Press Enter to Send
-tank.gameover.takecard.score:Point t.
-tank.gameover.takecard.medal:The medal.
+tank.gameover.takecard.score:Points
+tank.gameover.takecard.medal:Medals
 tank.littlegame.scorelack:The gathering point is not enough.
 cardSystem.preview.descript.level:(Short) 0/ Header 10/ Header 20/ Header 30)
 consortia.task.releasetitle:The Guild Mission

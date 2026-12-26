@@ -12,6 +12,7 @@ package game.view.card
    import ddt.utils.PositionUtils;
    import flash.display.Bitmap;
    import flash.display.DisplayObject;
+   import flash.display.Sprite;
    import flash.events.Event;
    import flash.events.TimerEvent;
    import flash.geom.Point;
@@ -35,7 +36,7 @@ package game.view.card
       
       private var _showCardInfos:Array;
       
-      private var _instructionTxt:Bitmap;
+      private var _instructionTxt:Sprite;
       
       protected var _cardGetNote:DisplayObject;
       
@@ -53,7 +54,7 @@ package game.view.card
          super.init();
          PositionUtils.setPos(_title,"takeoutCard.LargeCardViewTitlePos");
          PositionUtils.setPos(_countDownView,"takeoutCard.LargeCardViewCountDownPos");
-         this._instructionTxt = ComponentFactory.Instance.creatBitmap("asset.takeoutCard.InstructionBitmap");
+         this._instructionTxt = createEnglishCardCaption("asset.takeoutCard.InstructionBitmap","Two free flips.\nOne extra flip costs coins.",13);
          addChild(this._instructionTxt);
          if(_gameInfo.selfGamePlayer.hasGardGet)
          {

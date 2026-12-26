@@ -158,3 +158,9 @@ search, inventory splitting, binding, expiry, refining, renewal, megaphones
 and renaming. Placeholder sequences, HTML tags and original line endings
 were checked during the update. The inventory action source was also cleaned
 up for whitespace.
+
+`game.view.card.SmallCardsView` and `LargeCardsView` render English Reward Cards
+headings and free/paid flip instructions. Extra-flip confirmation text uses
+486 coins normally and 437 for VIP players, verified against
+`Game.Logic/Cmd/PaymentTakeCardCommand.cs`. Related card-reward messages were
+polished. Both changed classes compiled; browser layout review remains pending.
