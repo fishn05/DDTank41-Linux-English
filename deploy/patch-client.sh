@@ -51,6 +51,7 @@ CLASSES=(
   phy.maps.Tile
   roomLoading.view.RoomLoadingView
   room.view.smallMapInfoPanel.BaseSmallMapInfoPanel
+  room.view.smallMapInfoPanel.MissionRoomSmallMapInfoPanel
   room.view.RoomPlayerItem
   room.view.RoomRightPropView
   room.view.roomView.BaseRoomView

@@ -87,3 +87,12 @@ headings and 5/7/10-second button captions. Its selected-map title now comes
 from the catalog instead of a downloaded title image. Map preview images
 still load normally. All three classes are in the rebuild script and passed
 compilation; browser layout review remains pending.
+
+`room.view.smallMapInfoPanel.MissionRoomSmallMapInfoPanel`, also used by
+dungeon rooms, now renders English Mode, Dungeon, Difficulty and Level
+labels with Easy, Normal, Hard and Heroic values. Its dungeon title comes
+from the translated catalog instead of a downloaded title image. The
+recommended level range keeps its existing data and field. Details hide
+when no dungeon is selected. `room.view.roomView.BaseRoomView` also captions
+the spectator section. Both changed classes compiled successfully and are
+included in the rebuild script. Browser layout review remains pending.

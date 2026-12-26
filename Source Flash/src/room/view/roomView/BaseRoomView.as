@@ -117,6 +117,10 @@ package room.view.roomView
          this.addEnglishActionCaption(this._prepareBtn,"Ready",5,82,88,29,18);
          this.addEnglishActionCaption(this._cancelBtn,"Cancel",5,78,88,29,16);
          this.addEnglishActionCaption(this._inviteBtn,"Invite",5,45,48,26,12);
+         if(this.isViewerRoom)
+         {
+            this.addEnglishActionCaption(this._roomPropView,"Spectators",16,323,198,23,14);
+         }
          this.updateEnglishActionCaptions();
       }
 
