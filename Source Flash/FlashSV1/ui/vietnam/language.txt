@@ -2789,64 +2789,64 @@ setFacebookParam.bogu.putong:¡He pasado Bogumal! ¡Vengan a jugagadak-Español 
 setFacebookParam.bogu.kunnan:¡He pasado Bogu Difocilil! ¡Vengan a jugagadak-Español conmigo para recibir tu premio!
 setFacebookParam.xieshen.kunnan:¡He pasado Demonio Tribal nalve difociliil! ¡Vengan a jugadak-Español conmigo para recibir tu premio!
 InviteFriendsMainView.FbClick.sendMsg:Heihachi Qiang Hei Xui +12 There's a PET system and the Golden Tablet. {0} in the invite of friends to join me in a lot of exciting rewards!!!
-ddt.pets.rePetName:Rename the Pet
-ddt.pets.release:Drop pet
-ddt.pets.revert:Restore
-ddt.pets.feed:petting pet
-ddt.pets.feedNoFood:Please put the pet food first.
-ddt.pets.rePetNameTitle:Rename the Pet
-ddt.pets.reInputPetName:Enter New Name
-ddt.pets.growthText:Growing Up
-ddt.pets.revertPetAlertMsg:Do you really want to restore your pet? {0} The pets are going back to LV.1,\n And you get food accordingly.
-ddt.pets.revertPetCostMsg:Restored to {0} Xu, do you really want to recover?
-ddt.pets.hungerMsg:Hey, man, you're too hungry for me to eat or I'm out of here.
+ddt.pets.rePetName:Rename
+ddt.pets.release:Release
+ddt.pets.revert:Reset
+ddt.pets.feed:Feed
+ddt.pets.feedNoFood:Add pet food first.
+ddt.pets.rePetNameTitle:Rename Pet
+ddt.pets.reInputPetName:Enter a new name
+ddt.pets.growthText:Growth
+ddt.pets.revertPetAlertMsg:Reset {0} to level 1? You will receive pet food in return.
+ddt.pets.revertPetCostMsg:Resetting costs {0} coins. Continue?
+ddt.pets.hungerMsg:Your pet is hungry. Feed it to keep it happy.
 ddt.pets.expLimitMsg:Maximum level reached!
-ddt.pets.petHapyyStatus:Present Joy
-ddt.pets.petHapyyheart:State
-ddt.petsBag.petStatus:Anger.||Normal||Pleased||Fun.
-ddt.pets.petUnFight:Pet can't go to war.
-ddt.pets.petHappyDesc:Pet Can Use {0} attribute.
-ddt.pets.skillTipLost:consume
-ddt.pets.skillTipDesc:skill
-ddt.pets.skillTipMagicValue:{0}Magic. 
-ddt.pets.foodAmountSelect:Food Number
-ddt.pets.foodAmountTipText:Number \nfood:
-ddt.pets.upgradeNeedFoodAmount:You need<FONT COLOR='#FF0000'>{0}</FONT>Food to raise the pet level.
-ddt.pets.attactDetail:Increase the attack index for you
-ddt.pets.defenseDetail:Increase your defense index
-ddt.pets.agilityDetail:Raise the fast index for you
-ddt.pets.luckDetail:Increase lucky index for you
+ddt.pets.petHapyyStatus:Happiness
+ddt.pets.petHapyyheart:Status
+ddt.petsBag.petStatus:Angry||Normal||Happy||Delighted
+ddt.pets.petUnFight:This pet cannot join the battle.
+ddt.pets.petHappyDesc:Your pet provides {0} of its attributes.
+ddt.pets.skillTipLost:Cost
+ddt.pets.skillTipDesc:Skill
+ddt.pets.skillTipMagicValue:{0} MP
+ddt.pets.foodAmountSelect:Food Quantity
+ddt.pets.foodAmountTipText:Food\nquantity:
+ddt.pets.upgradeNeedFoodAmount:Needs <FONT COLOR='#FF0000'>{0}</FONT> food to level up.
+ddt.pets.attactDetail:Increases your Attack.
+ddt.pets.defenseDetail:Increases your Defense.
+ddt.pets.agilityDetail:Increases your Agility.
+ddt.pets.luckDetail:Increases your Luck.
 ddt.pets.hp:HP
-ddt.pets.hpDetail:Increase the blood limit for you
-ddt.pets.rePetNameAlertContonet:Name to settle: Xu
+ddt.pets.hpDetail:Increases your maximum HP.
+ddt.pets.rePetNameAlertContonet:Rename cost (coins):
 ddt.pets.petSkill:Pet Skills
 ddt.pets.fightSkill:Battle Skills
 ddt.petsBag.readme:Pet Guide
-ddt.petsBag.formTitleTxt:Forma Pet
-ddt.petsBag.LevAction:This will activate when pet reaches Lv.{0}
-ddt.petsBag.VipAction:PHOTO 7 If you do, you'll open this box.
-ddt.petsBag.evolutionView:Pette Evolution Guide
+ddt.petsBag.formTitleTxt:Pet Evolution
+ddt.petsBag.LevAction:Unlocks at pet level {0}.
+ddt.petsBag.VipAction:VIP 7 unlocks this slot.
+ddt.petsBag.evolutionView:Pet Evolution Guide
 ddt.petsBag.eatPets.autoUse:Use All
-ddt.petsBag.eatPets.pleaseChoosePets:Please choose your pet.
+ddt.petsBag.eatPets.pleaseChoosePets:Choose a pet.
 ddt.petsBag.eatPets.tipsNameLv:{0}  Lv.{1}
-ddt.petsBag.eatpets.petDesTitle: Pet 3 star or upper 3 How can you turn on him? 
-ddt.petsBag.eatpets.eatAllPets: Conversion all pets. 3 star or upper 3 What, go on?
-ddt.petsBag.eatpets.eatGreatPets: In this chemical there's senior pets, go on? \n <font color='#ff0000'>Pets will be erased after they've de-created.</font> 
-ddt.petsBag.eatPets.maxLevel:Level reached maximum.
-ddt.petsBag.isOpen:Level {0} will be activated.
-ddt.loader.PetsAdvancedDataFail:Failed to load star level pett
-ddt.pets.fight:Fight
-ddt.pets.unfight:Redeal
-ddt.pets.advancedTxt:Making Pets
+ddt.petsBag.eatpets.petDesTitle:Pets with 3 stars or more can be converted.
+ddt.petsBag.eatpets.eatAllPets:Convert all eligible pets with 3 stars or more?
+ddt.petsBag.eatpets.eatGreatPets:This selection includes high-grade pets. Continue?\n <font color='#ff0000'>Converted pets are permanently removed.</font>
+ddt.petsBag.eatPets.maxLevel:Maximum level reached.
+ddt.petsBag.isOpen:Unlocks at level {0}.
+ddt.loader.PetsAdvancedDataFail:Failed to load pet star-level data.
+ddt.pets.fight:Deploy
+ddt.pets.unfight:Withdraw
+ddt.pets.advancedTxt:Pet Advancement
 ddt.pets.risingStar.tisingStarTxt:All
-ddt.pets.risingStar.maxStarTxt:The highest level has reached
+ddt.pets.risingStar.maxStarTxt:Maximum star level reached.
 ddt.pets.risingStar.helpTxt1:1It cost the mono-cam to raise the star level.
 ddt.pets.risingStar.helpTxt2:2"Key Road Single received during the attack." \n    The Time Circle.
 ddt.pets.risingStar.helpTxt3:3After increasing Pet level, attributes and points of growth \n    But the city will go up or down at random. \n    The whole thing will definitely increase.
-ddt.pets.evolution.helpTxt:The additional evolutionary properties will add to the battle themselves. 
-ddt.pets.evolution.cannotEvolutionTxt:Pets have to go to battle to evolve.
-ddt.pets.advanced.noPropTxt:{0} Not enough!
-ddt.pets.openTxt:The pet system will activate when it gets to the level. {0}!
+ddt.pets.evolution.helpTxt:Evolution bonuses also increase your battle attributes.
+ddt.pets.evolution.cannotEvolutionTxt:Deploy your pet before evolving it.
+ddt.pets.advanced.noPropTxt:Not enough {0}.
+ddt.pets.openTxt:The pet system unlocks at level {0}.
 ddt.pets.break.eatNum.NotEnough:The number of sacrificed pets isn't enough.
 ddt.pets.break.stars.NotEnough:The animal sacrifices aren't enough
 ddt.pets.break.samsang.NotEnough:Tam Shei isn't enough
@@ -2866,9 +2866,9 @@ ddt.pets.break.detail:After a breakthrough in level 60The limit is level. 63\nAf
 ddt.pets.break.breakCurGradeInfo:Lv Breakup{0} need: Pet= {1}, sao ≥ {3}E.R. level. {2}
 ddt.pets.break.fullGrade:Pets have broken through to the limit. 
 ddt.pets.convert:Convert
-ddt.pets.convertCannotTxt:Advanced Pet Unable to Move
-ddt.pets.convertCannotTxt2:Pet doesn't have the level?
-ddt.farms.convertPet:Convert <FONT COLOR='#FF0000'>Pet {0} sao</FONT> To be the Source of Pets and Petrobes,\nAfter we move Pet will be erased, okay?
+ddt.pets.convertCannotTxt:Pets at this star level cannot be converted.
+ddt.pets.convertCannotTxt2:This pet does not have enough stars to be converted.
+ddt.farms.convertPet:Convert this <FONT COLOR='#FF0000'>{0}-star pet</FONT> into pet materials?\nThe pet will be permanently removed.
 petBag.view.titleText:Pet System
 assets.petsBag.petbagTextLG:Attention, pet president.
 wishBeadMainView.tipTxt:Treasures of Blessings \nto receive at event
@@ -3135,100 +3135,100 @@ ddt.growthPackage.buyPriceMsg:<FONT COLOR="#FF0000">You want to activate the gif
 growthPackage.explainTxt.txt:Load it with a card or transfer it at the Web!
 ddt.HallStateView.farm:Farming Business Creates\nFood for pets.		
 ddt.vip.PrivilegeViewItem.FarmAssistant:M.Muell support		
-ddt.farms.refresh:Create New		
-ddt.farms.desc:Petism		
-ddt.farms.refreshPetsAlert:New Pets		
-ddt.farms.helper.buyTxt:Buy Confirmation		
-ddt.farms.helper.buyTxt1:The props aren't enough, to the ranch store?		
-ddt.farms.refreshPetsAlertContonet:Create what needs or 1 New form card pet
-ddt.farms.refreshPetsNOAlert:No prompting today.		
-ddt.farms.adoptPetsAlertTitle:Confirm adopted		
-ddt.farms.adoptPetsAlertContonet:Confirming pet adoption?		
-ddt.farms.refreshPetsAlertTitle:_Other Organiser		
-ddt.farms.refreshPetsAlertContonetI:You've created new pets 4 What, keep going?		
-ddt.farms.refreshPetsLastTimes	tạo mới	
+ddt.farms.refresh:Refresh
+ddt.farms.desc:Pets
+ddt.farms.refreshPetsAlert:Refresh Pets
+ddt.farms.helper.buyTxt:Confirm Purchase
+ddt.farms.helper.buyTxt1:Not enough items. Open the farm shop?
+ddt.farms.refreshPetsAlertContonet:Refreshing requires one Pet Refresh Card.
+ddt.farms.refreshPetsNOAlert:Do not remind me again today.
+ddt.farms.adoptPetsAlertTitle:Adopt Pet
+ddt.farms.adoptPetsAlertContonet:Adopt this pet?
+ddt.farms.refreshPetsAlertTitle:Refresh Pets
+ddt.farms.refreshPetsAlertContonetI:A 4-star pet is available. Refresh anyway?
+ddt.farms.refreshPetsLastTimes: until refresh
 ddt.farms.shopPayButton:Buy		
-ddt.farms.shopPayAlert:You Need to Pay		
-ddt.farms.petRefreshVolume:New Pet Card		
-ddt.farms.shopPayTitle:Buy Confirmation		
-ddt.farms.composeComfirmNumPnlTitle:Confirm the number of transplants		
+ddt.farms.shopPayAlert:Cost
+ddt.farms.petRefreshVolume:Pet Refresh Card
+ddt.farms.shopPayTitle:Confirm Purchase
+ddt.farms.composeComfirmNumPnlTitle:Crafting Quantity
 ddt.farms.confirmHelperMoneyAlertFrame.selectOneText:7 days		
-ddt.farms.confirmHelperMoneyAlertFrame.selectTwoText:1 months		
+ddt.farms.confirmHelperMoneyAlertFrame.selectTwoText:1 month
 ddt.farms.confirmHelperMoneyAlertFrame.payMoneyShow:{0} coins		
-ddt.farms.confirmComposeFoodAlertFrame.promptText:Select the food you want to put together		
-ddt.farms.shopPayTitle:Buy Confirmation		
-ddt.farm.farmNameTxt:The Farm of {0}		
-ddt.farm.farmNameTxt:The Farm of {0}		
-ddt.farm.spreadTitle:Widen the Field		
-ddt.farm.spreadTime:Time Expanded		
-ddt.farm.spreadTime1:1 week(s)		
-ddt.farm.spreadTime2:1 months		
-ddt.farm.spreadTime3:Open whole		
-ddt.farm.spread.payMoney:You Need to Pay		
+ddt.farms.confirmComposeFoodAlertFrame.promptText:Select the food to craft.
+ddt.farms.shopPayTitle:Confirm Purchase
+ddt.farm.farmNameTxt:{0}'s Farm
+ddt.farm.farmNameTxt:{0}'s Farm
+ddt.farm.spreadTitle:Unlock Field
+ddt.farm.spreadTime:Unlock Duration
+ddt.farm.spreadTime1:1 week
+ddt.farm.spreadTime2:1 month
+ddt.farm.spreadTime3:Permanent
+ddt.farm.spread.payMoney:Cost
 ddt.farm.spread.Money:{0} coins		
-ddt.farmHouse.readme:Pet food training.		
-ddt.farm.gainField.fail:Farm Harvest Failed		
-ddt.farm.gainField.success:Harvesting the Farmers Successfully		
-ddt.farm.payField.fail:Desolation Failed		
-ddt.farm.payField.success:Desolation Successfully		
-ddt.farm.DoMature.fail:Increase Failed		
-ddt.farm.DoMature.success:Successful Increase		
-ddt.farm.seeding.fail:Plant failed		
-ddt.farm.seeding.success:Successful Building		
-ddt.farm.goFarm.internal:Change the farm to wait 2 seconds		
-ddt.farm.goFarm.internal:Change the farm to wait 2 seconds		
-ddt.farm.steal.farm:The greens were successful.		
-ddt.farm.steal.farm:The greens were successful.		
-ddt.farm.goods.name:Name	{0}\n{1}	
-ddt.farm.goods.grown:Count{0}/{1}		
-ddt.farm.goods.mini:Time nine.	{0} minutes	
-ddt.farm.goods.houer:Time nine.	{0} hours {1} minutes	
-ddt.farm.field.noGrown:Not yet ripe, unable to harvest.		
-ddt.farm.helperList.fieldIndexText:Field Code		
-ddt.farm.helperList.seedIDText:The farmer.		
-ddt.farm.helperList.fertilizerIDText:Decompost		
+ddt.farmHouse.readme:Pet Food Crafting
+ddt.farm.gainField.fail:Harvest failed.
+ddt.farm.gainField.success:Crops harvested.
+ddt.farm.payField.fail:Could not unlock this field.
+ddt.farm.payField.success:Field unlocked.
+ddt.farm.DoMature.fail:Could not speed up growth.
+ddt.farm.DoMature.success:Growth accelerated.
+ddt.farm.seeding.fail:Planting failed.
+ddt.farm.seeding.success:Seeds planted.
+ddt.farm.goFarm.internal:Wait 2 seconds before visiting another farm.
+ddt.farm.goFarm.internal:Wait 2 seconds before visiting another farm.
+ddt.farm.steal.farm:Crops collected.
+ddt.farm.steal.farm:Crops collected.
+ddt.farm.goods.name:Name: {0}\n{1}
+ddt.farm.goods.grown:Quantity: {0}/{1}
+ddt.farm.goods.mini:Ready in {0} minutes
+ddt.farm.goods.houer:Ready in {0} hours {1} minutes
+ddt.farm.field.noGrown:These crops are not ready to harvest.
+ddt.farm.helperList.fieldIndexText:Field
+ddt.farm.helperList.seedIDText:Seeds
+ddt.farm.helperList.fertilizerIDText:Fertilizer
 ddt.farm.helperList.isAutoText:Status		
 ddt.farm.helperList.pleaseSelect:Select		
-ddt.farm.helperList.yesAuto:Field {0} custom-select settings		
-ddt.farm.helperList.noAuto:Field {0} non-selective format settings		
-ddt.farm.helperItem.selectSeedFail:The number of seeds chosen is 0Can't set up to grow		
-ddt.farm.helperItem.pleaseSelectSeed:Please select the seed and perform this operation		
-ddt.farm.helper.SetTxt3:Let's pick the number of seeds.		
-ddt.farm.helper.SetTxt4:Select the number of fertilizers		
-ddt.farm.helper.SetTxt6:Bags don't have this kind of seed		
-ddt.farm.helper.SetTxt7:Bags don't have this kind of fertilizer.		
-ddt.farm.helperItem.pleaseSelectSeedI:Select fertilizer and proceed with this operation		
-ddt.farms.killCropComfirmNumPnlTitle:Confirm agricultural abort.		
-ddt.farms.comfirmKillCropMsg:You confirm abort {0}?		
-ddt.farms.comfirmKillCropMsg2:You confirm abort {0}?\nThis operation will stop the farmer		
-ddt.farm.helperItem.selectFertilizerFail:The number of fertilizers chosen to be 0Let's buy fertilizer.		
-ddt.farm.killCrop.success:Destroy Successful Farmers		
-ddt.farm.helperShow.text1:Before using you, look at the instructions!		
-ddt.farm.helperSelSeed.text:Choose the seed that you want to plant.		
-ddt.farm.helperSeltime.text:Select the time of trust		
-ddt.farm.helperNeedSeed.text:The Seeds Need		
-ddt.farm.helperGetSeed.text:Pet food.		
-ddt.farm.helperNeedTime.text:The Harvest Time Remains		
-ddt.farm.StartBtn.text:Open		
+ddt.farm.helperList.yesAuto:Field {0}: helper enabled
+ddt.farm.helperList.noAuto:Field {0}: helper disabled
+ddt.farm.helperItem.selectSeedFail:Choose at least one seed.
+ddt.farm.helperItem.pleaseSelectSeed:Choose seeds first.
+ddt.farm.helper.SetTxt3:Choose the seed quantity.
+ddt.farm.helper.SetTxt4:Choose the fertilizer quantity.
+ddt.farm.helper.SetTxt6:You do not have these seeds.
+ddt.farm.helper.SetTxt7:You do not have this fertilizer.
+ddt.farm.helperItem.pleaseSelectSeedI:Choose fertilizer first.
+ddt.farms.killCropComfirmNumPnlTitle:Remove Crops
+ddt.farms.comfirmKillCropMsg:Remove {0}?
+ddt.farms.comfirmKillCropMsg2:Remove {0}?\nThis will stop the farm helper.
+ddt.farm.helperItem.selectFertilizerFail:Choose at least one fertilizer.
+ddt.farm.killCrop.success:Crops removed.
+ddt.farm.helperShow.text1:Read the instructions before using the helper.
+ddt.farm.helperSelSeed.text:Choose the seeds to plant.
+ddt.farm.helperSeltime.text:Choose the helper duration.
+ddt.farm.helperNeedSeed.text:Seeds Required
+ddt.farm.helperGetSeed.text:Pet Food
+ddt.farm.helperNeedTime.text:Time Until Harvest
+ddt.farm.StartBtn.text:Start
 ddt.farm.CloseBtn.text:Stop		
-ddt.farm.beginFrame.title:Open Confirmation		
-ddt.farms.stopHelperComfirm:Confirm closing support		
-ddt.farms.stopHelperComfirmText:Do you want to close the farmer's side?		
-ddt.farm.beginFrame.expText:Confirming extended support?		
-ddt.farm.beginFrame.expText1:You are missing {0} Seeds, agreed to pay {1}		
-ddt.farm.beginFrame.expText2:Buy fast and open?		
-ddt.farm.beginFrame.expText3:(Helpers will self-destruct the existing crop)		
-ddt.farm.beginFrame.expText4:The keys aren't enough!		
-ddt.farm.helpBtn.text:Help?		
-ddt.farm.killCrop.fail:Destroying Farmers Failed		
-ddt.farm.helper.help.readme:Guide the farmers.		
-ddt.farm.hepper.help.Reset:Settings		
-ddt.farm.hepper.help.Set:Setup help		
-ddt.farms.helperMoneyComfirmPnlTitle:Paybacks		
-ddt.farms.helperMoneyComfirm.timeText:Payment time		
-ddt.farms.helperMoneyComfirm.payText:You Need to Pay		
-ddt.farms.helperMoneyComfirmPnlSuccess:Successfully Payed Responsor		
-farm.componse.selected.me:Select the food you want to put together		
+ddt.farm.beginFrame.title:Start Farm Helper
+ddt.farms.stopHelperComfirm:Stop Farm Helper
+ddt.farms.stopHelperComfirmText:Stop the farm helper?
+ddt.farm.beginFrame.expText:Extend the farm helper duration?
+ddt.farm.beginFrame.expText1:You need {0} more seeds. Pay {1}
+ddt.farm.beginFrame.expText2:to buy them and start the helper?
+ddt.farm.beginFrame.expText3:(The helper will remove crops currently in the fields.)
+ddt.farm.beginFrame.expText4:Not enough coins.
+ddt.farm.helpBtn.text:Help
+ddt.farm.killCrop.fail:Could not remove these crops.
+ddt.farm.helper.help.readme:Farm Helper Guide
+ddt.farm.hepper.help.Reset:Settings
+ddt.farm.hepper.help.Set:Helper Settings
+ddt.farms.helperMoneyComfirmPnlTitle:Extend Farm Helper
+ddt.farms.helperMoneyComfirm.timeText:Duration
+ddt.farms.helperMoneyComfirm.payText:Cost
+ddt.farms.helperMoneyComfirmPnlSuccess:Farm helper duration extended.
+farm.componse.selected.me:Select the food to craft.
 ddt.Farm.friendList.item.enterFriend:You can only go to your friends' farm.		
 ddt.goFarm.need20:Open Lv Farm25!		
 ddt.farm.farmHouse.click:Archive feature not opened		

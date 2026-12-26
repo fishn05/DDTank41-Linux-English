@@ -191,3 +191,9 @@ Speed Up and Home. `FarmShopView` has an English title and Seeds/Pet Eggs
 tabs, and `FarmShopItem` captions Buy. The Speed Up wording follows the
 existing paid growth action. All three classes compiled; browser layout
 review remains pending.
+
+Farm and pet catalog cleanup revises 136 entries for pet actions, happiness,
+feeding, resetting, adoption, farm-helper settings, harvesting and field
+unlocks. The malformed `ddt.farms.refreshPetsLastTimes` entry now has a valid
+colon separator and supplies the existing countdown suffix. Placeholder
+sequences, HTML tags, list separators and line endings were preserved.
