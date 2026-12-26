@@ -185,3 +185,9 @@ review remains pending.
 and light effects. `ExpView` captions Your Results while retaining the
 original title-frame border and tween. Both classes compiled; browser
 layout review remains pending.
+
+Farm controls in `farm.viewx.FarmMainView` now caption Helper, Shop, Plant,
+Speed Up and Home. `FarmShopView` has an English title and Seeds/Pet Eggs
+tabs, and `FarmShopItem` captions Buy. The Speed Up wording follows the
+existing paid growth action. All three classes compiled; browser layout
+review remains pending.

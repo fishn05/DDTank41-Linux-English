@@ -15,6 +15,8 @@ package farm.viewx.shop
    import ddt.utils.PositionUtils;
    import flash.display.Bitmap;
    import flash.display.Sprite;
+   import flash.text.TextFormat;
+   import flash.text.TextField;
    import flash.events.MouseEvent;
    import shop.manager.ShopBuyManager;
    import shop.view.ShopItemCell;
@@ -37,13 +39,44 @@ package farm.viewx.shop
       
       private var _shopType:int = 0;
       
+      private var _englishControlLabels:Array;
+
       public function FarmShopItem()
       {
          super();
          this.initContent();
          this.addEvent();
       }
-      
+
+      private function addEnglishControlLabel(target:Sprite, label:String, size:int = 11, vertical:Boolean = false) : void
+      {
+         var caption:Sprite = new Sprite();
+         caption.mouseEnabled = false;
+         caption.mouseChildren = false;
+         var captionWidth:Number = Math.max(10,target.width - 6);
+         var captionHeight:Number = vertical ? Math.max(24,target.height - 8) : Math.max(18,Math.min(25,target.height - 4));
+         caption.x = 3;
+         caption.y = vertical ? 4 : Math.max(2,target.height - captionHeight - 2);
+         caption.graphics.lineStyle(1,0xD6A655);
+         caption.graphics.beginFill(0x593513);
+         caption.graphics.drawRoundRect(0,0,captionWidth,captionHeight,4,4);
+         caption.graphics.endFill();
+         var field:TextField = new TextField();
+         var format:TextFormat = new TextFormat("_sans",size,0xFFF2D0,true);
+         format.align = "center";
+         field.defaultTextFormat = format;
+         field.selectable = false;
+         field.mouseEnabled = false;
+         field.multiline = vertical;
+         field.width = captionWidth;
+         field.height = captionHeight;
+         field.text = vertical ? label.split("").join("\n") : label;
+         field.y = Math.max(0,(captionHeight - (vertical ? label.length : 1) * size * 1.4) / 2);
+         caption.addChild(field);
+         target.addChild(caption);
+         this._englishControlLabels.push(caption);
+      }
+
       protected function initContent() : void
       {
          buttonMode = true;
@@ -64,6 +97,8 @@ package farm.viewx.shop
          addChild(this._itemCell);
          addChild(this._payPaneBuyBtn);
          addChild(this._payPaneBuyBtnHotArea);
+         this._englishControlLabels = [];
+         this.addEnglishControlLabel(this._payPaneBuyBtn,"Buy",11);
       }
       
       protected function addEvent() : void
@@ -227,6 +262,11 @@ package farm.viewx.shop
       
       public function dispose() : void
       {
+         for each(var caption:Sprite in this._englishControlLabels)
+         {
+            ObjectUtils.disposeObject(caption);
+         }
+         this._englishControlLabels = null;
          this.removeEvent();
          if(this._payPaneBuyBtn)
          {

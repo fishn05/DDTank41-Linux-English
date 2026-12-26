@@ -126,6 +126,9 @@ CLASSES=(
   consortion.view.selfConsortia.ChairmanChannelPanel
   consortion.view.club.ClubView
   game.view.experience.ExpResultSeal
+  farm.viewx.FarmMainView
+  farm.viewx.shop.FarmShopView
+  farm.viewx.shop.FarmShopItem
 )
 
 REGISTER_CLASSES=(
