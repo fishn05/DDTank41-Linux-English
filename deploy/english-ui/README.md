@@ -68,3 +68,12 @@ existing selector button, inheriting its visibility and hover alpha. These
 changes translate the controls; any text embedded in downloaded map preview
 images is separate. Both classes are listed in the rebuild script and compiled
 successfully. Browser layout review remains pending.
+
+`room.view.bigMapInfoPanel.MatchRoomBigMapInfoPanel` now renders English
+Freestyle and Guild rule panels, including their hover and selected states,
+plus Searching and Chicken Championship instructions. Panel sizes and
+positions come from the original assets. The small mode icons retain their
+artwork and have English captions synchronized with their frames and
+visibility. The search message is shifted slightly to clear the mode caption.
+This class is included in the client rebuild script. Compilation and SWF
+structure checks passed; browser layout review remains pending.
